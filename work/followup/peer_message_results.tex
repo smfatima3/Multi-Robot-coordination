@@ -1,0 +1,59 @@
+% Manuscript insert. Requires graphicx. Place peer_effect_figure.pdf beside this file.
+\subsection{When does losing a peer message delay a delivery?}
+We constructed a paired two-bay task in RWARE 2.0.0. Exactly one of two shelves was requested.
+A stationary scout observed the request flag at its nearby shelf. The carrier began at the
+delivery station, outside sensor range of either shelf. Swapping the requested shelf left
+the carrier's complete initial observation identical. A scripted carrier chose its first route
+using the scout's report and could correct that choice as soon as a shelf entered its own
+sensor range. We crossed message availability with direct access to the order at dispatch.
+An unrelated-message control delivered a balanced, plausible left or right report independently
+of the true order. We held navigation and simulator dynamics fixed.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{peer_effect_figure.pdf}
+  \caption{Causal effect of losing shelf-request information in a controlled warehouse.
+  Each outcome averages the complete balanced design over three shelf distances, two scout sides,
+  two carrier headings, both requests, both fallback choices and both unrelated-message values.
+  Cells share physical scenarios. The deadline was $2d+5$ steps for shelf distance $d$.
+  Every carrier eventually completed its delivery.}
+  \label{fig:rss-peer-information}
+\end{figure}
+
+Across 96 matched design cells per condition, genuine reports reduced mean time to delivery
+from 21 to 16 steps. Removing the report changed the carrier's first movement action in
+48 of 96 cells and reduced on-time delivery from 100\% to 50\%. Unrelated reports gave the
+same aggregate outcomes as silence. When an order board supplied the target directly,
+all three conditions averaged 16 steps and achieved 100\% on-time delivery.
+Figure~\ref{fig:rss-peer-information} shows the exact finite-design effects.
+
+We then trained a supervised sender and dispatch policy with a fixed clean link and retained
+the same navigation controller. Five independent training seeds attained 100\% initial target
+accuracy on held-out distances of five, seven and nine cells when the sender could encode
+its local sensor patch and self-state. For every seed, masking or independently replacing
+the message reduced accuracy to 50\% and increased mean delivery time from 18 to 24 steps.
+An equally sized sender restricted to self-state attained 50\% with the live link.
+These outcomes use 24 physical test combinations and 48 actual simulator trajectories,
+one per combination and possible initial target. Predictions under repeated seeds or
+interventions reuse the corresponding deterministic trajectory. Supervision applies to dispatch;
+navigation is scripted, and these channels carry clean messages.
+
+\paragraph{Transfer to the four-robot warehouse.}
+On 32 matched resets of the original small warehouse, we compared a decentralized scripted
+controller sharing local requested-shelf coordinates with the same controller receiving no
+peer reports. Each robot retained the same rack responsibilities and local observations.
+The respective means were 21.88 and 20.00 deliveries per 500 steps. The paired difference was
+1.875 (95\% paired-scenario percentile bootstrap interval $[-0.97,4.78]$).
+Scrambling reported coordinates yielded 18.56 deliveries per episode. Removing rack
+ownership allowed a local-only controller to attain 27.38. All four controllers delivered
+at least once in every episode. The primary interval includes zero, and the change in
+ownership exposes an alternative coordination strategy.
+
+\paragraph{Implication for the learned V8 receiver.}
+In three short-trained V8 checkpoints applied to paired two-bay dispatch states, the
+scout's patch embeddings changed in all 36 request swaps. Its individual payload and
+the carrier's complete native action logits were identical in all 36. Opening the link
+while retaining the individual payload still transmitted identical vectors. This identifies
+a specific information bottleneck at dispatch. Demonstrating an effect on the original V8
+policy's deliveries requires a competent full-budget policy and paired live-versus-masked
+evaluation on the original four-robot task.

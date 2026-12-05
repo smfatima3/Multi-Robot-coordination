@@ -1,0 +1,158 @@
+\documentclass[letterpaper,10pt,conference]{ieeeconf}
+\IEEEoverridecommandlockouts
+\overrideIEEEmargins
+
+\let\proof\relax
+\let\endproof\relax
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{url}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{assumption}{Assumption}
+
+% ICRA 2027 uses double-anonymous review. Keep author names, affiliations,
+% acknowledgments, repository identities, and identifying metadata out of the
+% review manuscript.
+\title{Layer-Aware Privacy Allocation for Hierarchical Multi-Robot Coordination}
+\author{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Multi-robot coordination exchanges context representations whose perturbation can affect task performance differently. We formulate sender-side Gaussian privatization of hierarchical messages and derive the allocation that minimizes an additive local loss surrogate at a fixed composed privacy bound. We state the transcript assumptions, temporal accounting, and calibration conditions required to interpret this allocation. An audit of the configured operating points establishes that the current single-layer calibration range cannot cover simultaneous private releases of all layers. Consequently, the present draft does not claim a throughput improvement. The experimental protocol isolates allocation, alignment weighting, and scheduling, and requires joint surrogate validation before confirmatory evaluation.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+Multi-robot warehouse fleets rely on information sharing to coordinate under partial observability, yet communicated representations can expose operational state. Differential privacy offers a formal way to limit the effect of protected information on an observable transcript, but uniform perturbation implicitly assumes that every communicated representation has the same marginal coordination value. Hierarchical coordination does not generally justify that assumption. This paper therefore asks whether semantic context layers respond differently to privacy perturbation, whether a fixed composed privacy budget should be allocated nonuniformly across those layers, and whether any resulting allocation transfers without retuning.
+
+The study follows a phenomenon-first design. RQ1 first perturbs one layer at a time under controlled privacy cost, maps the fixed-budget allocation surface, and separates privacy allocation from ordinary alignment reweighting and temporal scheduling. Only if those diagnostics validate the phenomenon do we instantiate the allocation rule in Sec.~\ref{sec:method}. RQ2 then evaluates the resulting method against uniform perturbation and a calibration-only static oracle at exactly matched composed privacy. RQ3 freezes the method and evaluates generalization across fleet scale, warehouse difficulty, and communication staleness. This ordering prevents a task-level gain from being attributed to privacy allocation before the mechanism itself has been established.
+
+% Final contribution bullets are written only after all three RQs finish.
+
+\section{Related Work}\label{sec:related}
+Cooperative MARL benchmarking demonstrates that implementation choices and task selection affect algorithm comparisons \cite{papoudakis2021benchmarking}. MAPPO provides a strong policy-optimization reference \cite{yu2022mappo}. DPMAC studies local private message senders for cooperative MARL \cite{zhao2023dpmac}; therefore, private communication itself is established prior work. Our candidate distinction is the allocation of one composed resource across semantic layers within a fixed communication architecture. This distinction requires empirical validation.
+
+Recent warehouse coordination work evaluates task throughput, planning cost, component ablations, and physical execution \cite{jiang2025sillm}. These dimensions motivate evaluation of the mechanism on its native robotics endpoint. We use the Gaussian zCDP framework and its composition theorem \cite{bun2016zcdp}. The closed-form resource-allocation calculation is elementary; the potential robotics contribution depends on a reproducible, practically meaningful allocation effect.
+
+\section{Problem Formulation and Privacy Model}\label{sec:problem}
+Consider a cooperative fleet of $N$ robots. At release $t$, robot $r\in\{1,\ldots,N\}$ constructs three context inputs $x_{r,t}^{\ell}$ with layer index $\ell\in\mathcal L=\{g,z,i\}$ for global-summary, zone, and individual context. Layer encoder $f_{\ell}$ produces
+\begin{equation}
+ z_{r,t}^{\ell}=f_{\ell}(x_{r,t}^{\ell})\in\mathbb R^{d}.
+\end{equation}
+The implementation uses the same embedding dimension $d$ across layers but separate encoders. Each message is clipped before release,
+\begin{equation}
+ \bar z_{r,t}^{\ell}
+ =z_{r,t}^{\ell}
+ \min\left(1,\frac{C_{\ell}}{\|z_{r,t}^{\ell}\|_2}\right),
+\end{equation}
+where $C_{\ell}>0$ is the public clipping radius, clipping maps the zero vector to zero, and the sender privatizes each message as
+\begin{equation}
+ \tilde z_{r,t}^{\ell}
+ =\bar z_{r,t}^{\ell}+\eta_{r,t}^{\ell},\qquad
+ \eta_{r,t}^{\ell}\sim\mathcal N(0,\sigma_{\ell,t}^{2}I_d).
+\end{equation}
+
+We analyze fixed encoders and an ideal Gaussian mechanism with fresh noise independent across robots, layers, and releases. The protected object is one robot's communicated context sequence over a declared window of $W$ releases. Neighboring inputs replace that protected sequence while all nonprotected inputs are held fixed. The adversary observes the peer-visible privatized communication transcript and public mechanism parameters. The formal claim conditions on fixed nonprotected input streams and public release times. It does not establish privacy of a closed-loop physical trajectory, training data, released checkpoints, or side channels. If changing one robot changes another robot's raw observations, a separate transcript sensitivity analysis is required. Publicly reproducible pseudorandom simulator noise is an experimental implementation, not a certified deployment sampler.
+
+\begin{proposition}[Clipping sensitivity and composed privacy]\label{prop:privacy}
+Under the fixed-input transcript assumptions above and deterministic per-release total budgets, for layer $\ell$, clipping to radius $C_{\ell}$ gives replacement sensitivity $\Delta_{\ell}\le 2C_{\ell}$. The Gaussian release is $\rho_{\ell,t}$-zCDP with
+\begin{equation}
+ \rho_{\ell,t}=\frac{\Delta_{\ell}^{2}}{2\sigma_{\ell,t}^{2}}.
+\end{equation}
+If $\rho_t=\sum_{\ell}\rho_{\ell,t}$, then a $W$-release transcript is $\rho_W=\sum_{t=1}^{W}\rho_t$ zCDP and therefore satisfies $(\epsilon_W,\delta)$-DP for
+\begin{equation}
+ \epsilon_W=\rho_W+2\sqrt{\rho_W\log(1/\delta)}.
+\end{equation}
+\end{proposition}
+\noindent Proof: Appendix~\ref{app:proof1}.
+
+At every release we allocate positive fractions $a_{\ell,t}$ such that $\sum_{\ell}a_{\ell,t}=1$ and set $\rho_{\ell,t}=a_{\ell,t}\rho_t$. Consequently, all methods with the same $\rho_t$, $W$, and $\delta$ have the same certified upper bound $\epsilon_W$, independent of how they divide privacy cost across layers. For a full episode with at most $H$ releases, the same accountant reports $\rho_H=HR$ and $\epsilon_H=HR+2\sqrt{HR\log(1/\delta)}$. A window boundary does not reset privacy loss. Alignment, thresholding, and group aggregation use only privatized messages and public quantities, so the post-processing property adds no privacy cost.
+
+\section{Layer-Aware Allocation}\label{sec:method}
+Pairwise coordination uses weighted cosine alignment,
+\begin{equation}
+ A_{rj,t}
+ =\sum_{\ell\in\mathcal L}\lambda_{\ell}
+ \frac{\langle\tilde z_{r,t}^{\ell},\tilde z_{j,t}^{\ell}\rangle}
+ {\|\tilde z_{r,t}^{\ell}\|_2\|\tilde z_{j,t}^{\ell}\|_2},
+ \qquad \sum_{\ell}\lambda_{\ell}=1,
+\end{equation}
+We define cosine as zero if either vector is zero; the implementation uses a numerical denominator floor. With public nonnegative weights, the group is $G_{r,t}=\{j\ne r:A_{rj,t}>\tau\}$. The group feature averages the selected peers' privatized individual-layer messages. The actor combines its clean local embeddings with this group feature, while the critic is used only during centralized training.
+
+The allocator follows only if RQ1 validates the following local empirical model.
+\begin{assumption}[Local layer sensitivity]\label{ass:local}
+For a fixed policy and task distribution, let $v_\ell=\sigma_\ell^2$ and let $\mathcal D$ be the predeclared joint calibration domain. We assume that the joint expected throughput loss obeys $\mathcal L(v)\approx\sum_\ell s_\ell v_\ell$ throughout $\mathcal D$, with negligible interaction residual at the declared practical tolerance. In particular, the single-layer restrictions satisfy
+\begin{equation}
+ L_{\ell}(\sigma_{\ell})\approx s_{\ell}\sigma_{\ell}^{2},\qquad s_{\ell}>0.
+\end{equation}
+\end{assumption}
+Single-layer fits estimate the coefficients but do not establish joint additivity. Joint perturbation data must validate the sum, and every tested allocation must remain inside the calibrated domain. Coefficients measured on a clean frozen policy do not automatically transfer to retrained policies.
+
+\begin{theorem}[Optimal allocation for the local surrogate]\label{thm:allocation}
+For positive constants $s_\ell$ and $\Delta_\ell$, let $R>0$ be the fixed total per-release zCDP budget. Define the surrogate $F(\rho)=\sum_\ell s_\ell\Delta_\ell^2/(2\rho_\ell)$. Its unique minimizer over $\rho_{\ell}>0$ with $\sum_{\ell}\rho_{\ell}=R$ is
+\begin{equation}
+ \boxed{
+ \rho_{\ell}^{*}
+ =R\frac{\Delta_{\ell}\sqrt{s_{\ell}}}
+ {\sum_{k\in\mathcal L}\Delta_{k}\sqrt{s_k}}
+ }.
+ \label{eq:allocation}
+\end{equation}
+\end{theorem}
+\noindent Proof: Appendix~\ref{app:proof2}.
+
+The theorem exactly optimizes the mathematical surrogate; its empirical validity remains unestablished. It does not assert global optimality for the true MARL objective. RQ2 therefore compares the derived allocation with uniform privacy and a calibration-only empirical static oracle on held-out seeds.
+
+\section{Experimental Protocol}\label{sec:experiments}
+\subsection{Setup and Evaluation Protocol}
+The primary benchmark is Robotic Warehouse (RWARE) \cite{papoudakis2021benchmarking}. The full evaluation uses at most one additional benchmark only if it tests a transfer property unavailable in RWARE. The primary utility metric is warehouse throughput. The privacy metric is composed $\epsilon_W$ at fixed $\delta$ and declared $W$. Mechanism diagnostics report coordination-edge precision, recall, and F1 relative to clean-message grouping. Systems measurements report sender payload bytes, network payload bytes, and decision latency. The package predeclares calibration seeds, disjoint confirmatory seeds, effect-size reporting, confidence intervals, and the smallest effect of interest.
+
+\subsection{RQ1: Does Layer-Specific Privacy Sensitivity Exist and Cause the Gain?}
+RQ1 first perturbs each semantic layer separately on frozen clean policies under equal layer privacy expenditure. It then maps a fixed-total-budget allocation simplex. Finally, retrained factorial controls vary privacy allocation and alignment weights independently and compare static heterogeneous, matched-random, and public-contextual schedules. Phase B is prohibited if the local surrogate, nonuniform allocation headroom, or independent privacy-allocation effect fails the predeclared gate.
+
+\subsection{RQ2: Does Layer-Aware Allocation Improve the Matched-Budget Frontier?}
+RQ2 trains uniform, theorem-derived, calibration-oracle, and clean policies on a disjoint confirmatory seed set. Every private method at a given frontier point uses identical total per-release $\rho$, $W$, and $\delta$. The primary comparison tests the derived allocation against uniform privacy at the predeclared operating point and reports paired uncertainty, effect size, Holm-adjusted significance, and oracle-gap closure.
+
+\subsection{RQ3: Does the Frozen Allocation Generalize?}
+RQ3 freezes Phase B policies and privacy allocation before evaluating fleet scale, warehouse difficulty, and communication staleness. No stress condition receives allocation retuning. A second benchmark is included only if RWARE cannot represent a required transfer condition.
+
+\section{Audit Findings and Evidence Status}
+The configured fit uses standard deviations at most $s_{\max}=0.75$ and clipping radii $C_\ell=1$. All three simultaneously private layers can lie in this range only if
+\begin{equation}
+ R\geq\sum_{\ell\in\mathcal L}\frac{(2C_\ell)^2}{2s_{\max}^2}=\frac{32}{3}.
+\end{equation}
+Indeed, each variance restriction implies its corresponding lower bound on $\rho_\ell$, and summing proves necessity. Allocating these lower bounds and any remaining resource proves sufficiency for this upper-noise restriction alone. The proposed 20-release bounds $\epsilon_W\in\{5,10,20,50\}$ at $\delta=10^{-5}$ imply $R\in\{0.02248,0.07752,0.24655,0.99010\}$, all below $32/3$. These are accountant calculations, not measured task results. Raising the fit range without data would not resolve this failure.
+
+No raw training or evaluation results accompany the audited source package. Therefore, no empirical frontier, performance table, significance claim, or final abstract result is available. The primary empirical comparison must report throughput in requested-shelf deliveries per environment step, a paired mean difference with a 95\% confidence interval, and the episode-level privacy bound. The nominal $\epsilon_W=20$ setting has an episode bound of approximately $198.62$ for 500 releases, which materially limits its privacy interpretation.
+
+\section{Limitations and Conclusion}
+The privacy analysis applies to ideal Gaussian communication releases under fixed nonprotected input streams. It excludes physical trajectory privacy and training privacy. Local single-layer fits do not establish joint additivity or transfer to retrained policies. The present calibration domain cannot support the configured private operating points, so confirmatory execution must stop until the mechanism or its empirically validated surrogate changes. The source package does not contain completed external-baseline comparisons or robotics results. The allocation theorem supplies a conditional mathematical reference, while the practical value of heterogeneous allocation remains an open experimental question.
+
+\appendix
+\section{Proofs}
+\subsection{Clipping and transcript privacy}\label{app:proof1}
+\begin{proof}
+
+Clipping places both adjacent layer outputs inside the radius-$C_{\ell}$ Euclidean ball, so the triangle inequality bounds their distance by $2C_{\ell}$. Equal-covariance Gaussian outputs have order-$\alpha$ Renyi divergence $\alpha\|\mu-\mu'\|_2^2/(2\sigma_{\ell,t}^2)$, which is at most $\alpha\rho_{\ell,t}$. zCDP composes additively across layers and releases. Finally, minimizing the standard Renyi-DP conversion $\rho_W\alpha+\log(1/\delta)/(\alpha-1)$ over $\alpha>1$ yields the stated $\epsilon_W$. This uses the Gaussian and adaptive composition results of Bun and Steinke \cite{bun2016zcdp}. The total bound is deterministic across all histories. The case $\rho_W=0$ follows by continuity.
+
+\end{proof}
+\subsection{Surrogate allocation}\label{app:proof2}
+\begin{proof}
+
+By the definition of the surrogate and $\sigma_{\ell}^{2}=\Delta_{\ell}^{2}/(2\rho_{\ell})$,
+\begin{equation}
+ L(\rho)=\sum_{\ell}\frac{s_{\ell}\Delta_{\ell}^{2}}{2\rho_{\ell}}.
+\end{equation}
+Let $b_{\ell}=s_{\ell}\Delta_{\ell}^{2}/2>0$. The objective is strictly convex because $\partial^2(b_{\ell}/\rho_{\ell})/\partial\rho_{\ell}^2=2b_{\ell}/\rho_{\ell}^3>0$. For Lagrangian $\sum_{\ell}b_{\ell}/\rho_{\ell}+\nu(\sum_{\ell}\rho_{\ell}-R)$, stationarity gives $\rho_{\ell}=\sqrt{b_{\ell}/\nu}$. Enforcing the budget constraint and substituting $\sqrt{b_{\ell}}=\Delta_{\ell}\sqrt{s_{\ell}}/\sqrt{2}$ yields Eq.~\eqref{eq:allocation}. Strict convexity establishes uniqueness.
+ The objective diverges at every boundary where a positive coefficient receives zero budget, so the feasible stationary point attains the minimum. Its value is $F^*=(\sum_\ell\Delta_\ell\sqrt{s_\ell})^2/(2R)$. If a coefficient is zero, uniqueness on the stated strictly positive domain need not hold; the theorem deliberately excludes that case. Equal products $\Delta_\ell\sqrt{s_\ell}$ yield uniform allocation. This proof concerns the surrogate alone, not physical throughput.
+\end{proof}
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

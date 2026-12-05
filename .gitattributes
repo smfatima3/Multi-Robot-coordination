@@ -1,0 +1,2 @@
+# Evidence receipts hash the original bytes, including line endings.
+* -text

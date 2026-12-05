@@ -1,0 +1,22 @@
+{
+  "privacy_horizon_releases": 500,
+  "claim_scope": "sender_message_fixed_input_episode_cap",
+  "collection_design_passed": true,
+  "empirical_validation": "PENDING_DATA",
+  "rho_min": 8.992469608559975e-05,
+  "rho_max": 0.03168325116159918,
+  "layer_noise_ranges": {
+    "global": [
+      7.945113903647997,
+      149.13360235634747
+    ],
+    "zone": [
+      7.945113903647997,
+      149.13360235634747
+    ],
+    "individual": [
+      7.945113903647997,
+      149.13360235634747
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+Causal public-priority allocation for weight-sensitive dispatch
+
+Question and comparison
+
+Can a sender improve priority-weighted delivery delay by changing the privacy cap at a chronological deadline after seeing the public urgency flag? Compare two encoders with the same information, arbitrary message alphabet, causal state, and public flag. One has a chronological vector of per-slot pure-DP ceilings c_1,...,c_H fixed before future flags and future geometry are known, with sum at most E. The other may assign a high-role cap a and an ordinary-role cap b. It sees only the current and previous flags. Exactly one of H slots is urgent, uniformly selected independently of all private orders. Thus every possible public flag sequence incurs a+(H-1)b <= E. The role-aware policy can be implemented without look-ahead.
+
+Each order is an independent, balanced binary shelf request. Each order arrives at its own slot, becomes visible to the sender, and remains hidden from the carrier before its first choice. Earlier bits, public geometry, current priority and the prior receiver history contain no information about this new bit. The two carrier observations for opposite requests must match before dispatch. The carrier chooses before the next message. Side channels revealing the current order, correlated future orders, retreat to earlier decisions, shared traffic coupling between jobs, or a sender that knows the future order change the problem.
+
+The endpoint is the expected elapsed time from each dispatch to its completed delivery, weighted by service priority and divided by total weight. Each order receives a positive weight in the main analysis. Jobs use the same held-out physical geometry distribution independently of the urgency assignment. The scheduled five decisions are an analytical composition of physical per-order trajectories; no five-order shared-fleet sequence was executed. A priority-only endpoint is provided separately as a limiting case.
+
+Bound on an arbitrary causal encoder
+
+At a given deadline, conditional on the public history, the new bit is a fair coin. Let Y be the receiver's decision and write u=P(Y=1 | bit=1), v=P(Y=1 | bit=0). A release with local pure-DP ceiling c preserves the two inequalities u <= exp(c)v and 1-v <= exp(c)(1-u) through arbitrary receiver post-processing. Adding these inequalities gives 1+u-v <= exp(c)(1-u+v). Hence success s=(1+u-v)/2 <= exp(c)/(1+exp(c)) = p(c). This applies to arbitrary causal encodings, including ones that depend on the flag or re-encode previous orders, provided the conditional current-bit channel is private under the stated ceiling. No earlier message can reveal a not-yet-generated independent bit. Binary randomized response attains equality, by transmitting the current bit with probability p(c).
+
+The gain in time from choosing the correct bay depends on geometry, and is the same for the two opposite requests within each geometry and heading. The saved trajectories establish C=22 mean steps for a correct first choice and M=38 for a wrong first choice. Conditional success cannot exceed p(c) at any geometry; randomized response attains that success at every one. Under a deterministic role-based cap the weighted mean time is therefore M - (M-C)*s, where s is the priority-weighted success probability. Every stored trajectory eventually delivers. This measures time and on-time choice, rather than additional completed shelves in a fixed-horizon fleet rollout.
+
+Optimal fixed chronological result
+
+Every chronological slot has the same expected service weight, irrespective of its fixed cap. Thus the expected priority-weighted accuracy of any fixed schedule is at most (1/H) sum_t p(c_t). The function p is increasing, with p'=p(1-p)>0 and p''=p(1-p)(1-2p)<0 for c>0. Jensen's inequality and the total cap give (1/H) sum_t p(c_t) <= p(E/H). Equality is attained by an equal split and randomized response. A cap schedule randomized independently of the flags and private stream obeys the same bound by conditioning on the schedule. Encoding the urgent coordinate first, duplicating it, or selecting arbitrary features cannot overcome the current slot's binary decision bound.
+
+Strict positive result under role-based caps
+
+Let the weights be U>L>=0. Using cap a at the urgent slot and b at each other slot gives weighted accuracy
+
+   [U p(a)+(H-1)L p(b)]/[U+(H-1)L].
+
+Start with a=b=E/H. Raise a by h and lower each b by h/(H-1). For E>0, U>L and H>=2, the derivative of the numerator at h=0 is (U-L)p'(E/H)>0. Therefore a causal role-based allocation strictly improves priority-weighted dispatch over every admissible fixed chronological schedule. At equal weights, the equal split is optimal. When E=0 the schedules coincide. The bound does not require a special alphabet or a weak fixed sender.
+
+We optimized this two-cap family by concavity. Either b=0 or U p'(a)=L p'(b), with a+(H-1)b=E. This optimum is for allocations using the priority roles; a controller with additional freedom to vary caps by physical geometry or other information could do better. The event-indexed fixed baseline preassigns the same a to the urgent event and b to ordinary events, with exactly the same causal releases and outcomes. Under that more flexible definition of fixed-budget sending, the incremental adaptive advantage is zero. There is no general impossibility theorem for all fixed episode-budget encoders.
+
+Privacy and numerical checks
+
+For each fixed public flag/geometry path, binary randomized response has a likelihood ratio at most exp(c_t) at step t. Composition bounds the likelihood ratio of the sender's complete transcript by exp(sum_t c_t) <= exp(E) for arbitrary replacement of the entire input bit vector. Opposite input vectors and a common output attain the maximum ratio. The public role is assumed exogenous to every protected order bit. The role label, timing and causal release law cannot use an unprotected look at the private order to choose a cap. Physical robot motion is outside the privacy claim.
+
+check.py confirms for all tested budgets and urgency positions that the worst transcript loss equals E by enumerating all 32 private order vectors and 32 output vectors. It checks the fixed allocation bound on a 15-unit simplex and the role-based first-order solution against a dense one-dimensional grid. It also verifies the stored simulation trace hash, the 12 pairs of observation-identical request twins and both possible first-bay choices for each twin. Intervals over random seeds would misrepresent these exact finite-design expectations. The pure-DP binary sender differs from V8's per-layer Gaussian sender. The calculations establish a scoped proposition on temporal allocation and do not establish a learned V8 warehouse throughput effect.
+
+Reproduce from the project root
+
+   python work/causal_allocation_bound/check.py
+
+Uses the standard library, work/receiver_payload_cpu/simulator_trajectories.csv and the local protocol.json. Results, per-role times, the fixed event baseline, input hashes and sensitivity points are in results.json.

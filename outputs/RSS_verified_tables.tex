@@ -1,0 +1,76 @@
+\begin{table}[t]
+\centering
+\caption{Requested shelves delivered by the original four-robot V8 policies. Each condition includes 256 episodes of 500 steps (32 resets per training seed).}
+\label{tab:rss-v8-native}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrr}
+\hline
+Condition & Total & Episodes $>0$ & Mean/episode \\
+\hline
+Clean live & 2 & 2 & 0.0078 \\
+Clean masked & 2 & 2 & 0.0078 \\
+Clean shuffled & 2 & 2 & 0.0078 \\
+Private live & 2 & 2 & 0.0078 \\
+Private masked & 2 & 2 & 0.0078 \\
+Private shuffled & 2 & 2 & 0.0078 \\
+Uniform random & 7 & 7 & 0.0273 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Two-bay dispatch using frozen V8 encoders. Rows show the percentage of scout messages admitted, first-target accuracy with the shelf payload (\%), and mean delivery steps for each payload. Self-state accuracy was 50\% throughout. $W$ is the number of releases in the budget calibration. Only the dispatch release affects the decision.}
+\label{tab:rss-v8-dispatch}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llrrrr}
+\hline
+Release & Gate & Admit & Acc. & Self & Shelf \\
+\hline
+Clean & Native & 43.75 & 71.875 & 30.000 & 26.500 \\
+Clean & Open & 100.00 & 100.000 & 30.000 & 22.000 \\
+$W{=}500$ & Native & 0.00 & 50.000 & 30.000 & 30.000 \\
+$W{=}500$ & Open & 100.00 & 50.019 & 30.000 & 29.997 \\
+$W{=}1$ & Native & 0.00 & 50.000 & 30.000 & 30.000 \\
+$W{=}1$ & Open & 100.00 & 50.420 & 30.000 & 29.933 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Four-robot dispatch pilot. All six conditions used the same 20 held-out resets of one warehouse layout, with 500 steps per episode. The last row removes rack ownership as well as communication.}
+\label{tab:rss-warehouse-pilot}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrr}
+\hline
+Condition & Deliveries & Mean/episode \\
+\hline
+Clean dense & 459 & 22.95 \\
+Masked & 371 & 18.55 \\
+Scrambled dense & 348 & 17.40 \\
+Clean sparse & 336 & 16.80 \\
+Private sparse & 380 & 19.00 \\
+Local, unrestricted racks & 551 & 27.55 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Fresh four-robot cohort on the same layout. Live and masked columns are total deliveries over 24 resets. Effects are additional deliveries per 500 steps, with 95\% paired-reset percentile intervals.}
+\label{tab:rss-rack-roles}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}
+\hline
+Racks & Live & Masked & Effect & 95\% interval \\
+\hline
+Assigned & 548 & 432 & +4.83 & $[1.71,8.25]$ \\
+Unrestricted & 602 & 635 & -1.38 & $[-5.96,3.62]$ \\
+\hline
+\end{tabular}
+\end{table}

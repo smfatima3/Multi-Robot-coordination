@@ -1,0 +1,9 @@
+method:
+  name: static_heterogeneous
+privacy:
+  enabled: true
+  allocation_mode: static
+  allocation_fractions:
+    global: 0.45
+    zone: 0.3
+    individual: 0.25

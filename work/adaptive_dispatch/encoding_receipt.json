@@ -1,0 +1,16 @@
+{
+  "allocations": 1024,
+  "budgets": [
+    5,
+    10,
+    20,
+    50
+  ],
+  "calibrations": [
+    1,
+    500
+  ],
+  "method": "same noise on each coordinate; float64 V8 privatize_messages vs joint isotropic mechanism",
+  "maximum_absolute_numeric_difference": 4.547473508864641e-13,
+  "scalar_comparisons": 3145728
+}

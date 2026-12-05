@@ -1,0 +1,360 @@
+{
+  "study": "deadline_rss",
+  "trajectories": 50,
+  "totals": {
+    "deliveries": 827,
+    "gate_inputs": 1000
+  },
+  "records": [
+    {
+      "split": "e1",
+      "seed": 1500000,
+      "arm": "masked",
+      "deliveries": 22,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e1",
+      "seed": 1510000,
+      "arm": "masked",
+      "deliveries": 22,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1600000,
+      "arm": "all",
+      "deliveries": 21,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1600000,
+      "arm": "clean",
+      "deliveries": 21,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1600000,
+      "arm": "local",
+      "deliveries": 21,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1600000,
+      "arm": "masked",
+      "deliveries": 21,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1600000,
+      "arm": "planner",
+      "deliveries": 21,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1600000,
+      "arm": "proposed",
+      "deliveries": 21,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1600000,
+      "arm": "random",
+      "deliveries": 23,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1600000,
+      "arm": "urgent",
+      "deliveries": 21,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1610000,
+      "arm": "all",
+      "deliveries": 20,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1610000,
+      "arm": "clean",
+      "deliveries": 20,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1610000,
+      "arm": "local",
+      "deliveries": 20,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1610000,
+      "arm": "masked",
+      "deliveries": 8,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1610000,
+      "arm": "planner",
+      "deliveries": 20,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1610000,
+      "arm": "proposed",
+      "deliveries": 20,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1610000,
+      "arm": "random",
+      "deliveries": 20,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e2",
+      "seed": 1610000,
+      "arm": "urgent",
+      "deliveries": 25,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1760000,
+      "arm": "all",
+      "deliveries": 6,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1760000,
+      "arm": "local",
+      "deliveries": 6,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1760000,
+      "arm": "masked",
+      "deliveries": 6,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1760000,
+      "arm": "proposed",
+      "deliveries": 6,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1740000,
+      "arm": "all",
+      "deliveries": 24,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1740000,
+      "arm": "local",
+      "deliveries": 24,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1740000,
+      "arm": "masked",
+      "deliveries": 19,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1740000,
+      "arm": "proposed",
+      "deliveries": 24,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1770000,
+      "arm": "all",
+      "deliveries": 7,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1770000,
+      "arm": "local",
+      "deliveries": 7,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1770000,
+      "arm": "masked",
+      "deliveries": 7,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1770000,
+      "arm": "proposed",
+      "deliveries": 7,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1750000,
+      "arm": "all",
+      "deliveries": 8,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1750000,
+      "arm": "local",
+      "deliveries": 8,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1750000,
+      "arm": "masked",
+      "deliveries": 12,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1750000,
+      "arm": "proposed",
+      "deliveries": 14,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1720000,
+      "arm": "all",
+      "deliveries": 23,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1720000,
+      "arm": "local",
+      "deliveries": 23,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1720000,
+      "arm": "masked",
+      "deliveries": 19,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1720000,
+      "arm": "proposed",
+      "deliveries": 23,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1700000,
+      "arm": "all",
+      "deliveries": 21,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1700000,
+      "arm": "local",
+      "deliveries": 21,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1700000,
+      "arm": "masked",
+      "deliveries": 19,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1700000,
+      "arm": "proposed",
+      "deliveries": 21,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1730000,
+      "arm": "all",
+      "deliveries": 6,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1730000,
+      "arm": "local",
+      "deliveries": 6,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1730000,
+      "arm": "masked",
+      "deliveries": 15,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1730000,
+      "arm": "proposed",
+      "deliveries": 6,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1710000,
+      "arm": "all",
+      "deliveries": 16,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1710000,
+      "arm": "local",
+      "deliveries": 16,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1710000,
+      "arm": "masked",
+      "deliveries": 24,
+      "gate_inputs": 20
+    },
+    {
+      "split": "e3",
+      "seed": 1710000,
+      "arm": "proposed",
+      "deliveries": 16,
+      "gate_inputs": 20
+    }
+  ]
+}

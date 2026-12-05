@@ -1,0 +1,107 @@
+project:
+  name: icra_paper1_layer_privacy
+  results_dir: results
+  logs_dir: logs
+environment:
+  id: rware-small-4ag-v2
+  sensor_range: 2
+  request_queue_size: 4
+  max_steps: 500
+  max_inactivity_steps: 500
+  num_envs: 8
+  reward_type: global
+  observation_type: dict
+  normalised_coordinates: false
+  msg_bits: 0
+contexts:
+  names:
+  - global
+  - zone
+  - individual
+  zone_quadrants: 4
+model:
+  embedding_dim: 32
+  encoder_hidden:
+  - 64
+  - 64
+  actor_hidden:
+  - 128
+  - 128
+  critic_hidden:
+  - 128
+  - 128
+  activation: tanh
+  alignment_threshold: 0.9
+  alignment_weights:
+    global: 0.3333333333333333
+    zone: 0.3333333333333333
+    individual: 0.3333333333333333
+  message_clip_norms:
+    global: 1.0
+    zone: 1.0
+    individual: 1.0
+  group_feature_layer: individual
+privacy:
+  enabled: false
+  accountant: zcdp
+  delta: 1.0e-05
+  total_rho_per_release: 0.05
+  window_releases: 500
+  allocation_mode: uniform
+  allocation_fractions:
+    global: 0.3333333333333333
+    zone: 0.3333333333333333
+    individual: 0.3333333333333333
+  random_allocations:
+  - global: 0.55
+    zone: 0.3
+    individual: 0.15
+  - global: 0.15
+    zone: 0.3
+    individual: 0.55
+  random_probabilities:
+  - 0.75
+  - 0.25
+  contextual_public_progress_threshold: 0.75
+  contextual_early:
+    global: 0.55
+    zone: 0.3
+    individual: 0.15
+  contextual_late:
+    global: 0.15
+    zone: 0.3
+    individual: 0.55
+  claim_scope: sender_message_fixed_input_episode_cap
+diagnostic:
+  extra_noise_layer: null
+  extra_noise_std: 0.0
+training:
+  total_environment_steps: 32768
+  rollout_steps: 128
+  update_epochs: 4
+  minibatch_env_steps: 256
+  gamma: 0.99
+  gae_lambda: 0.95
+  learning_rate: 0.00025
+  anneal_learning_rate: true
+  clip_coef: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  max_grad_norm: 0.5
+  normalize_advantage: true
+  device: cpu
+  deterministic_torch: true
+  checkpoint_every_updates: 100
+  allow_tf32: false
+  fused_optimizer: false
+  cpu_threads: 1
+evaluation:
+  episodes: 256
+  deterministic_policy: true
+  record_step_metrics: false
+statistics:
+  confidence_level: 0.95
+  bootstrap_iterations: 10000
+  smallest_effect_of_interest_relative_throughput: 0.03
+method:
+  name: clean_hierarchy

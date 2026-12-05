@@ -1,0 +1,40 @@
+Private reports and warehouse service deadlines
+
+This archive preserves project-relative paths. Extract it and run from its root
+using standard Python 3.13 with the following dependencies.
+
+python -m pip install rware==2.0.0 numpy==2.3.0 gymnasium==1.4.0 networkx==3.5 PyYAML==6.0.2
+python -m unittest discover -s work/deadline_rss -p "test*.py"
+python work/deadline_rss/analysis.py
+python work/deadline_rss/audit.py
+python work/deadline_rss/paper_report.py
+
+The original Modal job used 12 single-CPU containers, sampled public warehouse
+jobs at moderate and peak load, and sent their native traces to the local runner.
+All task lists, source digests, model parameters, comparator selection and final
+sample sizes are in source.json, model.json and lock.json under work/deadline_rss.
+The type of test, seeds, pass criteria, workload and competence rule are in
+protocol.json, runner.py and the included full-paper experiment plan. The
+auditor checks both receivers' features and deadline outcomes using saved jobs
+and native scores. It reruns a complete trajectory per final design cell.
+
+For a fresh simulation, use a fresh extraction and rename runs and traces under
+work/deadline_rss in that extraction. Change no inputs, dependency versions or
+study seeds. Keep the locks as a check on development reproducibility. The
+following command runs the same entry point on a local CPU.
+
+python work/deadline_rss/runner.py --backend local --stage all --workers 4
+
+To use Modal, install modal==1.5.4 and configure your own authorized profile,
+then use the command below. Source files and frozen controller inputs are the
+only local data mounted into the containers. Profiles and tokens stay on the
+client. The optional application report identifies the original execution.
+
+python work/deadline_rss/runner.py --backend modal --stage all
+
+CPU-only runs on another platform can record a different runtime string, which
+changes receipt hashes. Reconstruct model/design in a fresh output directory if
+the validation file hashes differ across platforms. Compare native actions,
+event times, exact job manifests and reported paired estimates for reproduction.
+The local cold/warm mixed latency sample is a descriptive microbenchmark and
+will vary with hardware, cache state and scheduling.

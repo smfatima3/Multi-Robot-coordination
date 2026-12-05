@@ -1,0 +1,35 @@
+RSS experiment evidence, 3 December 2026
+
+Unzip into a new directory and work from its root. manifest.json records SHA-256 and size for each payload. The companion RSS_revision_Colab.ipynb verifies the archive, displays the warehouse outcomes and can optionally replay the ownership experiment in an isolated directory. The pilot training/experiment notebook is outputs/RSS_four_robot_dispatch_pilot.ipynb. Fresh simulation needs only CPU. All original Modal training artifacts are historical downloads.
+
+Reading the evidence
+
+outputs/RSS_revision_audit.txt explains the scope, historical comparisons, completed controls and outstanding external evaluations. work/revision_audit/versions_benchmarks.txt covers exact model versions and primary sources. outputs/RSS_peer_message_results.tex includes the tables and references the supplied PDF figure. It is an experimental-results insert, not a 5+1-page submission.
+
+outputs/RSS_Modal_full_evidence.zip contains all eight native checkpoints, run manifests and original rollout traces. work/revision_audit/full_e1_recheck.json is the independent recomputation. outputs/RSS_Modal_episodes.csv identifies the training seed, held-out reset, arm and checkpoint for each row.
+
+work/receiver_payload_cpu contains the 2x2 readouts, analytic open-gate expectations, 48 deterministic delivery trajectories, Monte Carlo blocks, per-checkpoint summaries and density-matched payload controls. Window zero denotes clean messages. Counts of noise draws, physical trajectories and checkpoint replicates have different denominators.
+
+outputs/RSS_four_robot_dispatch_pilot_evidence.zip contains the 20-reset pilot plus its development table, traces and receipt. work/warehouse_colab_pilot/ownership/results.json gives per-seed delivery counts, all contrasts, the original-pilot addendum and the fresh 24-reset cohort. The surrounding npz files contain 116 new 500-step action/event traces. Previously measured pilot arms were reused. To rerun the pilot from scratch select a CPU runtime and run the single code cell of the pilot notebook. It exports a new evidence ZIP to a unique folder.
+
+The 20-reset pilot's primary paired interval uses bootstrap seed 195991. Its post hoc ownership addendum uses seed 254197 for all factorial comparisons, including the pre-existing assigned arm. The repeated point estimate is identical. Finite-bootstrap endpoints may differ slightly. Use the original pilot receipt for its primary interval.
+
+Other earlier evidence is in outputs/RSS_coordination_evidence.zip (two-bay, four-robot scripted and supervised dispatch) and outputs/RSS_adaptive_allocation_evidence.zip (public-priority allocation, fixed-priority encoder and two-order comparison). work/evidence/historical has the recovered prior-paper statistics, original source hashes and a regeneration command in recompute.py. The original author files are required to repeat that historical extraction. No new rollout is implied.
+
+Local verification commands
+
+Use Python on the workspace virtual environment, or an equivalent environment after extraction. The local CPU runs used Python 3.13.3, numpy 2.3.0, scipy 1.15.3, torch 2.13.0 (CPU), RWARE 2.0.0, gymnasium 1.4.0, networkx 3.5 and PyYAML 6.0.2. The frozen Modal training had its own environment. All commands below use the extracted root as their working directory. In the original Windows workspace use work/rware_env/Scripts/python in place of python.
+
+python work/modal_job/verify_evidence.py outputs/RSS_Modal_full_evidence.zip
+python work/revision_audit/verify_pilot.py outputs/RSS_four_robot_dispatch_pilot_evidence.zip pilot_recheck.json
+python work/revision_audit/verify_revision.py
+python work/revision_audit/build_tables.py
+python work/review/check_edge_bound.py work/v8/icra_paper1_experiments
+
+For an independent new run use a second extraction, preserving the first as reference. run.py and density_control.py regenerate their own output files. For ownership.py, an existing complete trace is reused after validation. For a fresh replay of that study use a second directory without the ownership/ results subdirectory; keep the parent scripts and frozen pilot evidence. The companion notebook prepares this second directory automatically when its replay option is enabled.
+
+python work/receiver_payload_cpu/run.py
+python work/receiver_payload_cpu/density_control.py
+python work/warehouse_colab_pilot/ownership.py
+
+The original diagnostic code and trainer inputs are in work/modal_job/inputs. Never re-run a paid training job simply to inspect its saved results. The pinned V8 archive there contains the historical full-calibration launcher sources; its filename and SHA are validated by the receiver experiments. The review's E3/E4 positive allocation and transfer families have not been run.

@@ -1,0 +1,49 @@
+{
+  "layout": "side",
+  "seed": 904117,
+  "key": "ff5b4f1a3e256bb9ab8034ae9c3f7d8beba9a8819adffbcea0206bc6e6d18216",
+  "original_sha256": "e89071c186b0949f1eaf64cdf7f28c53c6b93e6dcd05815b822c1140564b4f9b",
+  "traces": {
+    "factual": "706230337bebf82c670234910d2b4dffa06414c2da6684b6f299c5436733ddd7",
+    "omit-0-2": "aea003c31790033ecf79de1e3bc9251508d787c751f2a32f418e00276578b47a",
+    "omit-100-1": "bfe19fde46bece7152edeff291a98dc6497620ad65a47e59dda3680275ac1634"
+  },
+  "rows": [
+    {
+      "t": 0,
+      "robot": 2,
+      "shelf_id": 35,
+      "distance": 6,
+      "factual_target_time": 22,
+      "factual_target_100": 1,
+      "factual_target_500": 1,
+      "factual_total": 17,
+      "factual_window": 4,
+      "factual_pickup_time": 7,
+      "omitted_target_time": 179,
+      "omitted_target_100": 0,
+      "omitted_target_500": 1,
+      "omitted_total": 15,
+      "omitted_window": 3,
+      "omitted_pickup_time": 64
+    },
+    {
+      "t": 100,
+      "robot": 1,
+      "shelf_id": 34,
+      "distance": 7,
+      "factual_target_time": 131,
+      "factual_target_100": 1,
+      "factual_target_500": 1,
+      "factual_total": 17,
+      "factual_window": 6,
+      "factual_pickup_time": 109,
+      "omitted_target_time": 151,
+      "omitted_target_100": 1,
+      "omitted_target_500": 1,
+      "omitted_total": 11,
+      "omitted_window": 5,
+      "omitted_pickup_time": 137
+    }
+  ]
+}

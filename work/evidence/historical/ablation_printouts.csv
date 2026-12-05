@@ -1,0 +1,16 @@
+notebook,cell_index,arm,training_seed,printed_rate
+adjacent,13,deadline,0,0.702
+adjacent,13,deadline,2,0.730
+adjacent,13,deadline,4,0.685
+adjacent,13,density,0,0.704
+adjacent,13,density,2,0.712
+adjacent,13,density,4,0.690
+adjacent,25,both,0,0.661
+adjacent,25,both,2,0.701
+adjacent,25,both,4,0.699
+adjacent,25,deadline,0,0.702
+adjacent,25,deadline,2,0.703
+adjacent,25,deadline,4,0.703
+adjacent,25,density,0,0.705
+adjacent,25,density,2,0.713
+adjacent,25,density,4,0.690

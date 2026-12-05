@@ -1,0 +1,37 @@
+Novelty and contribution assessment for the RSS revision
+4 December 2026
+
+Assessment
+
+This is a credible empirical Science-paper submission on the value of private peer reports in multi-robot dispatch. The question matters to a defined robotics community. The evidence is strongest for a controlled timing prediction and for measuring service of a particular outstanding order after a report corrects a receiver's decision. Claims about a new privacy mechanism, a general message-valuation algorithm, or a deployable communication policy would require different evidence.
+
+Closest precedents and the specific overlap
+
+Unhelkar and Shah, ConTaCT (AAAI 2016), model what teammates know to decide whether communicating will improve a task under a hard time limit. The idea that a receiver's knowledge matters for time-critical communication predates this study. https://dspace.mit.edu/entities/publication/b988967c-4ae5-45d3-9b42-59ea282a1791
+
+Marcotte, Wang, Mehta and Olson, Optimizing Multi-Robot Communication under Bandwidth Constraints, Algorithm 2, forward-simulate the same sampled world without and with a candidate observation and use the predicted change in team reward to value it. This is a direct methodological precedent for the counterfactual comparison. Their reported reward is used to choose communications. Our simulator replay tracks a particular outstanding request through the native queue and separately counts every other completion. https://april.eecs.umich.edu/media/pdfs/marcotte2019auro.pdf
+
+Trombetta, Capello, Shell and Rossi (IEEE Robotics and Automation Letters 2026) use local information and beliefs to decide when requesting peers' observations is worth its cost. Their warehouse case concerns two robots reaching a rendezvous. It exposes direct overlap with claims about predicting when local knowledge is insufficient. https://doi.org/10.1109/LRA.2026.3703246
+
+Chen et al. (UAI 2023) study symbolic private communication in cooperative reach-avoid planning and relate privacy-induced performance loss to the total correlation of agents' state-action processes. Zhao et al.'s DPMAC (IJCAI 2023) already studies private communication for cooperative MARL. The privacy budget here specifies a controlled channel for the experiment. https://proceedings.mlr.press/v216/chen23e.html and https://ijcai.org/proceedings/2023/516
+
+Abbas et al. (ICMLA 2023) compare communicative and noncommunicative MARL frameworks on cooperative warehouse tasks. Ren, Li and Huang (Transportation Research Part E 2026) study continuing warehouse pickup and delivery under uncertain transmission delays. These studies establish that warehouse evaluations of communication and delivery performance are themselves familiar. https://research.tus.ie/en/publications/benchmarking-communicative-reinforcement-learning-frameworks-on-m/ and https://doi.org/10.1016/j.tre.2026.104900
+
+Contribution supported by the current experiments
+
+The prospective single-order experiment specified the information available to the receiver and a practical effect margin before examining the outcomes. Across 768 matched starts, a fixed-budget randomized channel improved on-time delivery by 36.5 percentage points without an advance rack cue and 2.1 points with an 80%-reliable cue. The design makes the direction of the result plausible in advance. Demonstrating the size of both effects and meeting the equivalence criterion add evidence beyond that intuition.
+
+The continuous experiment preserved a replenishing native queue and four mobile robots. The full private policy targeted to receivers lacking a recent rack lead yielded −0.26 deliveries per shift relative to masking, simultaneous interval −1.70 to +1.16. A subsequent retrospective study withheld one receiver's incoming reports at each of 182 decisions where the report had redirected it to a genuinely requested shelf. Each replay followed the same outstanding native request and counted all other deliveries. By 100 steps the focal order had been served in 175 versus 142 paired comparisons. By shift end those counts were 178 versus 168. These are separate decision-level counterfactuals, some sharing a start. Summing the contrasts does not estimate an alternative fleet policy's total deliveries.
+
+The focal-order completion gap narrowed with time. The effect on all team deliveries among corrected decisions was +0.36 [0.19, 0.53] over 100 steps and +0.51 [−0.54, 1.51] by shift end, using exploratory start-cluster intervals. The shift-end estimate has greater uncertainty. These estimates do not establish that the aggregate fleet benefit declined. The single- and continuous-order tasks use different fixed privacy mechanisms and budgets. The continuous packet guarantee conditions on public inputs and excludes physical trajectories.
+
+A contribution statement for the paper
+
+We test how a receiver's prior rack information changes the deadline value of a fixed-budget private peer channel. In a continuing warehouse, we replay individual report omissions from matched decision histories and trace both the original pending order and all other deliveries. The results distinguish a measurable increase in near-term order service after a corrected decision from the uncertain effect of enabling the communication policy across an entire shift.
+
+Reviewer judgment
+
+I would submit the study framed this way. On the published rubric I would assign 3/4 to the value of the hypothesis and 3/4 to feasibility of the conclusion. This is a targeted search of primary sources, not proof of priority. The largest open contribution question concerns generalization to decisions a robot can identify before receiving a report. A prospective comparison on unseen starts, preferably under another competent dispatch rule, could compare an observable prediction of order urgency and local information against a simple local-information-only rule at the same release schedule and budget. It would score all eligible decisions, including ineffective and harmful ones. This is a proposed extension.
+
+RSS rubric https://roboticsconference.org/information/reviewer-guidelines/
+Local evidence RSS_prospective_dispatch_results.txt, RSS_continuous_transfer_results.txt and RSS_rack_choice_conversion.txt.

@@ -1,0 +1,141 @@
+{
+  "train_combinations": 40,
+  "test_combinations": 24,
+  "unique_real_rollouts": 48,
+  "predicted_cells": 1440,
+  "parameter_count": 2214,
+  "rows": [
+    {
+      "seed": 44101,
+      "model": "task_aware",
+      "live_accuracy": 1.0,
+      "masked_accuracy": 0.5,
+      "independent_accuracy": 0.5,
+      "live_steps": 18.0,
+      "masked_minus_live_steps": 6.0,
+      "independent_minus_live_steps": 6.0,
+      "live_on_time": 1.0,
+      "masked_on_time": 0.5
+    },
+    {
+      "seed": 44102,
+      "model": "task_aware",
+      "live_accuracy": 1.0,
+      "masked_accuracy": 0.5,
+      "independent_accuracy": 0.5,
+      "live_steps": 18.0,
+      "masked_minus_live_steps": 6.0,
+      "independent_minus_live_steps": 6.0,
+      "live_on_time": 1.0,
+      "masked_on_time": 0.5
+    },
+    {
+      "seed": 44103,
+      "model": "task_aware",
+      "live_accuracy": 1.0,
+      "masked_accuracy": 0.5,
+      "independent_accuracy": 0.5,
+      "live_steps": 18.0,
+      "masked_minus_live_steps": 6.0,
+      "independent_minus_live_steps": 6.0,
+      "live_on_time": 1.0,
+      "masked_on_time": 0.5
+    },
+    {
+      "seed": 44104,
+      "model": "task_aware",
+      "live_accuracy": 1.0,
+      "masked_accuracy": 0.5,
+      "independent_accuracy": 0.5,
+      "live_steps": 18.0,
+      "masked_minus_live_steps": 6.0,
+      "independent_minus_live_steps": 6.0,
+      "live_on_time": 1.0,
+      "masked_on_time": 0.5
+    },
+    {
+      "seed": 44105,
+      "model": "task_aware",
+      "live_accuracy": 1.0,
+      "masked_accuracy": 0.5,
+      "independent_accuracy": 0.5,
+      "live_steps": 18.0,
+      "masked_minus_live_steps": 6.0,
+      "independent_minus_live_steps": 6.0,
+      "live_on_time": 1.0,
+      "masked_on_time": 0.5
+    },
+    {
+      "seed": 44101,
+      "model": "individual_only",
+      "live_accuracy": 0.5,
+      "masked_accuracy": 0.5,
+      "independent_accuracy": 0.5,
+      "live_steps": 24.0,
+      "masked_minus_live_steps": 0.0,
+      "independent_minus_live_steps": 0.0,
+      "live_on_time": 0.5,
+      "masked_on_time": 0.5
+    },
+    {
+      "seed": 44102,
+      "model": "individual_only",
+      "live_accuracy": 0.5,
+      "masked_accuracy": 0.5,
+      "independent_accuracy": 0.5,
+      "live_steps": 24.0,
+      "masked_minus_live_steps": 0.0,
+      "independent_minus_live_steps": 0.0,
+      "live_on_time": 0.5,
+      "masked_on_time": 0.5
+    },
+    {
+      "seed": 44103,
+      "model": "individual_only",
+      "live_accuracy": 0.5,
+      "masked_accuracy": 0.5,
+      "independent_accuracy": 0.5,
+      "live_steps": 24.0,
+      "masked_minus_live_steps": 0.0,
+      "independent_minus_live_steps": 0.0,
+      "live_on_time": 0.5,
+      "masked_on_time": 0.5
+    },
+    {
+      "seed": 44104,
+      "model": "individual_only",
+      "live_accuracy": 0.5,
+      "masked_accuracy": 0.5,
+      "independent_accuracy": 0.5,
+      "live_steps": 24.0,
+      "masked_minus_live_steps": 0.0,
+      "independent_minus_live_steps": 0.0,
+      "live_on_time": 0.5,
+      "masked_on_time": 0.5
+    },
+    {
+      "seed": 44105,
+      "model": "individual_only",
+      "live_accuracy": 0.5,
+      "masked_accuracy": 0.5,
+      "independent_accuracy": 0.5,
+      "live_steps": 24.0,
+      "masked_minus_live_steps": 0.0,
+      "independent_minus_live_steps": 0.0,
+      "live_on_time": 0.5,
+      "masked_on_time": 0.5
+    }
+  ],
+  "protocol_sha256": "ac14b47bd63b01fad9d32688d9528d53b1a980b54e8e4b870ec7ce9e8ec3211e",
+  "source_sha256": "54c823dbb1dee38a47cd16892350cb315a08a2eebc23552873bf30a52419f114",
+  "two_bay_protocol_sha256": "e49e9b3d151fd0c32df9c764a9b6b894888b112afe23f8fdb09cdf2e912865d6",
+  "two_bay_source_sha256": "7b6d87ded254ba28d82da3b9a5a5bb99e1fdefc3c0e9808b3ec12b8b608ceefa",
+  "v8_contexts_sha256": "2e860b18d4e979c5f75fdc13f8261cb7f29cc39ae20fea3358662b8668d91290",
+  "versions": {
+    "torch": "2.13.0",
+    "numpy": "2.3.0",
+    "gymnasium": "1.4.0",
+    "rware": "2.0.0"
+  },
+  "scope": "Supervised target choice with one noiseless forced sender-to-receiver link, scripted feedback navigation and stationary scout. No end-to-end learned message/navigation or privacy claim. The centroid decision is binary; forecasts are evaluated via 48 feasible matched potential dispatch rollouts on fresh half-distances."
+}

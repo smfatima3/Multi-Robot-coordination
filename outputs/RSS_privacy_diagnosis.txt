@@ -1,0 +1,87 @@
+Held-out four-robot privacy diagnosis
+3 December 2026
+
+Evaluation used one new warehouse geometry and 32 matched episode starts. Eight original-layout development starts selected the release count for each task-informed sender. Every episode lasted 500 steps. The trained components, scripted navigation and rack ownership remained fixed on the held-out map.
+
+Selected release counts per sender were 5 for categorical randomized response and 5 for Gaussian one-hot reports. Development totals for 2, 5 and 10 releases, respectively, follow.
+Categorical: 161, 163, 151
+Gaussian: 124, 141, 136
+
+Held-out requested-shelf deliveries
+Condition | Total | Mean per 500 steps | Episodes with >=1 delivery
+Reports masked | 640 | 20.000 | 32/32
+Clean reports at every step | 696 | 21.750 | 32/32
+Original private V8 radio | 640 | 20.000 | 32/32
+Private categorical shelf reports | 566 | 17.688 | 32/32
+Private Gaussian shelf reports | 518 | 16.188 | 32/32
+Scrambled private categorical reports | 626 | 19.562 | 32/32
+Clean reports at the categorical clock | 591 | 18.469 | 32/32
+Clean reports at the Gaussian clock | 591 | 18.469 | 32/32
+Private categorical reports at every step | 470 | 14.688 | 32/32
+
+Paired contrasts in additional deliveries per 500 steps
+Contrast | Mean | 95% paired interval
+Original private V8 radio minus Reports masked | +0.000 | [0.000, 0.000]
+Clean reports at every step minus Reports masked | +1.750 | [-1.500, 4.781]
+Private categorical shelf reports minus Original private V8 radio | -2.312 | [-5.250, 0.438]
+Private categorical shelf reports minus Scrambled private categorical reports | -1.875 | [-5.062, 1.281]
+Private categorical shelf reports minus Private Gaussian shelf reports | +1.500 | [-1.812, 4.876]
+Private categorical shelf reports minus Private categorical reports at every step | +3.000 | [-0.375, 6.312]
+Private categorical shelf reports minus Reports masked | -2.312 | [-5.250, 0.438]
+Private Gaussian shelf reports minus Reports masked | -3.812 | [-6.500, -1.188]
+Private categorical reports at every step minus Reports masked | -5.312 | [-7.656, -2.938]
+Clean reports at the categorical clock minus Reports masked | -1.531 | [-4.156, 0.781]
+Clean reports at the Gaussian clock minus Reports masked | -1.531 | [-4.156, 0.781]
+Private categorical shelf reports minus Clean reports at the categorical clock | -0.781 | [-3.188, 1.812]
+Private Gaussian shelf reports minus Clean reports at the Gaussian clock | -2.281 | [-5.313, 0.750]
+
+Recorded mechanism predictions and success criteria
+Met | Native actions and events equal masking, with zero admitted links
+Met | Clean dense controller competence
+Unmet | Positive lower interval for clean dense reports versus masking
+Unmet | Positive lower intervals for categorical versus native and scrambled
+Unmet | Positive lower interval for categorical versus tuned Gaussian
+
+The native private receiver admitted 0 of 96,000 possible unordered links. It differed from masking in 0 of 64,000 actions and 0 of 16,000 per-step team delivery counts.
+The competent dispatch controller used the original frozen V8 private radio plus a fixed rack-location readout for admitted messages. Raw shelf information was available only to each robot locally. The original actor was replaced. A synthetic admitted-message test exercised the readout. Zero observed edges is consistent with the analytical gate prediction under the stated Gaussian assumptions. The observed count alone cannot verify a probability near 1e-8.
+
+Radio content and release opportunity
+For sparse and categorical arms the denominator below is nonblank sender inputs. A hit requires the transmitted rack to equal the exact encoded rack. This is an evaluator metric, distinct from a shelf still being requested at receipt or a robot delivering that shelf. The privacy cap applies to the ideal sampler with hidden coins and a sender transcript, conditional on other inputs. Robot motions and public reproduction seeds are outside that deployment claim. Both mechanisms respect a common epsilon=20, delta=1e-5 ceiling. Categorical randomized response also has a pure epsilon guarantee. The bounds do not specify equal actual disclosure.
+Private categorical shelf reports | 106 exact genuine hits / 244 genuine nonblank inputs | 488 nonblank outputs / 640 packets
+Private Gaussian shelf reports | 20 exact genuine hits / 234 genuine nonblank inputs | 612 nonblank outputs / 640 packets
+Scrambled private categorical reports | 1 exact genuine hits / 249 genuine nonblank inputs | 486 nonblank outputs / 640 packets
+Clean reports at the categorical clock | 254 exact genuine hits / 254 genuine nonblank inputs | 254 nonblank outputs / 640 packets
+Private categorical reports at every step | 302 exact genuine hits / 24659 genuine nonblank inputs | 63193 nonblank outputs / 64000 packets
+
+All intervals resample full reset IDs (20,000 replicates), conditional on this layout, policy, mechanisms and checkpoint assignment. A confidence interval spanning zero is inconclusive. A scrambled channel can harm dispatch through false positives. Beating scrambling alone does not show restoration relative to masking. The clean sparse comparisons isolate the combined restriction to a single recent rack and a public clock. A difference from dense clean need not be attributable to privacy noise alone. The experiment tests fixed-budget radio designs. An advantage of adaptive allocation would require an explicit adaptive-versus-fixed comparison.
+
+Reproduction
+From the extracted archive root with the dependency versions in work/privacy_diagnosis/run_manifest.json, run the commands below. Use Python with assertions enabled. Running the collector with the supplied traces verifies and reuses them. For a fresh simulation use another extraction without the runs subdirectory; keep the frozen protocol, layout and selection receipt.
+python work/privacy_diagnosis/check_shelf_radio.py
+python work/privacy_diagnosis/check_native_radio.py
+python work/privacy_diagnosis/run.py --workers 2
+python work/privacy_diagnosis/analyse.py
+python work/privacy_diagnosis/publish.py
+
+The included archive contains individual actions, queue-replacement events, independent native reward vectors, per-step link and broadcast counts, condition totals, paired intervals, original model weights and input hashes. Every reported result was collected locally on CPU.
+
+Fresh clean-channel follow-up
+The sparse clean control in the primary study motivated this second experiment. On 32 fresh starts of the same held-out map, the frozen controller used either five or 500 public transmission times. At either clock, each sender drew from the same recent foreign-owned shelf sightings and sent either the freshest coordinate or all candidate coordinates. All messages were clean. Each condition's total team deliveries follows.
+masked | 632 shelves | 19.750 per episode
+one_5 | 615 shelves | 19.219 per episode
+all_5 | 635 shelves | 19.844 per episode
+one_500 | 622 shelves | 19.438 per episode
+all_500 | 684 shelves | 21.375 per episode
+Fresh paired effects in deliveries per episode, with pointwise 95% paired-reset intervals
+all_500 minus one_5 | +2.156 | [-1.188, 5.562]
+all_500 minus all_5 | +1.531 | [-1.844, 4.906]
+one_500 minus one_5 | +0.219 | [-3.188, 3.688]
+all_500 minus one_500 | +1.938 | [0.438, 3.750]
+all_5 minus one_5 | +0.625 | [-0.219, 1.594]
+one_5 minus masked | -0.531 | [-2.469, 1.375]
+all_5 minus masked | +0.094 | [-1.719, 1.750]
+one_500 minus masked | -0.312 | [-3.156, 2.688]
+all_500 minus masked | +1.625 | [-1.656, 5.032]
+frequency by payload interaction | +1.312 | [-0.781, 3.719]
+The 'all' arm permits variable-length clean packets and measures the value of timely information. It cannot be compared at equal privacy or equal transmitted bytes. The two cohorts remain separate. The four primary-study clean controls also differed in recent-memory scope and shelf eligibility; the follow-up matches both within its factorial comparisons.
+Fresh control reproduction: python work/privacy_diagnosis/clock_content.py. To collect from scratch, also exclude work/privacy_diagnosis/clock_content/runs from the second extraction. Re-run publish.py after the primary and follow-up analyses.

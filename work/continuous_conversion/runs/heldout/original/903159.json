@@ -1,0 +1,30 @@
+{
+  "layout": "original",
+  "seed": 903159,
+  "key": "ff5b4f1a3e256bb9ab8034ae9c3f7d8beba9a8819adffbcea0206bc6e6d18216",
+  "original_sha256": "0322b2a77bbd8a558a149f84bc20a16e30945b3a69f992dd91b2f265ede61787",
+  "traces": {
+    "factual": "3c49074df8730d4638da6bb0eb79acd6c31be98c4f856169917775c23ca40ace",
+    "omit-0-0": "b552f40cb82a9822c89e639663321222d2448da6bd3454b55e3f9f1a5a65b7a3"
+  },
+  "rows": [
+    {
+      "t": 0,
+      "robot": 0,
+      "shelf_id": 17,
+      "distance": 16,
+      "factual_target_time": 39,
+      "factual_target_100": 1,
+      "factual_target_500": 1,
+      "factual_total": 11,
+      "factual_window": 4,
+      "factual_pickup_time": 17,
+      "omitted_target_time": 41,
+      "omitted_target_100": 1,
+      "omitted_target_500": 1,
+      "omitted_total": 18,
+      "omitted_window": 4,
+      "omitted_pickup_time": 20
+    }
+  ]
+}

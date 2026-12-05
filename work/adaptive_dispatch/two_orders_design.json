@@ -1,0 +1,11 @@
+{
+  "scope": "Two noninteracting RWARE delivery stations. Both customer orders must be served, one per station, using one shared two-field private dispatch broadcast. Each station reuses a queue-verified RWARE local trajectory for its own order and chosen first bay. This is an exact composition of independent stations, not a simulation of collisions or shared aisles. No policy retraining. Both orders equally likely left or right. One public urgent flag names A or B with equal probability independently of orders. The two stations have independently enumerated geometry, courier heading and scout side.",
+  "primary": "Mean urgency-weighted completion time, weighting the urgent order three times as much as the other order. Measure each customer time, the ordinary unweighted average, time until both finish, probability both meet their local deadline, and completion of both. Weights are an experimental design choice. Show sensitivity at urgent weights 0.5, 0.6, 0.75, 0.9, 1.",
+  "fractions": "Carry forward the dispatch experiment's 85/15 cue-matched split. Select the best fixed customer-identity split on the same development grid, then evaluate on the disjoint distances. Stronger baseline uses a fixed 85/15 encoder indexed by public priority rank. The sender permutes fields and the receivers know how to undo this permutation. Both coordinates keep one field each. Another baseline spends all rho on the urgent order and uses a fair coin for the ordinary one. Masked and clean are reference arms.",
+  "uncertainty": "Exact Gaussian sign probabilities and exact finite-design weighting over both orders, both priority values and all ordered pairs of station geometries. No pseudo-replication, population confidence intervals, or trained-model seeds.",
+  "primary_epsilon": 20,
+  "delta": 0.00001,
+  "release_counts": [1,500],
+  "sensitivity_urgent_weights": [0.5,0.6,0.75,0.9,1.0],
+  "primary_urgent_weight": 0.75
+}

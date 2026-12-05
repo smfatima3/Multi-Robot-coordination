@@ -1,0 +1,8 @@
+RSS 2027 research objective
+Recorded 3 December 2026
+
+Aim for a strong positive robotics result: at the same certified sender-message privacy budget, show a useful improvement in a prespecified coordination outcome on held-out tasks, relative to a competitive baseline with the same public information and freedom to encode it. Report uncertainty, service trade-offs, and all tested conditions. An outcome that fails this comparison narrows the claim.
+
+Current positive evidence is scoped to controlled dispatch: access to an informative scout message accelerated delivery. In the two-order task, prioritization helped urgent orders but delayed ordinary ones, and a fixed-budget priority-aware encoder matched the adaptive split. An incremental allocator benefit in learned fleet coordination remains an open question.
+
+Completed on CPU on 3 December 2026. With an open receiver, replacing self-state with shelf information shortened two-bay delivery by 8 steps with clean messages and about 0.003 steps at the original 500-release privacy schedule. A separate four-robot dispatch controller gained 4.40 deliveries per episode from clean reports on 20 held-out resets under assigned rack responsibilities. A frozen replication on 24 fresh resets gained 4.83 deliveries with assigned racks. The unrestricted-rack effect was -1.38 deliveries with an interval spanning zero. These measurements identify a coordination condition in which message loss matters. They do not isolate a benefit from privacy allocation. Colab Pro sign-in was confirmed. The new evaluations used local CPU only.

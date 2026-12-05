@@ -1,0 +1,11 @@
+{
+  "source_syntax_passed": true,
+  "notebook_code_syntax_passed": true,
+  "analytical_lp_checks_passed": true,
+  "horizon_releases": 500,
+  "collection_levels": 36,
+  "empirical_validation": "NOT_RUN_MISSING_DATA",
+  "gpu_rware_integration": "NOT_RUN",
+  "external_baselines": "INCOMPLETE",
+  "submission_ready": false
+}

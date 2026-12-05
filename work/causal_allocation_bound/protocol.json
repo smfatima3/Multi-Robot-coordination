@@ -1,0 +1,13 @@
+{
+  "scope": "Constructed causal sequence of warehouse dispatch decisions, distinct from a native four-robot rollout or V8 layer allocation",
+  "chronological_opportunities": 5,
+  "urgent_weight": 3,
+  "ordinary_weight": 1,
+  "priority_only_sensitivity": true,
+  "budgets_pure_epsilon": [0, 1, 5, 20],
+  "arrival_law": "One uniformly located public urgent flag per sequence, revealed at each deadline; all independent order bits are balanced and revealed to the sender at their own decision time.",
+  "geometry": "For each decision use the uniform saved held-out two-bay geometry distribution, independent of orders and flags. Report elapsed physical steps from dispatch to delivery. Event sequence rollouts are not simulated.",
+  "cap_model": "Same arbitrary causal encoder and receiver with public flag and unbounded message alphabet. Fixed baseline has chronological caps selected before flags with sum at most epsilon. Event-indexed baseline can assign caps by public role. Simultaneous whole-stream replacement; pure DP conditional on a fixed public flag/geometry sequence; private sender messages only.",
+  "physical_paths_sha256": "f80cf1e918bf69b1f9d112245e4c495c5d602c3700edc0dfe1e556c0f7cc181e",
+  "physical_paths": "work/receiver_payload_cpu/simulator_trajectories.csv"
+}

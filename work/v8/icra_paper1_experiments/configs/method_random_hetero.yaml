@@ -1,0 +1,5 @@
+method:
+  name: random_heterogeneous
+privacy:
+  enabled: true
+  allocation_mode: random

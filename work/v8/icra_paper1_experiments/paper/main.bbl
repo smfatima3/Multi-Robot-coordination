@@ -1,0 +1,53 @@
+\begin{thebibliography}{1}
+\providecommand{\url}[1]{#1}
+\csname url@rmstyle\endcsname
+\providecommand{\newblock}{\relax}
+\providecommand{\bibinfo}[2]{#2}
+\providecommand\BIBentrySTDinterwordspacing{\spaceskip=0pt\relax}
+\providecommand\BIBentryALTinterwordstretchfactor{4}
+\providecommand\BIBentryALTinterwordspacing{\spaceskip=\fontdimen2\font plus
+\BIBentryALTinterwordstretchfactor\fontdimen3\font minus
+  \fontdimen4\font\relax}
+\providecommand\BIBforeignlanguage[2]{{%
+\expandafter\ifx\csname l@#1\endcsname\relax
+\typeout{** WARNING: IEEEtran.bst: No hyphenation pattern has been}%
+\typeout{** loaded for the language `#1'. Using the pattern for}%
+\typeout{** the default language instead.}%
+\else
+\language=\csname l@#1\endcsname
+\fi
+#2}}
+
+\bibitem{papoudakis2021benchmarking}
+\BIBentryALTinterwordspacing
+G.~Papoudakis, F.~Christianos, L.~Schäfer, and S.~V. Albrecht, ``{Benchmarking
+  Multi-Agent Deep Reinforcement Learning Algorithms in Cooperative Tasks},''
+  in \emph{Proceedings of the Neural Information Processing Systems Track on
+  Datasets and Benchmarks}, vol.~1, 2021. [Online]. Available:
+  \url{https://proceedings.neurips.cc/paper/2021/hash/a8baa56554f96369ab93e4f3bb068c22-Abstract-round1.html}
+\BIBentrySTDinterwordspacing
+
+\bibitem{yu2022mappo}
+C.~Yu, A.~Velu, E.~Vinitsky, J.~Gao, Y.~Wang, A.~Bayen, and Y.~Wu, ``{The
+  Surprising Effectiveness of PPO in Cooperative Multi-Agent Games},'' in
+  \emph{Advances in Neural Information Processing Systems}, vol.~35, 2022, pp.
+  24\,611--24\,624.
+
+\bibitem{zhao2023dpmac}
+C.~Zhao, Y.~Ze, J.~Dong, B.~Wang, and S.~Li, ``{DPMAC: Differentially Private
+  Communication for Cooperative Multi-Agent Reinforcement Learning},'' in
+  \emph{Proceedings of the Thirty-Second International Joint Conference on
+  Artificial Intelligence}, 2023, pp. 4638--4646.
+
+\bibitem{jiang2025sillm}
+H.~Jiang, Y.~Wang, R.~Veerapaneni, T.~H. Duhan, G.~A. Sartoretti, and J.~Li,
+  ``{Deploying Ten Thousand Robots: Scalable Imitation Learning for Lifelong
+  Multi-Agent Path Finding},'' in \emph{2025 IEEE International Conference on
+  Robotics and Automation}, 2025, pp. 7342--7348.
+
+\bibitem{bun2016zcdp}
+M.~Bun and T.~Steinke, ``Concentrated differential privacy: Simplifications,
+  extensions, and lower bounds,'' in \emph{Theory of Cryptography Conference},
+  2016, pp. 635--658.
+
+\end{thebibliography}

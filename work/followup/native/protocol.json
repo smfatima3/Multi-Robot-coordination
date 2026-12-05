@@ -1,0 +1,17 @@
+{
+  "revision": "native-sightings-v1",
+  "date_local": "2026-11-30",
+  "experiment": "RWARE local shelf-sighting communication with competent scripted decentralized controllers",
+  "environment": "unchanged V8 base.yaml rware-small-4ag-v2, RWARE 2.0.0, radius 2, four requests, four agents, global reward, 500 steps",
+  "episode_seeds": {"first": 9013000, "count": 32},
+  "arms": ["live", "masked", "scrambled", "unrestricted_local"],
+  "intervention": "Positive requested-shelf sightings in fixed storage cells are announced to all peers. Live delivers accurate coordinates. Masked removes peer locations. Scrambled transforms peer locations by an independently seeded fixed random derangement of public storage cells each episode. Scrambled keeps the per-state broadcast schedule and lengths. Own observations always override contradictory peer messages. All arms remember sightings for 32 steps.",
+  "role_allocation": "Live, masked and scrambled all have identical deterministic rack responsibilities based on canonical public shelf index modulo four. Unrestricted-local removes ownership and pursues any locally observed request. Patrol, shelf-return rules, memory, planning and collision avoidance are shared.",
+  "task_information": "Public static highway/goal geometry and storage cell ownership. Dynamic locations and flags come only from each robot's current native local observation or external experimental radio. All robots can move and carry shelves. No simulator edits and no private messages in this experiment.",
+  "primary": "Paired live minus masked requested shelves delivered in 500 environment steps.",
+  "secondary": "Live minus scrambled and live minus unrestricted_local. Report matched mean differences and paired bootstrap 95% intervals over 32 independently seeded reset scenarios on one fixed layout. Descriptive secondary intervals have no multiplicity correction.",
+  "bootstrap": {"seed": 630445, "samples": 20000},
+  "competence": "A controller is active if it delivers a requested shelf in at least half the episodes. Report all counts and zero outcomes even if no contrast favors communication.",
+  "validation": "Compare global reward with replacements of request-queue slots on every step. Log per-step actions and events, reset hashes, controller metrics and wall time. Post hoc state replay is separate from experimental episodes.",
+  "stopping": "Run every registered seed in every arm, with no tuning based on evaluation."
+}

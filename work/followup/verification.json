@@ -1,0 +1,33 @@
+{
+  "two_bay": {
+    "unique_geometry_heading_scout_blocks": 12,
+    "complete_factorial_cells": 96,
+    "closed_loop_episodes": 576,
+    "extra_steps_by_distance": {
+      "4": {
+        "hidden": 3.0,
+        "order_board": 0.0
+      },
+      "6": {
+        "hidden": 5.0,
+        "order_board": 0.0
+      },
+      "8": {
+        "hidden": 7.0,
+        "order_board": 0.0
+      }
+    }
+  },
+  "native": {
+    "all_trace_episodes_checked": 128,
+    "native_episode_trajectories_replayed": 12,
+    "native_steps_replayed": 6000,
+    "per_arm_totals": {
+      "live": 700,
+      "masked": 640,
+      "scrambled": 594,
+      "unrestricted_local": 876
+    },
+    "primary_difference": 1.875
+  }
+}

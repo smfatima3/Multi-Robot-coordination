@@ -1,0 +1,13 @@
+W,gate,payload,accepted,attempted,accuracy,steps,on_time
+500,original,individual,0,786432,0.5,30.0,0.5
+500,original,global,0,786432,0.5,30.0,0.5
+500,open,individual,786432,786432,0.5,30.0,0.5
+500,open,global,786432,786432,0.5001880034918885,29.996991944129782,0.5001880034918885
+1,original,individual,0,786432,0.5,30.0,0.5
+1,original,global,0,786432,0.5,30.0,0.5
+1,open,individual,786432,786432,0.5,30.0,0.5
+1,open,global,786432,786432,0.5042035951267676,29.93274247797172,0.5042035951267676
+0,original,individual,84,192,0.5,30.0,0.5
+0,original,global,84,192,0.71875,26.5,0.71875
+0,open,individual,192,192,0.5,30.0,0.5
+0,open,global,192,192,1.0,22.0,1.0

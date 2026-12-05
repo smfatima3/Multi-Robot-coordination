@@ -1,0 +1,160 @@
+{
+  "episodes_per_arm": 32,
+  "arms": {
+    "live": {
+      "total": 700,
+      "mean": 21.875,
+      "positive_episodes": 32
+    },
+    "masked": {
+      "total": 640,
+      "mean": 20.0,
+      "positive_episodes": 32
+    },
+    "scrambled": {
+      "total": 594,
+      "mean": 18.5625,
+      "positive_episodes": 32
+    },
+    "unrestricted_local": {
+      "total": 876,
+      "mean": 27.375,
+      "positive_episodes": 32
+    }
+  },
+  "live_minus": {
+    "masked": {
+      "paired_mean": 1.875,
+      "bootstrap_95": [
+        -0.96875,
+        4.782031249999932
+      ],
+      "wins": 21,
+      "ties": 1,
+      "losses": 10,
+      "seed_differences": [
+        1,
+        8,
+        -1,
+        -3,
+        10,
+        2,
+        10,
+        4,
+        -6,
+        -16,
+        0,
+        -10,
+        13,
+        10,
+        -7,
+        -9,
+        8,
+        5,
+        1,
+        -15,
+        4,
+        -7,
+        -2,
+        7,
+        1,
+        1,
+        4,
+        2,
+        3,
+        25,
+        6,
+        11
+      ]
+    },
+    "scrambled": {
+      "paired_mean": 3.3125,
+      "bootstrap_95": [
+        0.375,
+        6.125
+      ],
+      "wins": 24,
+      "ties": 1,
+      "losses": 7,
+      "seed_differences": [
+        18,
+        10,
+        3,
+        1,
+        17,
+        2,
+        3,
+        6,
+        -1,
+        1,
+        8,
+        -14,
+        -4,
+        9,
+        -7,
+        -15,
+        16,
+        2,
+        5,
+        -16,
+        9,
+        -6,
+        0,
+        9,
+        1,
+        5,
+        9,
+        4,
+        7,
+        11,
+        8,
+        5
+      ]
+    },
+    "unrestricted_local": {
+      "paired_mean": -5.5,
+      "bootstrap_95": [
+        -8.71875,
+        -2.125
+      ],
+      "wins": 6,
+      "ties": 1,
+      "losses": 25,
+      "seed_differences": [
+        2,
+        14,
+        19,
+        -17,
+        10,
+        0,
+        -5,
+        -4,
+        -1,
+        -12,
+        -3,
+        -16,
+        -6,
+        -3,
+        -18,
+        -19,
+        -10,
+        -10,
+        -2,
+        -18,
+        -7,
+        -25,
+        -13,
+        -4,
+        -8,
+        -7,
+        6,
+        -1,
+        -6,
+        -2,
+        1,
+        -11
+      ]
+    }
+  },
+  "seconds": 107.4157256000035
+}

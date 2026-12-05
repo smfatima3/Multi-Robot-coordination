@@ -1,0 +1,13 @@
+Warehouse trace audit passed for heldout
+Frozen source and runtime key 4d15521a66d9a3a052a9b1bb97dfb2d6bb8d9db1e17bbd217feac265d31d7938
+Ordered episode ledger SHA256 e2469c31427fc6db2ff4367dcd1bbc27a7f35c5fc2c73cb8629dc801e775a882
+episodes: 896
+native steps: 448000
+replayed native order replacements: 18374
+sender packets and receiver gates checked: 17920
+paired pre-divergence action steps: 668016
+paired pre-decision radio slots: 8246
+arm pairs: 2688
+matched starts: 128
+bit-identical fresh episode replays: 14
+original notebook masked actions and events matched: 1

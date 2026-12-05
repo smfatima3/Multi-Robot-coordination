@@ -1,0 +1,67 @@
+{
+  "runtime": {
+    "rware": "2.0.0",
+    "gymnasium": "1.4.0",
+    "numpy": "2.3.0",
+    "torch": "2.13.0",
+    "PyYAML": "6.0.2"
+  },
+  "torch_build": "2.13.0+cpu",
+  "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "model_source_sha256": "5138854d12c946ffa55e53f3029b5a49bd312190a5739e8dc531013ada683fe0",
+  "audit_script_sha256": "6a5b2780c1736cf7d0b70bd554859dd92f01c3460eb39de106c3851342be8c3d",
+  "seeds": [
+    {
+      "training_seed": 6101,
+      "episode_seeds": [
+        16101000,
+        16101001,
+        16101002,
+        16101003,
+        16101004,
+        16101005,
+        16101006,
+        16101007
+      ],
+      "checkpoint_sha256": "76b8f34071bec5cc1111d73f4217ecca61e7924e60f6536b613ac5f686727e54",
+      "config_sha256": "9a46aeae97eff01f53a5b6de7d6fe6f2ccd329cd22b2db78342deba571c7146e",
+      "trace_sha256": "8a2b12df227f8190f3eba1c5ecb26c4eabd81dc5ca0e3fa93f77a248821fb3a9",
+      "probabilities_sha256": "19d21c67fd92fa2eebb41e0213cb75d03c8bea46167d7b055fa366bdd53b1556"
+    },
+    {
+      "training_seed": 6102,
+      "episode_seeds": [
+        16102000,
+        16102001,
+        16102002,
+        16102003,
+        16102004,
+        16102005,
+        16102006,
+        16102007
+      ],
+      "checkpoint_sha256": "887a2c6320eafc54339f5a2d4ade84ad1c8d252cc4ae76a60b99d4b93aac47a7",
+      "config_sha256": "9a46aeae97eff01f53a5b6de7d6fe6f2ccd329cd22b2db78342deba571c7146e",
+      "trace_sha256": "9b6823d35ee7bb01532c0250ae8800ae113fbdba0a35ba1143a19323bba66f73",
+      "probabilities_sha256": "20f04d70c215748dab705150ce20bacce6c32693ee64fe97f3d07eacfba854ce"
+    },
+    {
+      "training_seed": 6103,
+      "episode_seeds": [
+        16103000,
+        16103001,
+        16103002,
+        16103003,
+        16103004,
+        16103005,
+        16103006,
+        16103007
+      ],
+      "checkpoint_sha256": "add6d94a9e068901090bbd857818f60a1d4fd1c0fcda4e28b6021ecfea61442d",
+      "config_sha256": "9a46aeae97eff01f53a5b6de7d6fe6f2ccd329cd22b2db78342deba571c7146e",
+      "trace_sha256": "37433e7fb40e7f38837c287d40d77b3c4b50312f8f0faaa466a100c10ff10bf2",
+      "probabilities_sha256": "c9f7065c5baa2dda0218714a3996858dc01ed1873bff89cf5dc882aa3a0e9b1a"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": "RSS-E1-2026-11-29-v1",
+  "v8_archive_sha256": "0fa92363f9d5e1713e6f8fcd420956bfd647392fd969fbcdfcedc1e4ad3cbcbc",
+  "private_epsilon_episode": 20,
+  "arms": ["clean_live", "clean_masked", "clean_shuffled", "private_live", "private_masked", "private_shuffled", "random"],
+  "pilot": {"training_seeds": [6101, 6102, 6103], "steps": 32768, "num_envs": 8, "episodes_per_seed": 8, "device": "cpu"},
+  "full": {"training_seeds": [6201, 6202, 6203, 6204, 6205, 6206, 6207, 6208], "steps": 2000000, "num_envs": 32, "episodes_per_seed": 32, "device": "cuda"},
+  "episode_seed_formula": "10000000 + 1000 * training_seed + episode_index",
+  "noise_seed_formula": "episode_seed + 20000000",
+  "shuffle_seed_formula": "episode_seed + 40000000",
+  "random_action_seed_formula": "episode_seed + 60000000",
+  "primary_estimand": "clean_live minus clean_masked requested shelf deliveries per environment step, paired within checkpoint and episode",
+  "secondary": "private_live minus private_masked, live minus shuffled for each release condition, clean_live minus uniform random",
+  "competence_screen": "For a behavioral claim require positive clean deliveries and higher clean throughput than uniform random in aggregate, then quantify uncertainty across independent training seeds. This is a minimum screen.",
+  "analysis": "Show every seed, absolute paired effects, and descriptive two-sided 95% Student t intervals over independent seed means. Report zero differences directly if estimated variance is zero. Avoid relative effects with zero reference. The pilot is descriptive. The V8 3% allocator threshold does not validate an E1 communication effect.",
+  "gate": "Any private edge triggers implementation review. Without clean competence and clean live-over-mask delivery evidence, no empirical necessity claim and no allocator grid. Never raise the budget, change thresholds, select checkpoints, or replace seeds on the basis of these evaluation outcomes."
+}

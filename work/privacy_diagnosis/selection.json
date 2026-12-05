@@ -1,0 +1,13 @@
+{
+  "rr_w": 5,
+  "gaussian_w": 5,
+  "development_totals": {
+    "rr_2": 161,
+    "rr_5": 163,
+    "rr_10": 151,
+    "gaussian_2": 124,
+    "gaussian_5": 141,
+    "gaussian_10": 136
+  },
+  "source_receipt": "bea483458dcab33d852441348f468095d778ec8de8c4a16cb2fc0e3375669efd"
+}

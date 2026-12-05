@@ -1,0 +1,22 @@
+{
+  "sources": {
+    "work/privacy_diagnosis/protocol.json": "a78fa8da49ce65c76cf4ffee7e287d7163c9031d447ec66d65fffa2dcf7e868c",
+    "work/privacy_diagnosis/heldout_layout.txt": "8c8dbefdf83be6b21c36fb835361950acd51ec452f2a3fa76559b2a2568694f1",
+    "work/privacy_diagnosis/run.py": "ec9db11ea61b195144fa894575624e8db8172be0db13037b05ed3bc6b8dc5def",
+    "work/privacy_diagnosis/shelf_radio.py": "29c2df9e26d27204ac277fb4bc61e984227ea1cbf49395404de713958504ab3d",
+    "work/privacy_diagnosis/native_radio.py": "81dc07775378c6b0feb5f2370933fb49f0e6acfe75351801365c2d7c206692cf",
+    "work/warehouse_colab_pilot/ownership.py": "3429cb1ac98a4514ae3aac858698f8c9707638e433a3bfffc1c3f278905ae178",
+    "outputs/RSS_four_robot_dispatch_pilot.ipynb": "b5a9f77e76ff72ca5cd0811e4d0634b3d4b93e6144d24d942277b736f5ef39a5",
+    "outputs/RSS_four_robot_dispatch_pilot_evidence.zip": "0fe3157c69423e8307c3b48377d92fa23a42fada2bcaee1a2401cee8a4607bbe"
+  },
+  "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "versions": {
+    "rware": "2.0.0",
+    "gymnasium": "1.4.0",
+    "networkx": "3.5",
+    "numpy": "2.3.0",
+    "PyYAML": "6.0.2",
+    "torch": "2.13.0",
+    "scipy": "1.15.3"
+  }
+}

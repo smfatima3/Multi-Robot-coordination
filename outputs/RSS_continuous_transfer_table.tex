@@ -1,0 +1,16 @@
+% Complete deliveries in 500 RWARE steps. Rows share the same initial states.
+\begin{tabular}{lrrrr}
+\hline
+Receiver policy & Original & Side & Mean & Paired difference \\
+\hline
+Masked & 1349 & 1279 & 20.53 & --- \\
+Private, local lead & 1351 & 1274 & 20.51 & -0.023 [-0.148, +0.094] \\
+Private, no local lead & 1300 & 1295 & 20.27 & -0.258 [-1.695, +1.156] \\
+Clean, local lead & 1351 & 1279 & 20.55 & +0.016 [-0.047, +0.094] \\
+Clean, no local lead & 1281 & 1371 & 20.72 & +0.188 [-0.922, +1.266] \\
+Private, both classes & 1287 & 1315 & 20.33 & -0.203 [-1.508, +1.086] \\
+Clean, both classes & 1271 & 1371 & 20.64 & +0.109 [-1.016, +1.195] \\
+\hline
+\end{tabular}
+% Map columns give total deliveries; the mean and contrasts are per episode.
+% Private class-specific contrasts use simultaneous 95\% intervals; other contrasts use pointwise 95\%.

@@ -1,0 +1,107 @@
+% Manuscript insert. Requires graphicx. Place RSS_peer_message_figure.pdf beside this file.
+\subsection{When does losing a peer message delay a delivery?}
+We constructed a paired two-bay task in RWARE 2.0.0. Exactly one of two shelves was requested.
+A stationary scout observed the request flag at its nearby shelf. The carrier began at the
+delivery station, outside sensor range of either shelf. Swapping the requested shelf left
+the carrier's complete initial observation identical. A scripted carrier chose its first route
+using the scout's report and could correct that choice as soon as a shelf entered its own
+sensor range. We crossed message availability with direct access to the order at dispatch.
+An unrelated-message control delivered a balanced, plausible left or right report independently
+of the true order. We held navigation and simulator dynamics fixed.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{RSS_peer_message_figure.pdf}
+  \caption{Causal effect of losing shelf-request information in a controlled warehouse.
+  Each outcome averages the complete balanced design over three shelf distances, two scout sides,
+  two carrier headings, both requests, both fallback choices and both unrelated-message values.
+  Cells share physical scenarios. The deadline was $2d+5$ steps for shelf distance $d$.
+  Every carrier eventually completed its delivery.}
+  \label{fig:rss-peer-information}
+\end{figure}
+
+Across 96 matched design cells per condition, genuine reports reduced mean time to delivery
+from 21 to 16 steps. Removing the report changed the carrier's first movement action in
+48 of 96 cells and reduced on-time delivery from 100\% to 50\%. Unrelated reports gave the
+same aggregate outcomes as silence. When an order board supplied the target directly,
+all three conditions averaged 16 steps and achieved 100\% on-time delivery.
+Figure~\ref{fig:rss-peer-information} shows the exact finite-design effects.
+
+We then trained a supervised sender and dispatch policy with a fixed clean link and retained
+the same navigation controller. Five independent training seeds attained 100\% initial target
+accuracy on held-out distances of five, seven and nine cells when the sender could encode
+its local sensor patch and self-state. For every seed, masking or independently replacing
+the message reduced accuracy to 50\% and increased mean delivery time from 18 to 24 steps.
+An equally sized sender restricted to self-state attained 50\% with the live link.
+These outcomes use 24 physical test combinations and 48 actual simulator trajectories,
+one per combination and possible initial target. Predictions under repeated seeds or
+interventions reuse the corresponding deterministic trajectory. Supervision applies to dispatch;
+navigation is scripted, and these channels carry clean messages.
+
+\paragraph{Transfer to the four-robot warehouse.}
+In an earlier scripted pilot on 32 matched resets of the original small warehouse, we compared a decentralized scripted
+controller sharing local requested-shelf coordinates with the same controller receiving no
+peer reports. Each robot retained the same rack responsibilities and local observations.
+The respective means were 21.88 and 20.00 deliveries per 500 steps. The paired difference was
+1.875 (95\% paired-scenario percentile bootstrap interval $[-0.97,4.78]$).
+Scrambling reported coordinates yielded 18.56 deliveries per episode. Removing rack
+ownership allowed a local-only controller to attain 27.38. All four controllers delivered
+at least once in every episode. The primary interval includes zero, and the change in
+ownership exposes an alternative coordination strategy.
+
+\paragraph{Implication for the learned V8 receiver.}
+In three short-trained V8 checkpoints applied to paired two-bay dispatch states, the
+scout's patch embeddings changed in all 36 request swaps. Its individual payload and
+the carrier's complete native action logits were identical in all 36. Opening the link
+while retaining the individual payload still transmitted identical vectors. This identifies
+a specific information bottleneck at dispatch.
+
+\paragraph{Full-budget policy evaluation.}
+We evaluated eight independent clean-trained V8 PPO checkpoints, each trained for
+2,002,944 steps, on paired four-robot warehouse resets (Table~\ref{tab:rss-v8-native}).
+Every learned condition delivered 2 shelves in 256 episodes.
+Uniform random actions delivered 7. Clean live and masked delivery counts
+agreed in every paired episode. On clean live trajectories, masking peer input changed
+12,333 of 512,000 same-state greedy robot actions.
+The private live receiver admitted 0 of 768,000 potential
+unordered links. The near-zero delivery rate limits what these checkpoints can establish about
+coordination. The clean policy failed the prespecified competence criterion for no-peer retraining.
+
+\paragraph{Which peer information reaches dispatch?}
+For each full-budget checkpoint we fitted a nearest-centroid dispatch readout on development
+distances 4, 6 and 8, then tested it on distances 5, 9 and 13. A scripted navigator
+executed each possible first destination in 24 balanced held-out states,
+yielding 48 physical trajectories. The probe replaced the
+native actor. We crossed the native cosine gate ($\tau=0.90$) or a forced-open gate with the
+sender's self-state or local shelf-patch embedding (Table~\ref{tab:rss-v8-dispatch}).
+Under an open clean link, the shelf payload saved 8 steps relative to self-state.
+With equal privacy shares across three layers, sender $\epsilon=20$, $\delta=10^{-5}$ and
+$W=500$, the native gate admitted 0 of 786,432 checkpoint--state--noise
+evaluations per payload. We integrated the forced-open Gaussian readout analytically.
+Opening the gate with the shelf payload saved 0.0030 additional steps
+relative to opening it with self-state. The one-release sensitivity analysis concentrates
+the entire budget at dispatch.
+
+\paragraph{Held-out four-robot dispatch pilot.}
+In a separate pilot we fitted a table of candidate-shelf validity by report age and
+distance on eight development resets. Every one of the 2,417 labeled candidates
+was a current request. The posterior therefore reflects observation counts in each bin.
+Navigation and rack ownership were scripted. On clean held-out runs, the fitted dispatch
+rule deviated from the nearest-candidate teacher on 10 of 4,888 choices.
+With fixed rack ownership, dense clean reports increased deliveries by 4.40
+per episode over masking (95\% paired-reset bootstrap interval
+$[0.90,7.80]$) and by 5.55 over scrambled
+coordinates ($[1.95,9.10]$).
+All intervals in this pilot condition on one fitted controller and one layout.
+Unrestricted local rack access achieved the highest observed mean (Table~\ref{tab:rss-warehouse-pilot}).
+On the sparse five-release schedule, fixed-budget randomized response changed the mean
+by 2.20 deliveries versus the corresponding clean sparse channel
+($[-0.90,5.30]$). This pilot isolates the contribution of
+accurate dense shelf reports under assigned rack responsibilities. The effect of adaptive
+privacy allocation on warehouse deliveries remains an open question.
+
+\paragraph{Holding accepted links fixed.} In a post hoc sensitivity check at $W=500$, lowering the cosine threshold to zero admitted 393,139 of 786,432 links. Keeping the same admission decisions while permuting the shelf payload across balanced opposite-request twins changed mean delivery time by 0.0018 steps in favor of the truthful payload. The forced-open receiver also produced less than 0.004 steps of benefit on this design.\par We then froze the controller and crossed rack ownership with message availability on 24 fresh paired resets of the same four-robot layout (Table~\ref{tab:rss-rack-roles}). The assigned-minus-unrestricted difference in the live-message effect was 6.21 deliveries per episode ($[1.96,10.42]$). A separate post hoc completion of the original 20-reset design yielded -3.30 deliveries for unrestricted live versus unrestricted masked ($[-9.00,2.75]$).
+
+\paragraph{Equal-budget encoding control.} A separate constructed two-order test used public priority, two independent service stations, a single dispatch release and a 3:1 urgent-to-ordinary weighting. The best fixed customer split averaged 33.20 weighted steps. Adaptive customer shares and a fixed split with the urgent order always encoded first both averaged 32.96. With noise coupled by priority rank, both encodings give identical decoded orders in every draw. The restricted field assignment accounts for the apparent gain.
+
+\input{RSS_verified_tables.tex}

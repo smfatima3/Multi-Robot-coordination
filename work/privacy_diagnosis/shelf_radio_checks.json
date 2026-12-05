@@ -1,0 +1,38 @@
+{
+  "module_sha256": "29c2df9e26d27204ac277fb4bc61e984227ea1cbf49395404de713958504ab3d",
+  "budgets": {
+    "2": {
+      "packets_per_sender": 2,
+      "rr_epsilon_episode": 20.0,
+      "gaussian_sigma": 0.6368704066941399,
+      "gaussian_rho_episode": 4.9309188753290725
+    },
+    "5": {
+      "packets_per_sender": 5,
+      "rr_epsilon_episode": 20.0,
+      "gaussian_sigma": 1.0069805297556145,
+      "gaussian_rho_episode": 4.930918875329071
+    },
+    "10": {
+      "packets_per_sender": 10,
+      "rr_epsilon_episode": 20.0,
+      "gaussian_sigma": 1.4240855222260338,
+      "gaussian_rho_episode": 4.9309188753290725
+    },
+    "500": {
+      "packets_per_sender": 500,
+      "rr_epsilon_episode": 20.0,
+      "gaussian_sigma": 10.069805297556144,
+      "gaussian_rho_episode": 4.9309188753290725
+    }
+  },
+  "distribution_check": {
+    "alphabet": 5,
+    "W": 5,
+    "draws_per_input": 100000,
+    "rr_exact_match_probability": 0.9317384593585716,
+    "gaussian_exact_match_probability": 0.4914298569558431,
+    "per_input_output_frequency_tolerance": "6 marginal binomial standard errors"
+  },
+  "verified": "Finite clock, sequential budget, no self-broadcast, positive/negative updates, age boundary, deterministic ties, blank, masked/dense controls, common random numbers and post-release derangement."
+}

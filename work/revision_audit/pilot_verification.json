@@ -1,0 +1,149 @@
+{
+  "verification": "All assertions passed. Twenty native reset fingerprints independently regenerated; zero rollouts repeated.",
+  "verified_checks": [
+    "Archive CRC and extracted byte identity when available",
+    "Pilot logic and protocol embedded in notebook",
+    "Disjoint development and test seeds; all six arms share each held-out initial state",
+    "All 240 action/event array shapes, dtypes, value ranges and raw SHA-256 hashes",
+    "Per-episode delivery event totals; all arm summaries and registered paired intervals",
+    "Native RWARE Globals: a queue replacement increments the team reward by one for each agent. The entry point checked every step and stored a single team count."
+  ],
+  "receipt_sha256": "267877a3c42e6a821b2804cd6071f968ffc5671bd1e4548589b63d1f6da84c08",
+  "archive_sha256": "0fe3157c69423e8307c3b48377d92fa23a42fada2bcaee1a2401cee8a4607bbe",
+  "notebook_sha256": "b5a9f77e76ff72ca5cd0811e4d0634b3d4b93e6144d24d942277b736f5ef39a5",
+  "evidence_members_sha256": {
+    "development.csv": "d4739c257f0f8d364c28fa667ff46e686928fa5a92814c608f98f6cf55e50e8d",
+    "heldout.csv": "6cce6515460333a352f95f684ab4c0dc1c2d24ee842bc92163658ce103c6da35",
+    "receipt.txt": "c4360a72b35fff4b798df7266bc502eeb97142a28b66655cfe394352d4bc6cce",
+    "results.json": "2499c1b7b18fa6e01857e7ed6bd95d8d2c8dbaf74f8d0460dea059543391b8d4",
+    "traces.npz": "caae860924314097792c76038e3483c2fc8c2244ed08e6495321ccf967fe7580"
+  },
+  "package_versions": {
+    "rware": "2.0.0",
+    "gymnasium": "1.4.0",
+    "networkx": "3.5",
+    "numpy": "2.3.0"
+  },
+  "python_audit": "3.13.3",
+  "fixed_layout": "10x20 with 80 rack cells",
+  "heldout_resets": 20,
+  "heldout_episodes": 120,
+  "steps_per_episode": 500,
+  "heldout_same_slot_repeat_replacements": 1,
+  "training": {
+    "development_resets": 8,
+    "positive": 2417,
+    "negative": 0
+  },
+  "arms": {
+    "dense_clean": {
+      "total": 459,
+      "mean": 22.95,
+      "positive": 20,
+      "changed_dispatches": 10,
+      "dispatch_decisions": 4888,
+      "competing_targets": 1220
+    },
+    "masked": {
+      "total": 371,
+      "mean": 18.55,
+      "positive": 20,
+      "changed_dispatches": 0,
+      "dispatch_decisions": 2096,
+      "competing_targets": 190
+    },
+    "dense_scrambled": {
+      "total": 348,
+      "mean": 17.4,
+      "positive": 20,
+      "changed_dispatches": 15,
+      "dispatch_decisions": 8056,
+      "competing_targets": 1753
+    },
+    "sparse_clean": {
+      "total": 336,
+      "mean": 16.8,
+      "positive": 20,
+      "changed_dispatches": 5,
+      "dispatch_decisions": 2278,
+      "competing_targets": 273
+    },
+    "sparse_private": {
+      "total": 380,
+      "mean": 19.0,
+      "positive": 20,
+      "changed_dispatches": 2,
+      "dispatch_decisions": 3175,
+      "competing_targets": 481
+    },
+    "unrestricted_local": {
+      "total": 551,
+      "mean": 27.55,
+      "positive": 20,
+      "changed_dispatches": 2,
+      "dispatch_decisions": 3685,
+      "competing_targets": 946
+    }
+  },
+  "contrasts": {
+    "dense_clean minus masked": {
+      "mean": 4.4,
+      "ci95": [
+        0.9,
+        7.8
+      ],
+      "left_wins": 13,
+      "ties": 2,
+      "right_wins": 5
+    },
+    "dense_clean minus dense_scrambled": {
+      "mean": 5.55,
+      "ci95": [
+        1.95,
+        9.1
+      ],
+      "left_wins": 15,
+      "ties": 0,
+      "right_wins": 5
+    },
+    "sparse_private minus masked": {
+      "mean": 0.45,
+      "ci95": [
+        -1.95,
+        3.05
+      ],
+      "left_wins": 8,
+      "ties": 3,
+      "right_wins": 9
+    },
+    "sparse_private minus sparse_clean": {
+      "mean": 2.2,
+      "ci95": [
+        -0.9,
+        5.3
+      ],
+      "left_wins": 12,
+      "ties": 0,
+      "right_wins": 8
+    },
+    "dense_clean minus unrestricted_local": {
+      "mean": -4.6,
+      "ci95": [
+        -9.15,
+        0.2
+      ],
+      "left_wins": 5,
+      "ties": 1,
+      "right_wins": 14
+    }
+  },
+  "uncertainty": "Percentile paired bootstrap over 20 held-out resets, 20,000 draws; conditional on one fixed dispatch and warehouse layout. Secondary intervals are pointwise.",
+  "interpretation": [
+    "Dense truthful peer locations improve team deliveries relative to masking under assigned rack ownership. Scrambling rack IDs is an additional content control; downstream trajectories and realized report counts can diverge.",
+    "The clean teacher trajectories produced only positive candidate labels. The posterior probabilities depend only on per-bin sample size. This fit has no evidence of discriminating valid from invalid sightings. Changes from the nearest-candidate teacher occur rarely.",
+    "The unrestricted local condition removes rack ownership and has the highest mean. Communication benefit applies to the ownership-constrained controller; no general advantage over unrestricted local dispatch was established.",
+    "The sparse radio condition models five categorical randomized-response broadcasts per sender. Seeds are deterministic functions of disclosed reset IDs for reproducible trials. Private randomness would be needed to realize the ideal sender-only epsilon guarantee in deployment.",
+    "Dynamic queue labels enter training or scoring. Test actions use local observations, public map/ownership and delivered reports; there is no privileged live request queue in the controller. Navigation and ownership are scripted.",
+    "The archive retains event counts per step and actions. Native reward vectors and individual queue replacements were checked during execution and were not serialized for independent post-hoc inspection."
+  ]
+}

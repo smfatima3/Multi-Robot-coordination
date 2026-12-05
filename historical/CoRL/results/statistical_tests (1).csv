@@ -1,0 +1,10 @@
+comparison,mean_diff,t,df,p_two_sided,cohens_d
+Hierarchical vs Centralized,0.222453,70.364293,2.1545,0.000116,57.452205
+Hierarchical vs Independent (no priv),0.287689,141.847705,2.3942,0.000009,115.818166
+Adaptive-DP vs Fixed-DP @ sigma=0.1,0.026287,3.664911,13.9593,0.002560,1.832456
+Adaptive-DP vs Fixed-DP @ sigma=1.0,0.013403,1.983772,12.3606,0.069942,0.991886
+Fixed-DP vs Independent @ sigma=0.1,0.043081,6.604009,8.0755,0.000162,3.220052
+Fixed-DP vs Independent @ sigma=1.0,0.014653,1.744422,5.4382,0.136798,0.987829
+Adaptive-DP vs Independent @ sigma=1.0,0.028056,3.820412,3.6042,0.022725,2.598470
+Ablation: deadline only vs both,0.015842,1.219170,2.0001,0.347051,0.995448
+Ablation: density only vs both,0.015777,1.076952,3.0099,0.360156,0.879327

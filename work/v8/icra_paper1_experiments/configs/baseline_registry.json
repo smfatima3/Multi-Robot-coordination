@@ -1,0 +1,50 @@
+{
+  "status": "INCOMPLETE: recent candidates, not five reproduced baselines or an exhaustive latest-work search",
+  "methods": [
+    {
+      "id": "InfoHub",
+      "year": 2026,
+      "citation": "ding2026infohub",
+      "doi": "10.1609/aaai.v40i25.39219"
+    },
+    {
+      "id": "VIL2C",
+      "year": 2026,
+      "citation": "zhang2026vil2c",
+      "doi": "10.1609/aaai.v40i35.40234"
+    },
+    {
+      "id": "GRDC",
+      "year": 2026,
+      "citation": "gao2026grdc",
+      "doi": "10.1609/aaai.v40i35.40185"
+    },
+    {
+      "id": "ROCO",
+      "year": 2026,
+      "citation": "xie2026roco",
+      "doi": "10.1016/j.eswa.2025.129421"
+    },
+    {
+      "id": "ImplicitConsensus",
+      "year": 2025,
+      "citation": "li2025implicitconsensus",
+      "doi": "10.1609/aaai.v39i22.34490"
+    }
+  ],
+  "provenance": "Inherited project bibliography; original publications and official implementations require current verification.",
+  "required_for_each": [
+    "original-source verification",
+    "official code and pinned revision",
+    "tested RWARE adapter",
+    "matched observations and training budget",
+    "original-method reproduction",
+    "independent seed outputs",
+    "communication and privacy-scope audit"
+  ],
+  "standard_references": [
+    "MAPPO",
+    "IPPO"
+  ],
+  "closest_private_reference": "DPMAC; RWARE port absent"
+}

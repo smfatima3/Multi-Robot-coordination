@@ -1,0 +1,150 @@
+{
+  "peer_only": {
+    "private": {
+      "correct_first_target": {
+        "fraction": "77/125",
+        "probability": 0.616
+      },
+      "target_changed_from_masked": {
+        "fraction": "1363/2000",
+        "probability": 0.6815
+      },
+      "changed_wrong_to_right": {
+        "fraction": "217/500",
+        "probability": 0.434
+      },
+      "changed_right_to_wrong": {
+        "fraction": "17/250",
+        "probability": 0.068
+      }
+    },
+    "masked": {
+      "correct_first_target": {
+        "fraction": "1/4",
+        "probability": 0.25
+      },
+      "target_changed_from_masked": {
+        "fraction": "0",
+        "probability": 0.0
+      },
+      "changed_wrong_to_right": {
+        "fraction": "0",
+        "probability": 0.0
+      },
+      "changed_right_to_wrong": {
+        "fraction": "0",
+        "probability": 0.0
+      }
+    },
+    "clean": {
+      "correct_first_target": {
+        "fraction": "1",
+        "probability": 1.0
+      },
+      "target_changed_from_masked": {
+        "fraction": "3/4",
+        "probability": 0.75
+      },
+      "changed_wrong_to_right": {
+        "fraction": "3/4",
+        "probability": 0.75
+      },
+      "changed_right_to_wrong": {
+        "fraction": "0",
+        "probability": 0.0
+      }
+    },
+    "unrelated": {
+      "correct_first_target": {
+        "fraction": "1/4",
+        "probability": 0.25
+      },
+      "target_changed_from_masked": {
+        "fraction": "1363/2000",
+        "probability": 0.6815
+      },
+      "changed_wrong_to_right": {
+        "fraction": "1363/8000",
+        "probability": 0.170375
+      },
+      "changed_right_to_wrong": {
+        "fraction": "1363/8000",
+        "probability": 0.170375
+      }
+    }
+  },
+  "local80": {
+    "private": {
+      "correct_first_target": {
+        "fraction": "509/625",
+        "probability": 0.8144
+      },
+      "target_changed_from_masked": {
+        "fraction": "78/625",
+        "probability": 0.1248
+      },
+      "changed_wrong_to_right": {
+        "fraction": "36/625",
+        "probability": 0.0576
+      },
+      "changed_right_to_wrong": {
+        "fraction": "27/625",
+        "probability": 0.0432
+      }
+    },
+    "masked": {
+      "correct_first_target": {
+        "fraction": "4/5",
+        "probability": 0.8
+      },
+      "target_changed_from_masked": {
+        "fraction": "0",
+        "probability": 0.0
+      },
+      "changed_wrong_to_right": {
+        "fraction": "0",
+        "probability": 0.0
+      },
+      "changed_right_to_wrong": {
+        "fraction": "0",
+        "probability": 0.0
+      }
+    },
+    "clean": {
+      "correct_first_target": {
+        "fraction": "1",
+        "probability": 1.0
+      },
+      "target_changed_from_masked": {
+        "fraction": "1/5",
+        "probability": 0.2
+      },
+      "changed_wrong_to_right": {
+        "fraction": "1/5",
+        "probability": 0.2
+      },
+      "changed_right_to_wrong": {
+        "fraction": "0",
+        "probability": 0.0
+      }
+    },
+    "unrelated": {
+      "correct_first_target": {
+        "fraction": "5657/10000",
+        "probability": 0.5657
+      },
+      "target_changed_from_masked": {
+        "fraction": "639/2000",
+        "probability": 0.3195
+      },
+      "changed_wrong_to_right": {
+        "fraction": "213/10000",
+        "probability": 0.0213
+      },
+      "changed_right_to_wrong": {
+        "fraction": "639/2500",
+        "probability": 0.2556
+      }
+    }
+  }
+}

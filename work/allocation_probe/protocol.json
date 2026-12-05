@@ -1,0 +1,9 @@
+{
+  "scope": "Exploratory frozen one-decision sensitivity check on existing supervised two-bay models. One forced link uses the sender's clipped 4-vector, assigned to the individual slot for accounting. Task-aware and individual-only are the previously trained sender variants. Neither is the original 32-dimensional V8 warehouse policy. Only the observed slot is simulated, analytically marginalizing two unused slots. Public allocations are fixed within each condition. This does not evaluate runtime adaptation or release a full private robot trajectory.",
+  "draws_per_twin_pair": 2048,
+  "noise_seed": 183008,
+  "fractions": {"low_payload": [0.55,0.30,0.15], "uniform": [0.3333333333333333,0.3333333333333333,0.3333333333333333], "high_payload": [0.15,0.30,0.55]},
+  "accounting": "V8 Gaussian accountant. Unit L2 clipping, replacement sensitivity 2, delta 1e-5, per-release rho calibrated to epsilon 20 for 500 public releases. Dispatch observes only the initial release.",
+  "pairing": "For each of five frozen models per architecture, reuse standardized noise across private allocations and the two requested sides of the same geometry. Each allocation changes only the noise scale of the observed slot. Matched standard-normal draws reduce numerical error. Five training seeds and 24 prior test states define the design. The draws are repeated mechanism samples, not independent training seeds or new simulator trajectories.",
+  "endpoints": "Correct first target and delivery time from 48 previously simulated deterministic potential trajectories indexed by the actual dispatch decision. Report all seeds, clipped-clean control, and self-state-only negative control. The analytic upper bound is Phi(1/sigma) for an equal-prior binary decision with identical carrier side information and one unit-clipped vector observable in isotropic Gaussian noise."
+}

@@ -1,0 +1,19 @@
+{
+  "input_sha256": {
+    "paper_1.pdf": "d775e36b8b2b23ca22066efbaa6e6c73243e1f9162fc0762b05d6de09944d877",
+    "results_table (1).csv": "893c5ddd39945a0f0eca0185fa41ce74c7e593d8ab3bd3e5493b282d31309e8e",
+    "statistical_tests (1).csv": "94c1f1287492527fe3158b182c9200b9d8f68ea19546b5fa4a687fed7fe3465e",
+    "Notebook_paper_1.ipynb": "fb40f3fc9b36af069d6b2b8c9999d5f7d159387ced4802c92f077dced08eaef6",
+    "notebook-paper-1.ipynb": "6d87d5c0536151058d7098e7b7a74136d61d2f8bb21a3dc12748a8821c4cb18e",
+    "experiment_3_adaptive_dp.py": "82e8767e779fa29f433cd331c618911445d003403da2396c73a734e273bdc8fe",
+    "experiment_5_pareto.py": "062373b001394fb3af5c605711b4e7daae8f993143ab285d6554c995d561e632",
+    "experiment_6_byzantine.py": "d53b10a3d9034d4efac5bf9f02352b1a7a61824730a807fee97e813277d8c714",
+    "verify_section_7.py": "e2e21a8a4d191e01cf767adc8ffde73c5ce5aa9d632c62bd8deb1024c69b1bb1"
+  },
+  "cell_indices": "zero-based, stored outputs",
+  "table1": "CSV contains six-decimal per-seed final training-window means. Original aggregation uses population SD, Welch inference uses sample variance. Bootstrap seed 0 and 10000 draws.",
+  "pairwise_tests": "Two-sided independent Welch tests to reproduce the reported procedure. No new training or held-out evaluation.",
+  "ablation": "PDF section 6 and pass in original notebook cell 19 are separate summaries. Cells 13 and 25 show different rounded seed printouts for repeated output directories. Full original trajectories are not reconstructed.",
+  "byzantine": "PDF Table 2 values transcribed. Notebook per-seed rates print four decimals for 64 binary outcomes, which uniquely determines each count. Sample and population SD both supplied. Cell 26 states threshold 4 in a label and output paths. It has no threshold argument or executing-code hash.",
+  "privacy": "Results compare equal base sigma. An input-wise [0,1] range alone does not establish unit vector replacement sensitivity. The classical Gaussian formula needs a suitable epsilon range. Reducing sigma to a quarter increases that layer's Gaussian zCDP cost 16-fold on firing steps at identical sensitivity. Composed episode privacy cannot be inferred from mean sigma."
+}

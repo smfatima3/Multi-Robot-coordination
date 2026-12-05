@@ -1,0 +1,2 @@
+{"completed_episodes": 0, "global_environment_steps": 1024, "learning_rate": 0.00025, "loss_mean": -0.014718730992171913, "update": 0, "updates_total": 2, "wall_time": 1796020296.197604}
+{"completed_episodes": 0, "global_environment_steps": 2048, "learning_rate": 0.0, "loss_mean": -0.01602862309664488, "update": 1, "updates_total": 2, "wall_time": 1796020299.2923028}

@@ -1,0 +1,27 @@
+Clock correction for the RSS warehouse deadline experiments
+
+The original adapter placed a native delivery at its action index. For an order released at 0 with a 60-action window, it credited the result of action 61 as timely. It also excluded orders due when the 500th action finished. The old fingerprint checks reproduced this behavior because the original scorer and auditor shared its convention.
+
+The corrected clock records both delivery and native event time at the end of the action. Releases and readings occur before the next action. Every due order with a deadline through elapsed time 500 enters the denominator, including unserved orders. A focal order must still have at least one action available. The private broadcasting schedule and native physical task are the same.
+
+Effect on the original observations
+
+On the same 128 deployment starts the proposed rule originally met 1226/3560 deadlines and accept-all met 1209/3560. The old denominator omitted 21 jobs due at shift end. Holding trajectories fixed, 10 proposed and 7 accept-all services lost credit, while 4 and 4 newly observed end-of-shift services earned credit.
+With the original fitted model and the corrected decision clock on those exact starts, proposed met 1220/3581 and accept-all met 1206/3581. The difference was +0.39 percentage points. A changed admission with an available report required 1 forward replay(s) across the proposed, all, local and masked policies. Unchanged effective admissions imply the same subsequent physical actions by deterministic replay.
+In the original E1 study 20 of 1038 selected decisions had zero elapsed actions left. Reassigning their focal tickets requires replay and relabeling. Rescoring just the original focal tickets changed 0 binary paired-effect labels.
+
+Fresh corrected experiments
+
+The original six split seed ranges were shifted by 1,000,000 before the rerun. Development refit the same model family. Validation selected comparators and sample sizes using the original power rule. Labels, eligibility and denominators used the corrected clock throughout. The differences between the original and fresh results reflect the clock, the new training sample and independent evaluation starts. Only the matched comparison above isolates the clock on the original deployment cohort.
+E1 used 128 independent starts. There were 1031 eligible decisions, with 779 blank opportunities. Opening a receiver once saved 24 deadlines and lost 6. The high-minus-low difference was +2.05 [-0.23, +4.48] percentage points, compared with +1.36 [-0.28, +3.04] in v1. Compared at matched admission coverage with local, the predicted-high difference was +0.65 [-0.25, +1.57] points.
+E2 used 384 independent starts. Proposed met 3535/10694, accept-all met 3557, local met 3558 and masked met 3308. Proposed minus accept-all was -0.21 [-1.03, +0.63] points. Proposed minus local was -0.22 [-1.03, +0.61] points. Proposed minus masked was +2.12 [+0.68, +3.50] points. Throughput relative to accept-all changed by -0.03 [-0.49, +0.42] deliveries per shift.
+E3 used 256 independent starts across four controller-layout pairs. On 64 starts with both the new layout and alternate dispatcher, proposed met 590/1812 and local met 604. The difference was -0.77 [-3.16, +1.76] points. Throughput changed by -0.53 [-1.59, +0.50] deliveries per shift. The original study selected local on its own validation set.
+The prespecified prediction, deployment and transfer decisions were [False, False, False]. Square brackets give paired, within-load bootstrap intervals with 95% simultaneous family coverage for the primary comparisons. The model and both geometries were simulated. A zero-width bootstrap interval in a sparse subgroup only reports the variation found in the sample.
+
+Verification
+
+Reconstruction covered 5344 corrected full policy trajectories and 697 explicit forks including development. The original and corrected native runner each reproduced 12 full trajectories locally.
+A separate stock-RWARE check replayed 50 original and 50 corrected action sequences without installing the experimental queue adapter. It verified 1773 native shelf arrivals and 2000 pre-read receiver inputs and radio packets across these samples.
+The single-order experiment uses a one-based count of completed actions, and the continuous selected-decision replay uses exactly 100 action indices. Their older endpoints are independent of the deadline adapter. The evidence from the controlled single-order task and retrospectively selected decisions applies within those designs.
+
+The accompanying tables show all eight deployment policies, all four transfer settings, throughput and paired intervals. The original and corrected trace files, manifests, tests, reproduction commands and this report are included in the evidence archive.

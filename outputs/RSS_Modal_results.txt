@@ -1,0 +1,44 @@
+# RSS warehouse peer-message experiment
+
+Masking clean peer messages changed 2.41% of same-state robot actions. It changed the number of requested shelves delivered in 0 of 256 paired episodes. The experiment establishes that the policy used peer messages in some decisions. It provides no evidence that those messages improved warehouse delivery throughput.
+
+Eight independently trained V8 hierarchical actor–critic policies each received 2,002,944 PPO training steps. For each policy, 32 held-out initial states were paired across seven 500-step conditions. Each episode used four robots in RWARE 2.0.0, a request queue of four, and a sensor radius of two.
+
+| Condition | Requested shelves delivered | Episodes with a delivery / 256 | Deliveries per 500-step episode |
+|---|---:|---:|---:|
+| clean live | 2 | 2 | 0.0078 |
+| clean masked | 2 | 2 | 0.0078 |
+| clean shuffled | 2 | 2 | 0.0078 |
+| private live | 2 | 2 | 0.0078 |
+| private masked | 2 | 2 | 0.0078 |
+| private shuffled | 2 | 2 | 0.0078 |
+| random | 7 | 7 | 0.0273 |
+
+## Paired differences
+
+Positive values favor the first condition. Each difference is the mean number of additional requested shelves delivered per 500 steps. The descriptive 95% Student intervals use the eight independent training-seed means, with seven degrees of freedom.
+
+| Comparison | Difference | 95% interval | Seeds with positive / zero / negative effects |
+|---|---:|---|---|
+| clean_live minus clean_masked | 0.0000 | identical seed effects | 0 / 8 / 0 |
+| private_live minus private_masked | 0.0000 | identical seed effects | 0 / 8 / 0 |
+| clean_live minus clean_shuffled | 0.0000 | identical seed effects | 0 / 8 / 0 |
+| private_live minus private_shuffled | 0.0000 | identical seed effects | 0 / 8 / 0 |
+| clean_live minus random | -0.0195 | [-0.0506, 0.0115] | 1 / 3 / 4 |
+
+## Peer links and action changes
+
+These counts use the states visited in each live condition. Each potential link is one unordered robot pair at one step. The action comparison evaluates the same policy twice on the same state, once with the live peer aggregate and once with it set to zero.
+
+- clean live produced 62,332 active links across 768,000 possible links. Masking changed 12,333 of 512,000 robot actions.
+- private live produced 0 active links across 768,000 possible links. Masking changed 0 of 512,000 robot actions.
+
+## Matched no-peer training control
+
+The clean/live policy failed the prespecified competence check, which requires at least one delivery and a higher delivery rate than uniform random. The matched no-peer training control was therefore withheld.
+
+## Reproducibility
+
+Training used two NVIDIA A100 40 GB GPUs, with four independent training seeds per GPU. The original frozen model and simulator code were used. Evaluation used CPU inference and greedy actions. Private evaluation used the configured episode-level privacy budget of 20. The full evidence archive contains checkpoint identities, resolved configurations, GPU and package receipts, per-episode action traces, and arm and seed summaries. The primary outcome measures completed deliveries on this one warehouse configuration.
+
+Archive SHA-256 `8bb5ce24750fbbaf1bf5f789399e0c9af585d9062650ef178843821aa47d4c2b`

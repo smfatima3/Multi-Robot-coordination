@@ -1,0 +1,13 @@
+{
+  "ownership_new_traces": 116,
+  "receiver": {
+    "checkpoints": 8,
+    "reward_confirmed_trajectories": 48,
+    "matched_density_blocks": 256
+  },
+  "tex_structural_checks": {
+    "table_count": 4,
+    "references_resolved": true,
+    "column_counts_checked": true
+  }
+}

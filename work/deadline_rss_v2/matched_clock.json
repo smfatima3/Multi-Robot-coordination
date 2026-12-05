@@ -1,0 +1,36 @@
+{
+  "totals": {
+    "proposed": {
+      "on": 1220,
+      "due": 3581,
+      "volume": 2497,
+      "starts": 128
+    },
+    "all": {
+      "on": 1206,
+      "due": 3581,
+      "volume": 2531,
+      "starts": 128
+    },
+    "local": {
+      "on": 1204,
+      "due": 3581,
+      "volume": 2522,
+      "starts": 128
+    },
+    "masked": {
+      "on": 1169,
+      "due": 3581,
+      "volume": 2441,
+      "starts": 128
+    }
+  },
+  "effective_gate_changes": [
+    {
+      "seed": 1610033,
+      "arm": "proposed",
+      "first_changed_admission": 400,
+      "different_actions": true
+    }
+  ]
+}

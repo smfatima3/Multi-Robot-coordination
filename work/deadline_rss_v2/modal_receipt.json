@@ -1,0 +1,43 @@
+{
+  "asof_utc": "2026-12-04T17:10:14.170311+00:00",
+  "provider": "Modal",
+  "study": "rss-private-rack-deadlines-clock-v2",
+  "max_cpus": 12,
+  "apps": [
+    {
+      "app_id": "ap-mEcM7SRY4rdiGsnivp6DY1",
+      "description": "rss-private-rack-deadlines-clock-v2",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-04 21:40:20+05:00",
+      "stopped_at": "2026-12-04 21:52:23+05:00"
+    },
+    {
+      "app_id": "ap-zkBBpOg1xYUbzd3WUKdLmt",
+      "description": "rss-private-rack-deadlines-clock-v2",
+      "state": "stopped",
+      "tasks": "0",
+      "created_at": "2026-12-04 21:32:17+05:00",
+      "stopped_at": "2026-12-04 21:41:41+05:00"
+    }
+  ],
+  "meter_rows_at_check": [
+    {
+      "object_id": "ap-mEcM7SRY4rdiGsnivp6DY1",
+      "description": "rss-private-rack-deadlines-clock-v2",
+      "environment": "main",
+      "interval_start": "2026-12-04T00:00:00",
+      "cost": "0.06017479"
+    },
+    {
+      "object_id": "ap-zkBBpOg1xYUbzd3WUKdLmt",
+      "description": "rss-private-rack-deadlines-clock-v2",
+      "environment": "main",
+      "interval_start": "2026-12-04T00:00:00",
+      "cost": "0.02133207"
+    }
+  ],
+  "app_metered_at_check": "0.08150686",
+  "workspace_billed_at_check": "0E-8",
+  "workspace_metered_at_check": "4.57356941"
+}

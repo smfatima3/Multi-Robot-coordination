@@ -1,0 +1,12 @@
+{
+  "key": "ff5b4f1a3e256bb9ab8034ae9c3f7d8beba9a8819adffbcea0206bc6e6d18216",
+  "manifest": {
+    "parent_lock": "4d15521a66d9a3a052a9b1bb97dfb2d6bb8d9db1e17bbd217feac265d31d7938",
+    "files": {
+      "collect.py": "271f95d1dc57dc056ebcb869451f9775c2ab88bc052b67f7c750c9ef2cceedf9",
+      "protocol.json": "6c700e2594c71506fff46065fd95e609136d0b1044dbe58021c2bca70e20776c",
+      "replay.py": "e01bcf99aa35e262caf42f6ef0e1ce397d65f247d4d0edafd735201c0c75b1b9"
+    }
+  },
+  "utc": "2026-12-04T02:05:54.795417+00:00"
+}

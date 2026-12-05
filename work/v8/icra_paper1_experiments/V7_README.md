@@ -1,0 +1,7 @@
+# V7: operational calibration with conditional convex fallback
+
+Run `python experiments/calibration_design_check.py` to inspect collection coverage. Install requirements, then run `bash scripts/run_phase_a.sh` for clean-policy collection, actual-domain single-layer and joint perturbations, held-out surrogate validation, and permitted RQ1 controls. The script stops automatically when neither model passes. No synthetic research outputs are included.
+
+The mathematical collection gate passes. Empirical model admission remains NO-GO while data are missing. The present environment lacks PyTorch and RWARE, so no robot runs or empirical fit were executed here. Pure numerical convex-fit/LP checks are recorded separately. Steps 2 through 5 have not been performed because the required empirical prerequisite is unmet. Existing baseline candidates remain unimplemented, and no new master notebook is claimed.
+
+The model fits are shared across configured operating points, but allocation may vary by epsilon. Model selection prefers quadratic, then independently validated convex piecewise-linear loss in per-layer rho. Full proofs, domains, and limitations are in CALIBRATION_PROOFS.md. This scientific extension must be included in the manuscript before results are presented. The bundled earlier paper PDF is superseded on calibration methodology by this addendum, not silently presented as revised.

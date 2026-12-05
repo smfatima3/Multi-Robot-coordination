@@ -1,0 +1,22 @@
+{
+  "question": "Does matching a split of a fixed Gaussian privacy budget to a public dispatch priority reduce time to deliver a requested shelf?",
+  "environment": "A controlled extension of the two-bay RWARE task. One scout receives a private two-entry customer order ledger as an experimental input. Each entry independently requests the left or right bay. A public, equally frequent customer priority selects the order that enters the native RWARE request queue. The courier sees the priority, public geometry and its own local RWARE observation. Only the scout reads the ledger. Standard warehouse observations do not implement this ledger.",
+  "development_distances": [4, 6, 8],
+  "evaluation_distances": [11, 13, 15],
+  "scout_sides": [0, 1],
+  "courier_headings": ["UP", "DOWN"],
+  "test_design": "Fully cross layouts and starting poses with both binary order fields and both priority values. Each order field encodes a signed scalar of magnitude one. The courier chooses the first bay from the sign of the queried noisy scalar and then navigates with the existing scripted, locally correcting controller. Equal prior on all orders conditional on each public cue. One order is served per episode.",
+  "privacy": "Public, fixed, data-independent timing. Sender-message guarantee conditional on the public cue and fixed other inputs; replacement of the whole private two-entry ledger. Per-field sensitivity at most 2. Apply the V8 zCDP conversion to the joint costs of the two independent Gaussian releases at episode delta 1e-5. Primary protocol sends one vector for one dispatch. Separately compare the first dispatch if allocated just 1/500 of the same episode budget; ignore any later releases for that first action. This sensitivity analysis does not evaluate 500-step coordination or inference from repeated releases. No privacy guarantee about actions, training, native robot observations or physical trajectories.",
+  "epsilon_values": [5, 10, 20, 50],
+  "primary_epsilon": 20,
+  "delta": 0.00001,
+  "calibration_release_counts": [1, 500],
+  "primary_release_count": 1,
+  "matched_fraction": 0.85,
+  "fixed_development_grid": [0.05,0.10,0.15,0.20,0.25,0.30,0.35,0.40,0.45,0.50,0.55,0.60,0.65,0.70,0.75,0.80,0.85,0.90,0.95],
+  "arms": ["best_fixed","cue_matched","shuffled_priority","fixed_reencoded","public_query_only","masked","clean"],
+  "controls": "Best fixed is selected on development distances and also certified optimal over continuous splits with the original fixed field meanings. Shuffled priority is a balanced independent preference with the same split values and counts. Fixed reencoded is a stronger competitor when the sender may use the cue to put the queried order in both fields and keep rho fixed 50/50. Public query only sends the queried field using all rho and an input-independent dummy. All arms use the same receiver information, clock, route controller, and physical outcome definitions. Masked and clean are utility anchors.",
+  "analysis": "Primary is exact expected simulator steps to first actual delivery, averaged equally over the finite evaluation design, integrated over Gaussian mechanism noise. Secondary endpoints are first-bay accuracy, on-time fraction, eventual delivery. Distances are fixed, with no inference to a population of warehouses. Check with 8192 Monte Carlo draws per factor cell, shared across methods; these are mechanism draws, not new simulator trajectories. No trained policies or training-seed uncertainty in this experiment.",
+  "mc_seed": 615031,
+  "mc_draws_per_cell": 8192
+}

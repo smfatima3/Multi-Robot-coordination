@@ -1,0 +1,36 @@
+Model and benchmark source crosswalk
+3 December 2026
+
+Historical CoRL manuscript and notebook
+
+The five-robot, ten-task, 10 by 10 custom grid used PPO and team task completion over the final training window. The paper describes 32-dimensional embeddings, 64-unit tanh hidden layers, a 0.95 alignment threshold, the robot's own individual embedding as the empty-group fallback, and Gaussian noise on raw encoder inputs. The archived implementation defines AdaptiveHierarchicalDPActorCritic in Flax and uses Optax Adam. The submitted comparisons include centralized, hierarchical, fixed- and adaptive-noise, and independent local policies. The historical reanalysis recomputed table statistics from stored per-seed aggregates. A comparison at equal base sigma does not establish equal composed sender privacy after adaptive noise scaling. Sources: paper_1.pdf, sections 3–5; DATA/experiment_3_adaptive_dp.py; work/evidence/historical/provenance.json.
+
+DATA/Notebook_paper_1.ipynb, zero-based setup cells 1–2, records Flax 0.12.7, JAX 0.10.1, JAXlib 0.10.1, JAX CUDA 12 PJRT/plugin 0.10.1, Optax 0.2.8 and NumPy 2.0.2 in Python 3.12 library paths. The cells install and upgrade unpinned packages. The receipts identify one retained setup. Exact per-run interpreter patches, complete dependency locks, and checkpoint-to-runtime linkage for every historical paper row could not be verified.
+
+Full-budget RSS warehouse receipt
+
+Archive SHA-256 0fa92363f9d5e1713e6f8fcd420956bfd647392fd969fbcdfcedc1e4ad3cbcbc identifies the V8 training sources. All eight full-budget checkpoint files match their own SHA-256 receipts inside outputs/RSS_Modal_full_evidence.zip. Each e1/full/<seed>/evaluation/verified.json records 83,430 parameters, 2,002,944 realized training steps, 32 CPU evaluation episodes per arm and the held-out evaluator identity. Seeds are 6201–6208. The saved configuration and model code implement HierarchicalActorCritic, three shared-per-agent 64/64 tanh encoders, 32-dimensional outputs, 128/128 actor and critic hidden layers, local context input sizes 8/12/8, five robot actions, a strict 0.9 threshold on the equal-weight mean of three cosines, and an empty-group peer vector of zero. Only accepted individual payloads reach the actor. Clean PPO training and a test-time Gaussian mechanism on the L2-clipped embeddings are distinct operations. Verified private evaluation used epsilon 20 per 500-step sender transcript at delta 1e-5, conditional on fixed other inputs.
+
+The remote environment manifest records Python 3.11.12, torch 2.6.0+cu124, NumPy 2.2.6, SciPy 1.15.3, pandas 2.2.3, PyYAML 6.0.2, Gymnasium 1.4.0, NetworkX 3.5 and RWARE 2.0.0. GPU receipts identify two NVIDIA A100-SXM4-40GB devices. The four-robot small warehouse used 32 training environments, a four-shelf queue, sensor radius 2, global rewards and a 500-step horizon. Sources: outputs/RSS_Modal_full_evidence.zip, environment.json, workers/clean-*.json, e1/full/<seed>/train/config.yaml and e1/full/<seed>/evaluation/verified.json. Local pilots, supervised dispatch readouts and new Colab experiments require their own manifests.
+
+Benchmark relevance and exact comparability
+
+1. The maintainer's package index lists RWARE 2.0.0 as the latest public PyPI release, dated 22 July 2024. Release currency concerns the simulator package. Task variants and training protocols still differ. https://pypi.org/project/rware/#history and https://github.com/semitable/robotic-warehouse
+
+2. The AAMAS 2025 extended cooperative MARL benchmark compares MAPPO and other standard algorithms on multiple RWARE variants, including tiny four-agent hard. Its reported return table is a source of baseline choices. A matching experiment would need the same observations, global reward, layout, requests, evaluation actions and sample budget as the RSS protocol. https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p1613.pdf
+
+3. Qu et al., Training Generalizable Collaborative Agents via Strategic Risk Aversion, arXiv v3 revised 30 November 2026, is a recent primary RWARE comparison. Section 6.3 and the implementation appendix report SRPO and IPPO on rware-tiny-4ag-easy-v2 with 71-dimensional partial observations, pickup shaping, and partner cross-play evaluations. These differ materially from the RSS small warehouse and requested-shelf delivery endpoint. This audit did not establish an exhaustive latest-work ranking. https://arxiv.org/html/2602.21515v3 and https://arxiv.org/abs/2602.21515
+
+4. Zhao et al.'s DPMAC is the closest direct private-communication comparator in the registry. Its multi-step benchmark uses three MPE tasks and a learned stochastic sender built on MADDPG. A fair warehouse comparison requires an authenticated algorithm revision, behavior reproduction on its original tasks, an observation- and budget-matched warehouse adapter, common sender adjacency, release counts and a compatible episode accountant, plus fresh seed-level evaluations. The official implementation is available. No such V8 warehouse result was located. https://www.ijcai.org/proceedings/2023/0516.pdf and https://github.com/CANVOLCANO/DPMAC
+
+5. The V8 registry also lists MAPPO and IPPO as utility references and five bibliography candidates. The primary papers establish the following identities. InfoHub in the local registry is MATCH in Ding et al.'s paper. ImplicitConsensus is COCOM in Li et al.'s paper. VIL2C concerns value-aware latency, GRDC graph-driven roles, and ROCO role-oriented communication. Their citation identities do not supply matched warehouse scores or common DP guarantees. No checked local artifact contains an original-task reproduction, port and independent scored run for these methods, or matched EPyMARL MAPPO/IPPO results. Keep those cells pending.
+   MATCH, AAAI 2026: https://ojs.aaai.org/index.php/AAAI/article/download/39219/43180
+   VIL2C, AAAI 2026: https://ojs.aaai.org/index.php/AAAI/article/download/40234/44195
+   GRDC, AAAI 2026: https://ojs.aaai.org/index.php/AAAI/article/download/40185/44146
+   ROCO, Expert Systems with Applications, volume 297, 2026: https://www.sciencedirect.com/science/article/pii/S0957417425030374
+   COCOM, AAAI 2025: https://ojs.aaai.org/index.php/AAAI/article/download/34490/36645
+   EPyMARL code: https://github.com/semitable/epymarl
+
+Scope of verified scores
+
+The full-budget warehouse artifact supports the seven within-protocol intervention arms and the eight individual checkpoint comparisons. The conditional no-peer retraining arm was withheld when the clean policy made 2 deliveries against uniform random's 7 over 256 matched episodes per arm. The historical grid, constructed two-bay simulation, four-robot scripted controller, supervised dispatch readouts and independently trained V8 policy answer different questions. Pooling their episodes, parameters, or performance into one method ranking would invalidate the comparison.

@@ -1,0 +1,66 @@
+Continuous warehouse transfer | frozen 500-step delivery evaluation
+
+64 independent starts per map, 128 matched starts, 896 complete episodes.
+Each delivery is a native request replacement, cross-checked against all four native global rewards.
+The primary intervals use equal map weights and paired episode resampling within each map.
+Two 97.5% percentile intervals give nominal simultaneous 95% coverage by Bonferroni.
+The prespecified meaningful difference was 1 delivery per 500-step episode.
+
+Arm | original | side | pooled total | per episode | difference vs masked [interval]
+Masked | 1349 | 1279 | 2628 | 20.531 | reference
+Private, local lead | 1351 | 1274 | 2625 | 20.508 | -0.023 [-0.148, +0.094]
+Private, no local lead | 1300 | 1295 | 2595 | 20.273 | -0.258 [-1.695, +1.156]
+Clean, local lead | 1351 | 1279 | 2630 | 20.547 | +0.016 [-0.047, +0.094]
+Clean, no local lead | 1281 | 1371 | 2652 | 20.719 | +0.188 [-0.922, +1.266]
+Private, both classes | 1287 | 1315 | 2602 | 20.328 | -0.203 [-1.508, +1.086]
+Clean, both classes | 1271 | 1371 | 2642 | 20.641 | +0.109 [-1.016, +1.195]
+
+Local-lead equivalence criterion met: True.
+No-local-lead superiority criterion met: False.
+Both delivery predictions supported: False.
+Exposure and decision-change criteria met: False.
+Full registered transfer claim supported: False.
+
+Secondary contrasts, pointwise 95% paired intervals (exploratory).
+private_known-masked  -0.023 [-0.133, +0.078]
+private_need-masked  -0.258 [-1.516, +0.984]
+clean_known-masked  +0.016 [-0.047, +0.094]
+clean_need-masked  +0.188 [-0.922, +1.266]
+private_all-masked  -0.203 [-1.508, +1.086]
+clean_all-masked  +0.109 [-1.016, +1.195]
+private_need-private_known  -0.234 [-1.492, +1.008]
+clean_need-clean_known  +0.172 [-0.938, +1.250]
+private_known-clean_known  -0.039 [-0.117, +0.000]
+private_need-clean_need  -0.445 [-1.156, +0.258]
+private_all-clean_all  -0.312 [-1.070, +0.430]
+
+At each scheduled receiver decision, 'need' means an eligible robot without a recent direct owned-rack lead.
+A clean opportunity is an actual nonblank addressed rack selected by a peer on the same realized trajectory.
+Target and action changes compare the factual decision against withholding this slot's report in the same state.
+Each row below is map-specific. Starts may contribute decisions in both classes.
+Map / policy / class | eligible starts | starts receiving | classified decisions | with clean opportunity | with report | changed targets | changed actions | true local leads / recorded leads
+original / masked / known | 45 | 0 | 66 | 11 | 0 | 0 | 0 | 71 / 71
+original / masked / need | 64 | 0 | 666 | 118 | 0 | 0 | 0 | 0 / 0
+original / private_known / known | 45 | 14 | 65 | 11 | 14 | 1 | 1 | 70 / 70
+original / private_need / need | 64 | 60 | 656 | 113 | 153 | 151 | 63 | 0 / 0
+original / clean_known / known | 45 | 11 | 65 | 11 | 11 | 1 | 1 | 70 / 70
+original / clean_need / need | 64 | 55 | 661 | 116 | 116 | 113 | 33 | 0 / 0
+original / private_all / known | 41 | 15 | 72 | 14 | 15 | 0 | 0 | 76 / 76
+original / private_all / need | 64 | 59 | 663 | 113 | 154 | 152 | 63 | 0 / 0
+original / clean_all / known | 39 | 14 | 67 | 15 | 15 | 0 | 0 | 71 / 71
+original / clean_all / need | 64 | 54 | 668 | 115 | 115 | 112 | 33 | 0 / 0
+side / masked / known | 45 | 0 | 76 | 12 | 0 | 0 | 0 | 80 / 80
+side / masked / need | 64 | 0 | 689 | 109 | 0 | 0 | 0 | 0 / 0
+side / private_known / known | 45 | 14 | 76 | 12 | 14 | 0 | 0 | 80 / 80
+side / private_need / need | 64 | 61 | 682 | 94 | 135 | 135 | 67 | 0 / 0
+side / clean_known / known | 45 | 12 | 76 | 12 | 12 | 0 | 0 | 80 / 80
+side / clean_need / need | 64 | 53 | 702 | 106 | 106 | 104 | 44 | 0 / 0
+side / private_all / known | 48 | 15 | 84 | 9 | 16 | 0 | 0 | 89 / 89
+side / private_all / need | 64 | 61 | 685 | 96 | 138 | 138 | 69 | 0 / 0
+side / clean_all / known | 48 | 16 | 83 | 16 | 16 | 0 | 0 | 88 / 88
+side / clean_all / need | 64 | 53 | 702 | 106 | 106 | 104 | 44 | 0 / 0
+
+Classes are pre-message at each release. Earlier interventions can change later poses and classes.
+Causal delivery comparisons use whole policies on matched starts. Mechanism counts describe their realized trajectories.
+Protocol SHA-256 d98f7e1c18c8493485d2eeddcb3dda99c2703238460bb406fc363d88f1c9eb06
+Episode source key 4d15521a66d9a3a052a9b1bb97dfb2d6bb8d9db1e17bbd217feac265d31d7938

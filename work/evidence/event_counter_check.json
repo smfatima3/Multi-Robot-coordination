@@ -1,0 +1,492 @@
+{
+  "seed": 880001,
+  "scope": "Privileged event-counter integration check",
+  "observed_steps": [
+    {
+      "actions": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "rewards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "deliveries": 0
+    },
+    {
+      "actions": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "queue_before": [
+        5,
+        75,
+        31,
+        53
+      ],
+      "queue_after": [
+        5,
+        33,
+        31,
+        53
+      ],
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "deliveries": 1
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+method:
+  name: contextual_public_schedule
+privacy:
+  enabled: true
+  allocation_mode: contextual_public

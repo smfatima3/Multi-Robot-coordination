@@ -1,0 +1,7 @@
+{
+  "syntax_checked_python_files": 52,
+  "notebook_code_cells_parsed": 5,
+  "runtime_tests": "not run in this turn",
+  "external_baselines": "five recent candidates only; ports and current source verification absent",
+  "scientific_gate": "NO-GO"
+}

@@ -1,0 +1,4 @@
+arm,pdf_mean,pdf_sd,cell19_mean,cell19_population_sd,cell19_n,archived_welch_p
+deadline,0.702,0.003,0.7025,0.0001,3,0.347051
+density,0.702,0.013,0.7024,0.0096,3,0.360156
+both,0.687,0.018,0.6866,0.0184,3,

@@ -1,0 +1,36 @@
+\begin{table}[t]
+\centering
+\caption{Team deliveries in a held-out four-robot warehouse. Every arm uses the same 32 starts and 500-step horizon. Clean slot rows retain the public clock and the one-rack payload.}
+\label{tab:privacy-diagnosis-fleet}
+\small
+\begin{tabular}{lrr}
+\hline
+Channel & Total & Mean \\
+\hline
+Reports masked & 640 & 20.00 \\
+Clean reports at every step & 696 & 21.75 \\
+Original private V8 radio & 640 & 20.00 \\
+Private categorical shelf reports & 566 & 17.69 \\
+Private Gaussian shelf reports & 518 & 16.19 \\
+Scrambled private categorical reports & 626 & 19.56 \\
+Clean reports at the categorical clock & 591 & 18.47 \\
+Clean reports at the Gaussian clock & 591 & 18.47 \\
+Private categorical reports at every step & 470 & 14.69 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Clean shelf messages on 32 fresh starts of the held-out map. Totals are requested shelves delivered over the same paired starts. Both encoders use the same foreign-owned shelf sightings.}
+\label{tab:clean-clock-content}
+\small
+\begin{tabular}{lrr}
+\hline
+Releases per episode & One shelf & All candidates \\
+\hline
+5 & 615 & 635 \\
+500 & 622 & 684 \\
+\hline
+\end{tabular}
+\end{table}

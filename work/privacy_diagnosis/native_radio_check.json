@@ -1,0 +1,29 @@
+{
+  "checkpoint_sha256": [
+    "503f1f918520629cf5e749aee7cd59fc755dcb5ade4671f2e388c9bc23f53f01",
+    "3642d2c209473f0c95fd928db6eaf16bd51cc6c42c7407d79d9e4c07b39bf843",
+    "2a2fe79a7562bb2c0298bd4e0ecb6a329598a808ff4ee4276b5d3c58e25415f5",
+    "085349dcd7cad550c28fedc65b5e22f071c3a9fff22dd9847936bcc3df4bbdfe",
+    "a743a437460d834d459560796fb883c916dd78d88b8a6ab95fba70e818815876",
+    "d99f821844293428e63c2a2b4b287804b9ccc156c05f38ceddb58697d9b46054",
+    "20c8b111eeba2347f8bc7356f599cc3842ada4a349e8d04803e836316c088bb8",
+    "4bc8c704efc14965220d6d56121be35a77db109d7d57d6d250af45ee9689ea95"
+  ],
+  "real_observation_parity_cases": 8,
+  "all_eight_native_model_masks_empty": true,
+  "synthetic_decoder_test_edges": 6,
+  "synthetic_decoder_expected_public_rack": [
+    1,
+    1
+  ],
+  "synthetic_decoder_matched_four_receivers": true,
+  "grid_shape_height_width": [
+    20,
+    10
+  ],
+  "episode_sender_epsilon": 20,
+  "episode_sender_delta": 1e-05,
+  "release_count": 500,
+  "rho_per_sender_release": 0.009861837750658143,
+  "frozen_interface": "Closest public self-state template to admitted native individual aggregate; absent report for no admission."
+}

@@ -1,0 +1,43 @@
+Continuous warehouse transfer study
+
+The study uses four mobile robots and four simultaneously active requests in
+RWARE. A 500-step shift is the experimental unit. The two fixed layouts have
+64 independent held-out starts each. All seven policies run on every start.
+The two smoke starts have their own directory and are excluded from inference.
+The local source lock and UTC timestamp precede all study trajectories.
+
+Use ordinary Python 3.13.3 and install the versions below in an isolated CPU
+environment. Run the commands from the extracted archive root. The run checks
+the exact source and runtime hashes recorded in work/continuous_transfer/lock.json.
+
+python -m pip install rware==2.0.0 gymnasium==1.4.0 numpy==2.3.0 networkx==3.5 PyYAML==6.0.2
+python work/continuous_transfer/test_radio.py
+python work/continuous_transfer/analyse.py
+python work/continuous_transfer/audit.py --split heldout --replay
+
+To regenerate all trajectories, copy the extracted evidence to a new directory
+and rename work/continuous_transfer/runs to work/continuous_transfer/runs_saved
+in the new copy. Leave the source lock in place. Then run
+
+python work/continuous_transfer/run.py --mode smoke --workers 2
+python work/continuous_transfer/run.py --mode heldout --workers 4
+python work/continuous_transfer/analyse.py
+python work/continuous_transfer/audit.py --split heldout --replay
+
+Running either collection command with a complete trace already present verifies
+and reuses it. Compare action, event, reward, signal and queue array hashes for
+exact trajectory replication. NPZ container bytes can depend on packaging.
+The inherited fitted count table and notebook source are included. The prior pilot
+archive supplies model inputs only. Its outcomes are excluded from this study.
+
+Episode receipts contain paired initial-state fingerprints, 500 joint actions,
+native rewards, delivery times, every queue replacement, and the initial and final
+queues. At the five public release slots they record local knowledge, truthful and
+randomized packet codes, delivered reports, and paired immediate decisions with
+and without the incoming report. The initial episode fingerprint and radio seed
+are shared between policies on a matched start. The simulator advances its own
+random state as shelves are delivered, so later order streams can diverge.
+
+The results table gives shift-level policy effects with intervals conditional on
+the two tested layouts and the frozen controller. Counts of decisions describe
+mechanisms on the trajectories that each policy actually induced.

@@ -1,0 +1,68 @@
+{
+  "layout": "side",
+  "seed": 904118,
+  "key": "ff5b4f1a3e256bb9ab8034ae9c3f7d8beba9a8819adffbcea0206bc6e6d18216",
+  "original_sha256": "4f821ba3c8fd2349912219a635f8a6966256e445f3d9f1ddc5e904c3e44a86f6",
+  "traces": {
+    "factual": "a332d7d6925b66ea61649332d4db3296c7e3056cf1d4691e611ba289cab7337d",
+    "omit-0-1": "c47e6fc4f93b8714faf88971358ceb15cc4b2d5141e84a5cd60d141980d1c39f",
+    "omit-300-0": "4df77a8f94c7780cc9c50ac6f7ef0d0d0f2eb2031158d304dfeccb79b578e4fc",
+    "omit-300-3": "1659c72368ce0b37227dd909b000db2d61021fec548e13af70e92516d0eb0091"
+  },
+  "rows": [
+    {
+      "t": 0,
+      "robot": 1,
+      "shelf_id": 58,
+      "distance": 5,
+      "factual_target_time": 16,
+      "factual_target_100": 1,
+      "factual_target_500": 1,
+      "factual_total": 24,
+      "factual_window": 4,
+      "factual_pickup_time": 6,
+      "omitted_target_time": 16,
+      "omitted_target_100": 1,
+      "omitted_target_500": 1,
+      "omitted_total": 24,
+      "omitted_window": 4,
+      "omitted_pickup_time": 6
+    },
+    {
+      "t": 300,
+      "robot": 0,
+      "shelf_id": 69,
+      "distance": 15,
+      "factual_target_time": 334,
+      "factual_target_100": 1,
+      "factual_target_500": 1,
+      "factual_total": 24,
+      "factual_window": 6,
+      "factual_pickup_time": 318,
+      "omitted_target_time": 334,
+      "omitted_target_100": 1,
+      "omitted_target_500": 1,
+      "omitted_total": 24,
+      "omitted_window": 6,
+      "omitted_pickup_time": 318
+    },
+    {
+      "t": 300,
+      "robot": 3,
+      "shelf_id": 28,
+      "distance": 6,
+      "factual_target_time": 325,
+      "factual_target_100": 1,
+      "factual_target_500": 1,
+      "factual_total": 24,
+      "factual_window": 6,
+      "factual_pickup_time": 314,
+      "omitted_target_time": 325,
+      "omitted_target_100": 1,
+      "omitted_target_500": 1,
+      "omitted_total": 26,
+      "omitted_window": 6,
+      "omitted_pickup_time": 314
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+method:
+  name: clean_hierarchy
+privacy:
+  enabled: false
+  allocation_mode: uniform

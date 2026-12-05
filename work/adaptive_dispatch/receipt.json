@@ -1,0 +1,18 @@
+{
+  "simulator": "RWARE 2.0.0",
+  "development_trajectories": 48,
+  "test_trajectories": 48,
+  "test_factor_cells": 96,
+  "steps_endpoint": "actual requested-shelf delivery",
+  "noise_draws_per_cell": 8192,
+  "code_and_evidence_sha256": {
+    "design.json": "6b7ed73dd23969633c44b041cebd53030c35de8b577f716445e5850f253b3ffd",
+    "run.py": "fe4dc5a9719ac32bef8d175360f46428aa0d5ae10ce357d45ea33bcfe48fcb21",
+    "results.csv": "91d1f984cf87be0a0eb76f6244f0010ca8e874ba089daa22b9debe83cee4431e",
+    "cells.csv": "3f76531e0d0bc596b02ec8ec273e29864b42c4a666ed305aaef354a181bc1fee",
+    "development_grid.csv": "1cf05c327bb5cab38a44d1a5c84b780ff48986b618d01c77a78168469659a949",
+    "simulator_trajectories.csv": "84dbfd8dc15f96fdf7d4b7a0a4f727a3785b5d7a7a801a0403d84025f22e553c",
+    "run_probe.py": "7b6d87ded254ba28d82da3b9a5a5bb99e1fdefc3c0e9808b3ec12b8b608ceefa",
+    "privacy.py": "b58e21a3e97c4558d65469b364f5d34354ab10a3bf0763a02f2688901c7d9016"
+  }
+}

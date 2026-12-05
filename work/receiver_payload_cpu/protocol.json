@@ -1,0 +1,22 @@
+{
+  "study": "Two-bay dispatch with the native private receiver and native payload layers",
+  "checkpoints": [6201,6202,6203,6204,6205,6206,6207,6208],
+  "development_distances": [4,6,8],
+  "evaluation_distances": [5,9,13],
+  "public_scout_sides": [0,1],
+  "carrier_headings": ["UP","DOWN"],
+  "requests": [0,1],
+  "primary": "Source-gate and payload interaction on average requested-shelf delivery time using uniform per-layer shares of the V8 rho calibrated to sender epsilon 20, delta 1e-5, 500 public releases. Only the dispatch release influences decisions. Secondary mechanism endpoints are accepted scout links, first target accuracy and delivery before the fixed geometric deadline.",
+  "secondary": "Clipped clean diagnostic and a separate one-release protocol spending the same episode-level privacy budget entirely at dispatch. Results under the one-release protocol cannot be ascribed to V8's 500-release design.",
+  "interventions": "Original V8 strict mean-cosine >0.9 gate versus forced open, crossed with individual self-state versus global local-sensor patch summary. Policies encode three 32d fields, clip and release them jointly once; gate and two candidate payloads use the exact same released tensors. Only the chosen single field reaches the readout, conditional on admission. No peer path when closed. No additional release or budget from a payload swap.",
+  "decision": "Nearest clean development centroid for requested bay, separately fit for each full-budget checkpoint, payload and public scout bay. The publicly sited scout's bay conveys no target information due to balanced crossed orders. All conditions have the same public side information. A tie, empty neighbourhood or identically zero template difference dispatches left. The readout fits only the disjoint development distances. This mechanism diagnostic substitutes a two-way dispatch readout and a fixed feedback navigator for the four-robot policy's native five-action actor. The closed-link baseline achieves exactly 50% on balanced order twins.",
+  "design": "One scout, one carrier and one requested shelf. The two counterfactual requests have identical carrier initial observations and identical scout self-state. For each held-out state, simulate both feasible first-bay choices with the same RWARE controller and log delivery reward/queue confirmation and all actions. Reuse only those deterministic potential trajectories. No claim of independently sampled warehouses from reused trajectories.",
+  "evaluation": "For the forced-open case integrate the linear readout's one-dimensional Gaussian analytically. For the native gate use independent blocks and shared noise across request twins, gates and payloads. Estimate Monte Carlo uncertainty by averaging the 8 checkpoint × 12 geometry means within each of the independent noise blocks. For private hard-gate estimates also report the strict total number of observed accepted links. The full-budget checkpoint is the independent training unit, with descriptive paired t intervals across checkpoint mean delivery-time benefits. MC blocks do not count as trained policies.",
+  "eps": 20.0,
+  "delta": 0.00001,
+  "blocks": 16,
+  "draws_per_block": 256,
+  "random_seed": 2601203,
+  "expected_v8_zip_sha256": "0fa92363f9d5e1713e6f8fcd420956bfd647392fd969fbcdfcedc1e4ad3cbcbc",
+  "expected_checkpoint_bundle_sha256": "8bb5ce24750fbbaf1bf5f789399e0c9af585d9062650ef178843821aa47d4c2b"
+}

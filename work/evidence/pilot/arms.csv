@@ -1,0 +1,8 @@
+arm,episodes,steps,deliveries,positive_episodes,throughput,blocked_forward,noop_actions,eligible_pairs,edges,steps_any_edge,receivers,nonempty_receivers,nonzero_aggregates,steps_nonzero,same_state_action_changes,same_state_team_changes,live_shuffle_action_changes,clean_edges,graph_overlap,graph_union,clipped_by_layer,median_of_seed_median_native_batch_ms
+clean_live,24,12000,0,0,0.0,31505,0,72000,26408,9498,48000,28974,28974,9498,1,1,4,26408,26408,26408,"[2896, 5502, 16998]",3.13215
+clean_masked,24,12000,0,0,0.0,31510,0,72000,27900,9498,48000,29470,29470,9498,1,1,4,27900,27900,27900,"[2896, 5502, 16998]",2.9928
+clean_shuffled,24,12000,0,0,0.0,31535,0,72000,23916,9498,48000,29466,29466,9498,79,46,81,23916,23916,23916,"[2896, 5502, 16998]",2.85375
+private_live,24,12000,0,0,0.0,31510,0,72000,0,0,48000,0,0,0,0,0,0,27900,0,27900,"[2896, 5502, 16998]",3.04265
+private_masked,24,12000,0,0,0.0,31510,0,72000,0,0,48000,0,0,0,0,0,0,27900,0,27900,"[2896, 5502, 16998]",3.00445
+private_shuffled,24,12000,0,0,0.0,31510,0,72000,0,0,48000,0,0,0,0,0,0,27900,0,27900,"[2896, 5502, 16998]",3.01
+random,24,12000,2,2,0.00016666666666666666,3536,9522,,,,,,,,,,,,,,,

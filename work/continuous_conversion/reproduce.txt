@@ -1,0 +1,30 @@
+Rack choices and completed warehouse deliveries
+
+This retrospective analysis is an addendum to the continuous transfer study.
+Each included decision has its own paired omission trajectory. Decisions that
+share a start also share the factual trajectory and are resampled together.
+The exact selection and endpoint definitions are in protocol.json.
+
+The evidence ZIP preserves the project-relative directory structure. It contains
+the original private_need traces and frozen controller inputs required to run
+the analysis. Keep that structure when extracting. Use Python 3.13.3 with
+RWARE 2.0.0, Gymnasium 1.4.0, NumPy 2.3.0, NetworkX 3.5 and PyYAML 6.0.2.
+The parent runtime lock also verifies the simulator source digest. All work
+can be reproduced on a local CPU.
+
+From the extracted root, to re-check the complete evidence and generate the report
+
+python work/continuous_conversion/audit.py --split heldout
+python work/continuous_conversion/summarize.py
+
+To recreate all omission trajectories, make a fresh extraction and rename its
+work/continuous_conversion/runs folder. Then use
+
+python work/continuous_conversion/collect.py --split smoke --workers 2
+python work/continuous_conversion/collect.py --split heldout --workers 4
+python work/continuous_conversion/audit.py --split heldout
+python work/continuous_conversion/summarize.py
+
+Native action and replacement arrays should match. Each factual shift is also
+checked against the original previously archived trajectory. The smoke runs are
+excluded from all reported estimates. All comparisons use a single frozen policy.

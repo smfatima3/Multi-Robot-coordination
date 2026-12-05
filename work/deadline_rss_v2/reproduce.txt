@@ -1,0 +1,70 @@
+Private peer reports and warehouse service deadlines
+Reproducing the elapsed-time correction
+
+Use a clean extraction of RSS_deadline_three_experiments_evidence.zip with Python
+3.13. Run the commands from the extraction's root, which contains work/ and
+outputs/. The recorded reports and manuscript tables are under
+outputs/deadline_clock_revision/. The correction report identifies the original
+and corrected measurements. The package contains the executable study sources,
+locked model and protocol, per-start receipts and raw traces for both clocks.
+
+python -m pip install rware==2.0.0 numpy==2.3.0 gymnasium==1.4.0 networkx==3.5 PyYAML==6.0.2
+
+To check every SHA-256 in the zip, pass its actual location.
+
+python work/deadline_rss_v2/publish.py --verify ../RSS_deadline_three_experiments_evidence.zip
+
+Original clock forensics
+
+python work/deadline_rss_v2/clock_forensics.py
+python work/deadline_rss_v2/physics_audit.py deadline_rss
+python work/deadline_rss_v2/matched_clock.py
+python work/deadline_rss_v2/older_windows_audit.py
+
+clock_forensics.json isolates the endpoint arithmetic by applying the elapsed-time
+definition to the original jobs and recorded actions. matched_clock.json follows
+the frozen original deployment policies on the original starts with the corrected
+clock. The physics audit reconstructs completions and receiver inputs by playing
+recorded actions into stock RWARE. Its JSON lists the selected starts and arms.
+The original study lives under work/deadline_rss.
+older_windows_audit.py separately checks the single-order and retrospective
+100-action endpoints using the two included earlier evidence archives.
+
+Corrected study from saved output
+
+python -m unittest discover -s work/deadline_rss_v2 -p "test*.py"
+python work/deadline_rss_v2/analysis.py
+python work/deadline_rss_v2/audit.py
+python work/deadline_rss_v2/physics_audit.py deadline_rss_v2
+python work/deadline_rss_v2/paper_report.py
+python work/deadline_rss_v2/correction_report.py
+
+The analysis reconstructs the paper estimates and paired intervals from the
+saved receipts. Run analysis before audit to use the path conventions of your
+operating system. The audit reconstructs the deadline outcomes from the native
+events and replays a trajectory per held-out design cell. paper_report.py adds
+counts and timing measurements and regenerates the title and abstract. Reported
+decision latency depends on the local machine, software cache and scheduling.
+
+Fresh simulation from frozen inputs
+
+The following command copies the required simulator sources, study protocol and
+controller inputs into a new directory. Choose a destination that does not
+exist. It also copies the analysis and replay tools for the corrected run.
+
+python work/deadline_rss_v2/publish.py --simulation-inputs ../clock-rerun
+cd ../clock-rerun
+python work/deadline_rss_v2/runner.py --backend local --stage all --workers 4
+python work/deadline_rss_v2/audit.py
+python work/deadline_rss_v2/physics_audit.py deadline_rss_v2
+python work/deadline_rss_v2/paper_report.py
+
+The CPU runner fits the model on development starts, selects the comparator and
+sample sizes on validation, freezes those choices, and runs all three held-out
+studies. It resumes verified completed starts after an interruption. The fresh
+run produces its own receipts including Python and platform metadata. Compare
+actions, native event times, order manifests, fitted choices and paired
+estimates across operating systems. The original cloud run used Modal CPU
+workers. To reproduce using an authorized Modal account, install modal==1.5.4
+and use the same runner with --backend modal --stage all. The application
+receipt is at work/deadline_rss_v2/modal_receipt.json.

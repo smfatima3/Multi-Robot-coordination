@@ -1,0 +1,299 @@
+{
+  "arms": [
+    {
+      "W": 500,
+      "gate": "original",
+      "payload": "individual",
+      "accepted": 0,
+      "attempted": 786432,
+      "accuracy": 0.5,
+      "steps": 30.0,
+      "on_time": 0.5
+    },
+    {
+      "W": 500,
+      "gate": "original",
+      "payload": "global",
+      "accepted": 0,
+      "attempted": 786432,
+      "accuracy": 0.5,
+      "steps": 30.0,
+      "on_time": 0.5
+    },
+    {
+      "W": 500,
+      "gate": "open",
+      "payload": "individual",
+      "accepted": 786432,
+      "attempted": 786432,
+      "accuracy": 0.5,
+      "steps": 30.0,
+      "on_time": 0.5
+    },
+    {
+      "W": 500,
+      "gate": "open",
+      "payload": "global",
+      "accepted": 786432,
+      "attempted": 786432,
+      "accuracy": 0.5001880034918885,
+      "steps": 29.996991944129782,
+      "on_time": 0.5001880034918885
+    },
+    {
+      "W": 1,
+      "gate": "original",
+      "payload": "individual",
+      "accepted": 0,
+      "attempted": 786432,
+      "accuracy": 0.5,
+      "steps": 30.0,
+      "on_time": 0.5
+    },
+    {
+      "W": 1,
+      "gate": "original",
+      "payload": "global",
+      "accepted": 0,
+      "attempted": 786432,
+      "accuracy": 0.5,
+      "steps": 30.0,
+      "on_time": 0.5
+    },
+    {
+      "W": 1,
+      "gate": "open",
+      "payload": "individual",
+      "accepted": 786432,
+      "attempted": 786432,
+      "accuracy": 0.5,
+      "steps": 30.0,
+      "on_time": 0.5
+    },
+    {
+      "W": 1,
+      "gate": "open",
+      "payload": "global",
+      "accepted": 786432,
+      "attempted": 786432,
+      "accuracy": 0.5042035951267676,
+      "steps": 29.93274247797172,
+      "on_time": 0.5042035951267676
+    },
+    {
+      "W": 0,
+      "gate": "original",
+      "payload": "individual",
+      "accepted": 84,
+      "attempted": 192,
+      "accuracy": 0.5,
+      "steps": 30.0,
+      "on_time": 0.5
+    },
+    {
+      "W": 0,
+      "gate": "original",
+      "payload": "global",
+      "accepted": 84,
+      "attempted": 192,
+      "accuracy": 0.71875,
+      "steps": 26.5,
+      "on_time": 0.71875
+    },
+    {
+      "W": 0,
+      "gate": "open",
+      "payload": "individual",
+      "accepted": 192,
+      "attempted": 192,
+      "accuracy": 0.5,
+      "steps": 30.0,
+      "on_time": 0.5
+    },
+    {
+      "W": 0,
+      "gate": "open",
+      "payload": "global",
+      "accepted": 192,
+      "attempted": 192,
+      "accuracy": 1.0,
+      "steps": 22.0,
+      "on_time": 1.0
+    }
+  ],
+  "interactions": [
+    {
+      "W": 500,
+      "metric": "steps",
+      "positive_means": "added benefit from opening gate with shelf payload",
+      "interaction": 0.0030080558702145765,
+      "checkpoint_deltas": [
+        0.0028517694964200757,
+        0.0008401364494083907,
+        0.008877991847811018,
+        0.0016748120380434273,
+        0.0027370793663514803,
+        0.0038621350486778283,
+        0.001325896797499837,
+        0.0018946259175045554
+      ],
+      "descriptive_training_seed_t95": [
+        0.0008688910355934068,
+        0.005147220704835746
+      ],
+      "MC_only_mean": 0.003682454427083509,
+      "conditional_MC_only_t95": [
+        0.0030917845322648296,
+        0.004273124321902189
+      ]
+    },
+    {
+      "W": 500,
+      "metric": "accuracy",
+      "positive_means": "added benefit from opening gate with shelf payload",
+      "interaction": 0.0001880034918885498,
+      "checkpoint_deltas": [
+        0.0001782355935265878,
+        5.250852808802442e-05,
+        0.0005548744904881886,
+        0.0001046757523777142,
+        0.00017106746039707854,
+        0.00024138344054258631,
+        8.286854984407288e-05,
+        0.00011841411984414574
+      ],
+      "descriptive_training_seed_t95": [
+        5.430568972475362e-05,
+        0.00032170129405234603
+      ],
+      "MC_only_mean": 0.00023142496744791175,
+      "conditional_MC_only_t95": [
+        0.00019186356892036914,
+        0.00027098636597545434
+      ]
+    },
+    {
+      "W": 1,
+      "metric": "steps",
+      "positive_means": "added benefit from opening gate with shelf payload",
+      "interaction": 0.0672575220282825,
+      "checkpoint_deltas": [
+        0.06376644595261993,
+        0.018785995046584958,
+        0.1984859985781391,
+        0.037449721243575596,
+        0.06120201932769831,
+        0.0863573357437808,
+        0.02964784731343073,
+        0.0423648130204306
+      ],
+      "descriptive_training_seed_t95": [
+        0.019433136237673773,
+        0.11508190781889123
+      ],
+      "MC_only_mean": 0.07119750976562489,
+      "conditional_MC_only_t95": [
+        0.0686824774697661,
+        0.07371254206148367
+      ]
+    },
+    {
+      "W": 1,
+      "metric": "accuracy",
+      "positive_means": "added benefit from opening gate with shelf payload",
+      "interaction": 0.004203595126767545,
+      "checkpoint_deltas": [
+        0.003985402872038413,
+        0.0011741246904113378,
+        0.012405374911133582,
+        0.0023406075777233637,
+        0.0038251262079810333,
+        0.005397333483986411,
+        0.0018529904570894207,
+        0.0026478008137768017
+      ],
+      "descriptive_training_seed_t95": [
+        0.0012145710148544868,
+        0.007192619238680604
+      ],
+      "MC_only_mean": 0.004440307617187498,
+      "conditional_MC_only_t95": [
+        0.004275822529364781,
+        0.004604792705010216
+      ]
+    },
+    {
+      "W": 0,
+      "metric": "steps",
+      "positive_means": "added benefit from opening gate with shelf payload",
+      "interaction": 4.5,
+      "checkpoint_deltas": [
+        4.0,
+        6.0,
+        4.0,
+        6.0,
+        4.0,
+        4.0,
+        4.0,
+        4.0
+      ],
+      "descriptive_training_seed_t95": [
+        3.7259950269248403,
+        5.27400497307516
+      ],
+      "MC_only_mean": 4.5,
+      "conditional_MC_only_t95": null
+    },
+    {
+      "W": 0,
+      "metric": "accuracy",
+      "positive_means": "added benefit from opening gate with shelf payload",
+      "interaction": 0.28125,
+      "checkpoint_deltas": [
+        0.25,
+        0.375,
+        0.25,
+        0.375,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "descriptive_training_seed_t95": [
+        0.23287468918280252,
+        0.3296253108171975
+      ],
+      "MC_only_mean": 0.28125,
+      "conditional_MC_only_t95": null
+    }
+  ],
+  "checkpoint_hashes": {
+    "6201": "503f1f918520629cf5e749aee7cd59fc755dcb5ade4671f2e388c9bc23f53f01",
+    "6202": "3642d2c209473f0c95fd928db6eaf16bd51cc6c42c7407d79d9e4c07b39bf843",
+    "6203": "2a2fe79a7562bb2c0298bd4e0ecb6a329598a808ff4ee4276b5d3c58e25415f5",
+    "6204": "085349dcd7cad550c28fedc65b5e22f071c3a9fff22dd9847936bcc3df4bbdfe",
+    "6205": "a743a437460d834d459560796fb883c916dd78d88b8a6ab95fba70e818815876",
+    "6206": "d99f821844293428e63c2a2b4b287804b9ccc156c05f38ceddb58697d9b46054",
+    "6207": "20c8b111eeba2347f8bc7356f599cc3842ada4a349e8d04803e836316c088bb8",
+    "6208": "4bc8c704efc14965220d6d56121be35a77db109d7d57d6d250af45ee9689ea95"
+  },
+  "test_states": 24,
+  "development_states": 24,
+  "physical_test_trajectories": 48,
+  "code": {
+    "run.py": "70fbf89338469a7941daabed51762e3e462c725716f1172ddd7af943ca185935",
+    "run_probe.py": "7b6d87ded254ba28d82da3b9a5a5bb99e1fdefc3c0e9808b3ec12b8b608ceefa",
+    "model.py": "5138854d12c946ffa55e53f3029b5a49bd312190a5739e8dc531013ada683fe0",
+    "privacy.py": "b58e21a3e97c4558d65469b364f5d34354ab10a3bf0763a02f2688901c7d9016"
+  },
+  "design_hash": "8e8d12c5bb73410312c658d135695198457c31b01e1f39d8b113582969dc3223",
+  "two_bay_design_hash": "e49e9b3d151fd0c32df9c764a9b6b894888b112afe23f8fdb09cdf2e912865d6",
+  "environment": {
+    "numpy": "2.3.0",
+    "torch": "2.13.0",
+    "scipy": "1.15.3",
+    "rware": "2.0.0",
+    "gymnasium": "1.4.0",
+    "PyYAML": "6.0.2"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "mode": "heldout",
+  "verified_resets": 768,
+  "verified_routes": 3072,
+  "verified_frames": 9216,
+  "private_overrides_local_cue": 98,
+  "known_law_dispatch": {
+    "peer_only/private_correct": 0.616,
+    "peer_only/masked_correct": 0.25,
+    "peer_only/target_changed": 0.6815,
+    "local80/private_correct": 0.8144,
+    "local80/masked_correct": 0.8,
+    "local80/target_changed": 0.1248
+  },
+  "replayed_routes": 32,
+  "correct_first_time_range": [
+    19,
+    27
+  ],
+  "wrong_first_time_range": [
+    35,
+    78
+  ],
+  "raw_archive_sha256": "f3f59eb423617f30cee181fd5a8ee09fc8495123c80259358433adddb56c7b91"
+}

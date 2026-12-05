@@ -1,0 +1,6 @@
+live,reference,training_seeds,seed_differences,mean_difference,ci_low,ci_high
+clean_live,clean_masked,"[6101, 6102, 6103]","[0.0, 0.0, 0.0]",0.0,,
+private_live,private_masked,"[6101, 6102, 6103]","[0.0, 0.0, 0.0]",0.0,,
+clean_live,clean_shuffled,"[6101, 6102, 6103]","[0.0, 0.0, 0.0]",0.0,,
+private_live,private_shuffled,"[6101, 6102, 6103]","[0.0, 0.0, 0.0]",0.0,,
+clean_live,random,"[6101, 6102, 6103]","[0.0, -0.00025, -0.00025]",-0.00016666666666666666,-0.0005252210608080118,0.00019188772747467852

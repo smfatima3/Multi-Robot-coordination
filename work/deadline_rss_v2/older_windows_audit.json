@@ -1,0 +1,39 @@
+{
+  "audit_script_sha256": "20df217b4d95589ee3576da7b243504f8e8bf430cc19f5f98fce37d582e745ef",
+  "continuous_replay": {
+    "contributing_starts": 104,
+    "decisions": 182,
+    "endpoint": "First native replacement of the focal pending order in the 100 actions starting at the decision.",
+    "factual_on_action_100": 0,
+    "factual_timely": 175,
+    "omitted_on_action_100": 0,
+    "omitted_timely": 142,
+    "starts": 128
+  },
+  "input_archives": {
+    "outputs/RSS_prospective_dispatch_evidence.zip": "cdb4899178d5b1c812ea31e17955ebfacb14d1f584c48b9b8b37351b10dc3d21",
+    "outputs/RSS_rack_choice_conversion_evidence.zip": "4e3e3a1f1139a9d59de90803ee9cabec60ecc57c176ebbf85a94485558e2af39"
+  },
+  "single_order": {
+    "completions_on_action_34": 0,
+    "endpoint": "A native queue change after at most 34 completed actions.",
+    "frames": 9216,
+    "heldout_archive_sha256": "f3f59eb423617f30cee181fd5a8ee09fc8495123c80259358433adddb56c7b91",
+    "routes": 3072,
+    "starts": 768,
+    "timely_per_condition_and_channel": {
+      "local80/clean": 768,
+      "local80/masked": 607,
+      "local80/private": 623,
+      "local80/unrelated": 440,
+      "local_exact/clean": 768,
+      "local_exact/masked": 768,
+      "local_exact/private": 768,
+      "local_exact/unrelated": 768,
+      "peer_only/clean": 768,
+      "peer_only/masked": 185,
+      "peer_only/private": 465,
+      "peer_only/unrelated": 216
+    }
+  }
+}

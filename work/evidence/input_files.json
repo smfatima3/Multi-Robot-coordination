@@ -1,0 +1,18 @@
+{
+  "ICRA_RQ1_ordered_v8.ipynb": {
+    "bytes": 5074,
+    "sha256": "03d0c47b2540be0512371f20998593021457ab4cc849a77f34ff97d7fd95059b"
+  },
+  "ICRA_experimentation_v8.zip": {
+    "bytes": 376381,
+    "sha256": "0fa92363f9d5e1713e6f8fcd420956bfd647392fd969fbcdfcedc1e4ad3cbcbc"
+  },
+  "Paper1_RSS_review.zip": {
+    "bytes": 12123,
+    "sha256": "9abe495b07bfb07b71a756af809bcc6368644fb5a44d237fc99fe69e0d6821fd"
+  },
+  "paper_1.pdf": {
+    "bytes": 1692935,
+    "sha256": "d775e36b8b2b23ca22066efbaa6e6c73243e1f9162fc0762b05d6de09944d877"
+  }
+}

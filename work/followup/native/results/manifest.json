@@ -1,0 +1,25 @@
+{
+  "code_sha256": "a0d8850eec92e3226da1467a360ca278f7abc8b4fa7de1627735e38dab07404a",
+  "protocol_sha256": "40e176b6f0fe4c5d5bcfafd1a74cccdb80ba5d55602d92c02b5f824be1d63395",
+  "config_sha256": "8294d4a5bb31318e02517319451963ded9e3e487af6a143ce76cf9a04dd86662",
+  "environment": {
+    "id": "rware-small-4ag-v2",
+    "sensor_range": 2,
+    "request_queue_size": 4,
+    "max_steps": 500,
+    "max_inactivity_steps": 500,
+    "num_envs": 32,
+    "reward_type": "global",
+    "observation_type": "dict",
+    "normalised_coordinates": false,
+    "msg_bits": 0
+  },
+  "python": "3.13.3",
+  "versions": {
+    "rware": "2.0.0",
+    "gymnasium": "1.4.0",
+    "numpy": "2.3.0",
+    "networkx": "3.5",
+    "PyYAML": "6.0.2"
+  }
+}

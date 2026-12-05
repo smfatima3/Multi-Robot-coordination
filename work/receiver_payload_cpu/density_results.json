@@ -1,0 +1,107 @@
+{
+  "method": "Post hoc W=500 sensitivity check. A fixed strict weighted alignment score >0 or an open gate admits observations. Both channels keep the true binary admission decision for every noise draw and state. Exact averaging over the identity and swap permutations within each pair of opposite-request twins holds geometry, scout side, heading and coupled mechanism noise fixed while removing payload-order association before conditioning on admission. This preserves any residual information conveyed by the admission decision. Silent fallback is left. Single global shelf-summary payload. The truthful open result uses the previously saved analytic Gaussian integral. Eight frozen checkpoints, 24 states, 48 saved reward-confirmed deterministic trajectories, 4096 noise draws per state and checkpoint. Checkpoint t intervals are descriptive. Monte Carlo intervals condition on these fixed states and checkpoints; neither interval estimates generalization to other environments.",
+  "arms": [
+    {
+      "gate": "threshold_zero",
+      "channel": "truthful",
+      "accepted": 393139,
+      "opportunities": 786432,
+      "steps": 29.9981689453125,
+      "accuracy": 0.5001195271809895,
+      "on_time": 0.5001195271809895
+    },
+    {
+      "gate": "threshold_zero",
+      "channel": "permuted",
+      "accepted": 393139,
+      "opportunities": 786432,
+      "steps": 29.99998982747396,
+      "accuracy": 0.49999872843424475,
+      "on_time": 0.49999872843424475
+    },
+    {
+      "gate": "open",
+      "channel": "truthful",
+      "accepted": 786432,
+      "opportunities": 786432,
+      "steps": 29.996991944129782,
+      "accuracy": 0.5001880034918885,
+      "on_time": 0.5001880034918885
+    },
+    {
+      "gate": "open",
+      "channel": "permuted",
+      "accepted": 786432,
+      "opportunities": 786432,
+      "steps": 30.0,
+      "accuracy": 0.5,
+      "on_time": 0.5
+    }
+  ],
+  "contrasts": [
+    {
+      "gate": "threshold_zero",
+      "truthful_steps_saved": 0.0018208821614584814,
+      "seed_effects": [
+        0.0013020833333357018,
+        0.000244140625,
+        0.005452473958335702,
+        0.0006510416666642982,
+        0.002278645833332149,
+        0.00244140625,
+        0.00048828125,
+        0.001708984375
+      ],
+      "descriptive_checkpoint_t95": [
+        0.0004185584475511724,
+        0.00322320587536579
+      ],
+      "paired_MC_mean": 0.0018208821614583703,
+      "conditional_MC_t95": [
+        0.0012613014745982937,
+        0.002380462848318447
+      ]
+    },
+    {
+      "gate": "open",
+      "truthful_steps_saved": 0.0030080558702145765,
+      "seed_effects": [
+        0.0028517694964200757,
+        0.0008401364494083907,
+        0.008877991847811018,
+        0.0016748120380434273,
+        0.0027370793663514803,
+        0.0038621350486778283,
+        0.001325896797499837,
+        0.0018946259175045554
+      ],
+      "descriptive_checkpoint_t95": [
+        0.0008688910355934068,
+        0.005147220704835746
+      ],
+      "paired_MC_mean": 0.003682454427083509,
+      "conditional_MC_t95": [
+        0.0030917845322648296,
+        0.004273124321902189
+      ]
+    }
+  ],
+  "checkpoint_hashes": {
+    "6201": "503f1f918520629cf5e749aee7cd59fc755dcb5ade4671f2e388c9bc23f53f01",
+    "6202": "3642d2c209473f0c95fd928db6eaf16bd51cc6c42c7407d79d9e4c07b39bf843",
+    "6203": "2a2fe79a7562bb2c0298bd4e0ecb6a329598a808ff4ee4276b5d3c58e25415f5",
+    "6204": "085349dcd7cad550c28fedc65b5e22f071c3a9fff22dd9847936bcc3df4bbdfe",
+    "6205": "a743a437460d834d459560796fb883c916dd78d88b8a6ab95fba70e818815876",
+    "6206": "d99f821844293428e63c2a2b4b287804b9ccc156c05f38ceddb58697d9b46054",
+    "6207": "20c8b111eeba2347f8bc7356f599cc3842ada4a349e8d04803e836316c088bb8",
+    "6208": "4bc8c704efc14965220d6d56121be35a77db109d7d57d6d250af45ee9689ea95"
+  },
+  "command": "work/rware_env/Scripts/python work/receiver_payload_cpu/density_control.py",
+  "hashes": {
+    "density_control.py": "42f0cf97a34893cddb0bcc0653482b417ccbb4814cbd32d35e6cbf1c463b5b8b",
+    "run.py": "70fbf89338469a7941daabed51762e3e462c725716f1172ddd7af943ca185935",
+    "protocol.json": "8e8d12c5bb73410312c658d135695198457c31b01e1f39d8b113582969dc3223",
+    "open_exact.csv": "8722ef83ad557fdc86dc517c4229d13521151a130d196fb12156c1481a083cec",
+    "simulator_trajectories.csv": "f80cf1e918bf69b1f9d112245e4c495c5d602c3700edc0dfe1e556c0f7cc181e"
+  }
+}

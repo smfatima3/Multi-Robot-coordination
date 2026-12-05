@@ -1,0 +1,15 @@
+{
+  "study": "Learned dispatch at a two-bay first decision, v1",
+  "date": "2026-11-30",
+  "training_distances": [3,4,6,8,10],
+  "test_distances": [5,7,9],
+  "training_seeds": [44101,44102,44103,44104,44105],
+  "factorial": {"scout_sides":[0,1],"headings":["UP","DOWN"],"requested_sides":[0,1],"independent_donor_requested_sides":[0,1]},
+  "models":["task_aware","individual_only"],
+  "training": {"objective":"supervised left/right dispatch cross entropy", "updates":500,"batch_size":64,"learning_rate":0.01,"dropout_probability":0.25,"optimizer":"Adam","weight_decay":0.0},
+  "architecture":"V8 raw extracted 8+12+8 contexts with training-set coordinate standardization (zero-variance scales set to one), separate sender and receiver. Sender 28->32(tanh)->4(tanh); receiver concatenates 28 courier inputs with the four message values and a presence flag, then 33->32(tanh)->2. Individual-only zeros the 20 standardized sender patch features prior to encoder. Architecture, seed, training examples and updates matched. Message dropout switches the complete payload and presence flag to zero. One mandatory clean link, no privacy. No architecture or hyperparameter changes after seeing held-out scores.",
+  "interventions":["live","masked","independent"],
+  "independent":"Transplant the entire learned message from a twin dispatch with the same distance, scout side and courier heading; cross the donor's request independently and uniformly with the receiver's true request, including truthful-by-chance cases. Inference freezes weights and uses deterministic argmax.",
+  "rollouts":"The learned model chooses only the first target from paired native observations; the fixed reference controller follows this target, corrects when it first sees an informative shelf, and executes RWARE movements until first delivery/horizon. Factor identical potential rollout traces by distance, scout side, heading, true request and chosen first target, then join each model prediction to the actual simulator outcome with exactly those inputs.",
+  "endpoints":"Primary test choice accuracy and masked-minus-live restricted time to first delivery, reported for all seeds. Secondary independent-message excess time, deadline and eventual delivery counts. Same template family and sensor range; these are new distances, not arbitrary warehouse generalization. Finite balanced test design, no p-values from redundant trials. Three conditions evaluated even if training fails to attain a competence threshold."
+}

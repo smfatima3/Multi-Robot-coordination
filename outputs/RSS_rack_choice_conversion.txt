@@ -1,0 +1,35 @@
+When does a better-informed rack choice yield an additional delivery?
+
+Retrospective omission study on all 128 matched starts in the original continuous transfer test.
+The private-report policy yielded 182 decisions in 104 starts where a report changed the chosen rack from no actionable requested shelf to an actionable requested shelf.
+Each paired replay withholds the incoming report payload from one receiver at one release. All later decisions follow the same frozen policy in their resulting states.
+The focal order is the request outstanding at that decision. Only its first native replacement counts toward focal service. Later requests for the same shelf count with other orders.
+
+Outcome horizon | Focal orders served with report / omission | Focal gains / ties / losses | Team gains / ties / losses
+Next 100 steps | 175 / 142 | 35 / 145 / 2 | 62 / 96 / 24
+By shift end | 178 / 168 | 12 / 168 / 2 | 70 / 53 / 59
+
+Effect of receiving the report per eligible better-informed decision [pointwise exploratory 95% interval]
+Outcome | Next 100 steps | By shift end
+Delivery of the focal order | +0.181 [+0.109, +0.260] | +0.055 [+0.011, +0.107]
+Deliveries of all other orders | +0.176 [+0.034, +0.321] | +0.456 [-0.580, +1.434]
+All team deliveries | +0.357 [+0.193, +0.534] | +0.511 [-0.543, +1.512]
+
+When the focal order was served | More team deliveries by shift end | Equal | Fewer | Decision pairs
+Served in both, earlier with report | 55 | 17 | 47 | 119
+Only with report | 11 | 1 | 0 | 12
+Equal time in both | 2 | 32 | 6 | 40
+Unserved in both | 0 | 2 | 0 | 2
+Served in both, later with report | 2 | 1 | 4 | 7
+Only with omission | 0 | 0 | 2 | 2
+
+Descriptive view by predecision Manhattan distance to the reported rack
+Rack distance in grid cells | Decisions | Distinct starts | Mean focal effect at 100 steps | Mean team effect at 100 steps | Mean team effect by shift end
+8 cells or closer | 83 | 61 | +0.181 | +0.410 | +0.711
+Over 8 cells | 99 | 70 | +0.182 | +0.313 | +0.343
+Distance measures grid separation, excluding turns, other robots and obstacles. These subgroup means are exploratory.
+
+Each omission is a separate counterfactual against its factual shift. Several decisions can share that shift. Counts across omissions cannot be added to obtain a fleet policy effect.
+Intervals resample the 64 start clusters within each of two fixed layouts, including starts with zero such decisions, and reweight by the number of eligible decisions in each draw. Each pair stays intact.
+Policy changes can alter later order generation, routing and reporting opportunities. Their combined consequences enter the team contrast. The conditioned sample isolates reports with an immediate correction and evaluates whether the focal order crossed each deadline. The design does not isolate a specific downstream cause or an exact mediator.
+These exploratory comparisons use the same starts that motivated the question. A deployment rule would require predictors measured before the intervention and validation on fresh starts.

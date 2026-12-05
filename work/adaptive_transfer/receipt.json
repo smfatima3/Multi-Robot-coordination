@@ -1,0 +1,51 @@
+{
+  "reference_central_probability_upper": 7.271712956611299e-36,
+  "by_episode_epsilon": {
+    "5.0": {
+      "rho_per_release": 0.0008992469608559974,
+      "one_pair_step": 7.791911405339504e-36,
+      "episode_one_arm": 2.337573421601851e-32,
+      "paired_action_divergence_probability": 4.675146843203702e-32,
+      "absolute_mean_delivery_difference": 2.3422485684450548e-29
+    },
+    "10.0": {
+      "rho_per_release": 0.0031007104571508393,
+      "one_pair_step": 9.116290987298091e-36,
+      "episode_one_arm": 2.734887296189427e-32,
+      "paired_action_divergence_probability": 5.469774592378855e-32,
+      "absolute_mean_delivery_difference": 2.7403570707818064e-29
+    },
+    "20.0": {
+      "rho_per_release": 0.009861837750658143,
+      "one_pair_step": 1.3657842188864578e-35,
+      "episode_one_arm": 4.0973526566593735e-32,
+      "paired_action_divergence_probability": 8.194705313318747e-32,
+      "absolute_mean_delivery_difference": 4.1055473619726925e-29
+    },
+    "50.0": {
+      "rho_per_release": 0.039604063951998975,
+      "one_pair_step": 4.388460454314602e-35,
+      "episode_one_arm": 1.3165381362943805e-31,
+      "paired_action_divergence_probability": 2.633076272588761e-31,
+      "absolute_mean_delivery_difference": 1.3191712125669693e-28
+    }
+  },
+  "observed_uniform_private_vs_masked": {
+    "episodes": 256,
+    "private_links": 0,
+    "pair_opportunities": 768000,
+    "changed_steps": 0,
+    "changed_deliveries": 0,
+    "requested_shelves": 2
+  },
+  "goals": 2,
+  "unordered_robot_pairs": 6,
+  "sha256": {
+    "outputs\\RSS_Modal_full_evidence.zip": "8bb5ce24750fbbaf1bf5f789399e0c9af585d9062650ef178843821aa47d4c2b",
+    "work\\v8\\icra_paper1_experiments\\configs\\base.yaml": "8294d4a5bb31318e02517319451963ded9e3e487af6a143ce76cf9a04dd86662",
+    "work\\v8\\icra_paper1_experiments\\configs\\phase_b.yaml": "cfe275df72b45503702c730b53b32a9a731c369263393e0fc6604575ec860b1d",
+    "work\\v8\\icra_paper1_experiments\\src\\icra_privacy\\model.py": "5138854d12c946ffa55e53f3029b5a49bd312190a5739e8dc531013ada683fe0",
+    "work\\v8\\icra_paper1_experiments\\src\\icra_privacy\\privacy.py": "b58e21a3e97c4558d65469b364f5d34354ab10a3bf0763a02f2688901c7d9016",
+    "work\\adaptive_transfer\\check_ceiling.py": "1731e50a75f3f352b77bf249abc182c582bf111271169ff0b78e7e164c303546"
+  }
+}

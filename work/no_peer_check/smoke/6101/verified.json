@@ -1,0 +1,13 @@
+{
+  "scope": "engineering smoke with unmatched training budget",
+  "training_seed": 6101,
+  "realized_train_steps": 2048,
+  "checkpoint_sha256": "831693b54acffc7ac9a091478cb59bebb9963227839cde83df4c26f83bcd1c90",
+  "reference_checkpoint_sha256": "76b8f34071bec5cc1111d73f4217ecca61e7924e60f6536b613ac5f686727e54",
+  "actual_training_config_sha256": "bd1b09430468cbdd29fef26ec1c557d266ffb04a0f549831fa74bc1c087699da",
+  "scorer_sha256": "d67361529cb02b822251387080c61e3e8903c9d0e667009509066cd18414ffe4",
+  "runner_sha256": "bfb71827f7c27d63bbb23bb24a58db7b61525210f4220cae10a154232f7e8535",
+  "package_sha256": "0fa92363f9d5e1713e6f8fcd420956bfd647392fd969fbcdfcedc1e4ad3cbcbc",
+  "training_forwards_with_zero_peer": 290,
+  "paired_episodes": 2
+}

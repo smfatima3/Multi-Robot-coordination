@@ -1,0 +1,17 @@
+{
+  "mode": "smoke",
+  "source": "8b022974f0a726019ea03c880dfbba404ed8503ed8e413fa1bd6bbefff5bf5e2",
+  "seeds": [
+    861001,
+    861002,
+    861003,
+    861004
+  ],
+  "versions": {
+    "gymnasium": "1.4.0",
+    "rware": "2.0.0",
+    "numpy": "2.3.0",
+    "scipy": "1.15.3"
+  },
+  "python": "3.13.3"
+}

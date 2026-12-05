@@ -1,0 +1,292 @@
+{
+  "n_decisions": 182,
+  "n_starts": 128,
+  "n_starts_contributing": 104,
+  "margins": {
+    "100": {
+      "factual_focal": 175,
+      "omitted_focal": 142,
+      "paired_focal": {
+        "more": 35,
+        "equal": 145,
+        "fewer": 2
+      },
+      "paired_team": {
+        "more": 62,
+        "equal": 96,
+        "fewer": 24
+      }
+    },
+    "500": {
+      "factual_focal": 178,
+      "omitted_focal": 168,
+      "paired_focal": {
+        "more": 12,
+        "equal": 168,
+        "fewer": 2
+      },
+      "paired_team": {
+        "more": 70,
+        "equal": 53,
+        "fewer": 59
+      }
+    }
+  },
+  "paired_differences": {
+    "focal_100": {
+      "difference": 33,
+      "per_decision": 0.1813186813186813,
+      "lower": 0.10857142857142857,
+      "upper": 0.2596685082872928
+    },
+    "other_100": {
+      "difference": 32,
+      "per_decision": 0.17582417582417584,
+      "lower": 0.03389830508474576,
+      "upper": 0.32105263157894737
+    },
+    "team_100": {
+      "difference": 65,
+      "per_decision": 0.35714285714285715,
+      "lower": 0.192769515562249,
+      "upper": 0.5336794841939803
+    },
+    "focal_500": {
+      "difference": 10,
+      "per_decision": 0.054945054945054944,
+      "lower": 0.010752688172043012,
+      "upper": 0.10734463276836158
+    },
+    "other_500": {
+      "difference": 83,
+      "per_decision": 0.45604395604395603,
+      "lower": -0.5795514990328821,
+      "upper": 1.4336887755102028
+    },
+    "team_500": {
+      "difference": 93,
+      "per_decision": 0.510989010989011,
+      "lower": -0.5428754578754578,
+      "upper": 1.5116481545759557
+    }
+  },
+  "timing_vs_shift_deliveries": {
+    "served in both, earlier with report": {
+      "more": 55,
+      "equal": 17,
+      "fewer": 47
+    },
+    "only with report": {
+      "more": 11,
+      "equal": 1,
+      "fewer": 0
+    },
+    "equal time in both": {
+      "more": 2,
+      "equal": 32,
+      "fewer": 6
+    },
+    "unserved in both": {
+      "more": 0,
+      "equal": 2,
+      "fewer": 0
+    },
+    "served in both, later with report": {
+      "more": 2,
+      "equal": 1,
+      "fewer": 4
+    },
+    "only with omission": {
+      "more": 0,
+      "equal": 0,
+      "fewer": 2
+    }
+  },
+  "layouts": {
+    "original": {
+      "starts": 64,
+      "starts_contributing": 52,
+      "decisions": 97,
+      "differences": {
+        "focal_100": 17,
+        "other_100": 18,
+        "team_100": 35,
+        "focal_500": 4,
+        "other_500": 3,
+        "team_500": 7
+      }
+    },
+    "side": {
+      "starts": 64,
+      "starts_contributing": 52,
+      "decisions": 85,
+      "differences": {
+        "focal_100": 16,
+        "other_100": 14,
+        "team_100": 30,
+        "focal_500": 6,
+        "other_500": 80,
+        "team_500": 86
+      }
+    }
+  },
+  "distances": {
+    "8 cells or closer": {
+      "decisions": 83,
+      "starts": 61,
+      "differences": {
+        "focal_100": 15,
+        "other_100": 19,
+        "team_100": 34,
+        "focal_500": 8,
+        "other_500": 51,
+        "team_500": 59
+      }
+    },
+    "Over 8 cells": {
+      "decisions": 99,
+      "starts": 70,
+      "differences": {
+        "focal_100": 18,
+        "other_100": 13,
+        "team_100": 31,
+        "focal_500": 2,
+        "other_500": 32,
+        "team_500": 34
+      }
+    }
+  },
+  "distance_coverage": true,
+  "draws": 20000,
+  "bootstrap_seed": 83271,
+  "receipt_sha256": {
+    "runs/heldout/original/903100.json": "714d66333aa49cdaf99feddd80fc75ffc1c093d529c679fe4eed2ef0a636ae7b",
+    "runs/heldout/original/903101.json": "93befcbb504b27301dc64f5c5b0b62f8792d0f7bab3561a3a84c2be831a7fdb3",
+    "runs/heldout/original/903102.json": "0804e12eb01517ffb1db0fdcf641498223c3bd6d1210776ae0b59027885968cb",
+    "runs/heldout/original/903103.json": "92a4e7a9f4e3b29032da313ff0787177b60fa9aaaa80fb93714155772a234dd8",
+    "runs/heldout/original/903104.json": "d8611a8115991db3a6c4e76a3aad9539facc9857b0eb182e14dc9a5274598b48",
+    "runs/heldout/original/903105.json": "638dc12944296f46a4355866a48aa9c0efd49cf081a09a91f55037728ce6f7ec",
+    "runs/heldout/original/903106.json": "d0ae995f51fd6296cc00abc4c7272e25435f61aab2dcf08169dbb9ed8a810348",
+    "runs/heldout/original/903107.json": "5289c9aa3d4642cc6a62492f039fab11fadfe7c3622b57845c9162dee6f2c865",
+    "runs/heldout/original/903108.json": "91b92f4555cd16c122b848e5165b3a362e8a08391b060ae3e4a89a78d23f43fc",
+    "runs/heldout/original/903109.json": "1d6d0a59c71f6d412e45694223784163b1bb31b10dd483352712afe47efe2bf1",
+    "runs/heldout/original/903110.json": "a74ac47d563b67454ad0f6275b1af23079ab8481a166da7a57394e60ef7cc1c7",
+    "runs/heldout/original/903111.json": "3e2af2fd5a60d7eef68a9d66cd844d7bfa28628c166939cd0f5ca9c84edd0c97",
+    "runs/heldout/original/903112.json": "dedbd8f2beda7945ba06cbba6ea1524271b5d575dcbb78813ad652078cc5603b",
+    "runs/heldout/original/903113.json": "3237b747a970ef053d1b8fb91b11ca1147d4507bf5fac6a266483505addcc3a8",
+    "runs/heldout/original/903114.json": "e4742353cf4aed8413c3ee69fe868bd5a9dc7489d3e230d964acb04c2e1ad426",
+    "runs/heldout/original/903115.json": "2dad7b6327950caad746e99a286fa96ca9529a2f4daa63d80c88e13a51cfe886",
+    "runs/heldout/original/903116.json": "5466255439dc0eaef414fe5a75bfe54e7bfc59a5c25af91ce42a8b28091c5abf",
+    "runs/heldout/original/903117.json": "d00d15c2e758a44701fafeeda6c2dd0a7dde08f3b663318d123a30bb2441f97f",
+    "runs/heldout/original/903118.json": "58ce2dc4963a435a559788e5c395592ade91bd97412cc8deeebbb636b2924fa9",
+    "runs/heldout/original/903119.json": "bc84caa29d6c7f65c22e6f38e71e44cf402c6407a7d2e86ba3a47cc496e6b43d",
+    "runs/heldout/original/903120.json": "838e5e8840438647a190fbb79968578f2d8a276bdc0a8112911335d8404c995e",
+    "runs/heldout/original/903121.json": "85879631bcbd5ed3285287a52e7fa192b18e766449a5ddfff069266b94255c5e",
+    "runs/heldout/original/903122.json": "93ee5d1644de8bb269aa62379d759f41a84e5ad0a8fcca233fad195541d3f26b",
+    "runs/heldout/original/903123.json": "37ce092de12167d2153c24438fce6fc381a61569a5ce09049b1e8ce8520c1f67",
+    "runs/heldout/original/903124.json": "693179f94f370c03f5699cf812fd9ab27803b595207f35cb7e61f3ceb63d8830",
+    "runs/heldout/original/903125.json": "53f97de99f449b29395dfa6e69ce6b50f5cfa6d82a4da531a841b2e0a8b8097d",
+    "runs/heldout/original/903126.json": "d9019b9ce6124d425b60ef0f6eec01f48f0c18c23b5e965b422d2c749b178351",
+    "runs/heldout/original/903127.json": "5d8d801811763d01d41b66a945acdf0642972d09f5fdf985d796e5596cb94f86",
+    "runs/heldout/original/903128.json": "15e8722efc9a8e503a10d32f2a409b8794efd514235dc885b6fa04e2b4449713",
+    "runs/heldout/original/903129.json": "8995a17231399f27ee4adc75a65fde1d00108609dea35f95b033d7f40e76d3fb",
+    "runs/heldout/original/903130.json": "c5b96edbd41b7c5b7cac1a5859616a836642a69aefa8b06775f6c1b2cdeb10e7",
+    "runs/heldout/original/903131.json": "28816984b9dfb6b92bcbfcf63329b4562473e60cf072dc1b41c2e36a3087ad7f",
+    "runs/heldout/original/903132.json": "15eab906a7b234b4f26d3af3464a9926f9f8a47688a5b10218c4c1de9271b4f8",
+    "runs/heldout/original/903133.json": "ebf67c8a6e743ffe76d47b2b716442e6c54f41b625e197f058a54cbfa8aa5f75",
+    "runs/heldout/original/903134.json": "0925f21af66611fdb21dbbbe87b4985aeff3c4a32c83598886a48ee173fe21a6",
+    "runs/heldout/original/903135.json": "0f280b51d73032f0172fcdff39dacd52e1ec88fb7edb219ae55b9fb688559316",
+    "runs/heldout/original/903136.json": "9dda64da6dd8e6eaf993f9dec80b80c7bce81c1bd4d9b810b60ccdaf6262b4d0",
+    "runs/heldout/original/903137.json": "5b6240deea406f34db3ac91ec2c31bb396e8beea406958f42431dc83bad6f431",
+    "runs/heldout/original/903138.json": "7461cb26cc15ad25db15ea2c47027b91cf85ec57668dff4413fb959148508c82",
+    "runs/heldout/original/903139.json": "2b1e7653bb643570ea0cf4d04fe2722b24e70a4ce429b2e0633d48bdc0597c5f",
+    "runs/heldout/original/903140.json": "29c2aa9699867d5c4f3b786f79539f7bc10176d5ac567b5a802888c84a09181f",
+    "runs/heldout/original/903141.json": "c2ed252b565e150edf4ba0e31cc40cb942a92a5e5e6e0c5cc8eefd1082710132",
+    "runs/heldout/original/903142.json": "b2e2344a3dc9273f44a75726044ac35aca42de79e49303cf56bb9744574ed582",
+    "runs/heldout/original/903143.json": "f2a0ea135f8d65b1216d77bec6750dbf823a65d8f748ecc742dfc65591066601",
+    "runs/heldout/original/903144.json": "290b0383598357a00c1f987266cf71cb51c240b5d8f77964e192bcefc700f78e",
+    "runs/heldout/original/903145.json": "c62c6a2ec6310fdf680aa0eff05b2ba825b5db7e4f992099b7ec9775a2853066",
+    "runs/heldout/original/903146.json": "54462545bea9a4b2f6fae44e2a6c7d35775d4fd52e09c574d5726024ce7cb7d3",
+    "runs/heldout/original/903147.json": "5ab981cc27637e34a792676cafe40f1b0a08a31aa3fd8084167233a9abf37a29",
+    "runs/heldout/original/903148.json": "edd24ff3c543ffb197c123959112aadd1a3a710a14a0e0abf37a2d2c5b2abf5c",
+    "runs/heldout/original/903149.json": "453f9438d4078388a7da12ef5d889cba0d58b1a9832546b6dadc114df6739954",
+    "runs/heldout/original/903150.json": "a49864acceffcd6299b718dce2f92cd7279eae1f8237532f99e4a69552654841",
+    "runs/heldout/original/903151.json": "343a05ab25793adcadc726a25047f9223130163977028144661eea208f23b6ec",
+    "runs/heldout/original/903152.json": "34a01b1b36e8683782aa7d43b79dff269f6dcc754334fc75abd758eca83eb276",
+    "runs/heldout/original/903153.json": "95c3ccbf6e9ed9086160769ff40513fb3f8147e7524a6fe60c5897af0b523973",
+    "runs/heldout/original/903154.json": "744d417817cdb34f35c00603e18ece97a66d2bfd100dbcda7e780dc658506e8b",
+    "runs/heldout/original/903155.json": "aca0425709cd7277d9176a939ab319a55a6978eee44236d94f530420aafcf9b6",
+    "runs/heldout/original/903156.json": "839eecb464518a4740a5c2e1027949abf64118c28117c723ae014c50b71ee4da",
+    "runs/heldout/original/903157.json": "960538d818591cb53179cbfd837c5da0f76a9e9786cc0b0f2927df733297cd70",
+    "runs/heldout/original/903158.json": "39391fc30c779810c6db4401dee4e052b2bc8ff863019282880536107220c7e4",
+    "runs/heldout/original/903159.json": "d4cac7a8d956c56cb29a6272bfc31650eda966302ef96e89ffc8a8fbce3a8da6",
+    "runs/heldout/original/903160.json": "9200811295816334c9df88534805d82b23e676c1e168c6ca9b5968f577929385",
+    "runs/heldout/original/903161.json": "9b980b95a77720a8dab848cdc6583add393782d9b78b9a0f5cad41010530571d",
+    "runs/heldout/original/903162.json": "660492840cfb662cef08155341d96fef2be1e52ef69976b676c021b186d218b9",
+    "runs/heldout/original/903163.json": "e328424ba45893da8dd36419f6175247cc20722961fb159f921bf085a3aa1079",
+    "runs/heldout/side/904100.json": "5a9830de6638428a9d9f9a54d906826ad4c785713abe5dd729dcb1fd0d98e272",
+    "runs/heldout/side/904101.json": "ea472d9545ee5ddcb6ae1bf5de58e935fb7015d72f5e9844da509622bb9de25a",
+    "runs/heldout/side/904102.json": "5e2b973d1d076e00c93eefcd599a2828aa98271cd411098a46f788b4ae222d78",
+    "runs/heldout/side/904103.json": "9cfe549170a20510f223532670981eb3ac37bbdb633588d1ab5a1da5cb1bf71b",
+    "runs/heldout/side/904104.json": "2f653102c896f65de860f8e9652545dbadd6a78ac3afc6f89a2ea1bfa06eb034",
+    "runs/heldout/side/904105.json": "de5499ee5b6867453913d3cb55f4ce6948de2460a781baee1eddebce3c6361fc",
+    "runs/heldout/side/904106.json": "559cea41dcfa87d8a60d0afbd664cc6a09ccc20dce04e629cf37cde28ccbfec0",
+    "runs/heldout/side/904107.json": "47b1badd09bc32e3dc8817fb651d372d468288642d62899d2ca911a901fd5c00",
+    "runs/heldout/side/904108.json": "5b2ab25345db03b2527a870c4bf34abeda34f48319d7fe32ff64be3752a2cbf4",
+    "runs/heldout/side/904109.json": "a8ce9f172fbf4134ca2bbf824ea84af8d9f58a6751ed99efc46d8dd8c50a514c",
+    "runs/heldout/side/904110.json": "9021b25759bb0fd776f6cd297898f1b059e5fe5708c112edf090acbe40b6f0cf",
+    "runs/heldout/side/904111.json": "f258fd34e9e3332c22315bcf59ba6e904f0462d02d773359d018bd6b2a9836ba",
+    "runs/heldout/side/904112.json": "b15ade76acb1ab8f7294937e17fefdd9931ebed2415a8d41729a7c3d90707286",
+    "runs/heldout/side/904113.json": "59043fdf8dcc152688eddc8c0a044ba0bf6c5ca423de249bf95891184630b4f3",
+    "runs/heldout/side/904114.json": "43348a6a2042e69df9c895514d9849d35ba677461f8dbe8b7e2f3e09cdc2a360",
+    "runs/heldout/side/904115.json": "2151063c8a43d8b45ded6269b4aca5877b90fc197de437d7c696e1441bb222b9",
+    "runs/heldout/side/904116.json": "948682ce1b35f4c097e59bad9f96c232eac2859a04f3397c40e6c333b95b145f",
+    "runs/heldout/side/904117.json": "cc5e3474ab2777b56566828a96e64860c12c86f2c62ba1970c9176b7f468b39a",
+    "runs/heldout/side/904118.json": "9f355cdbbf3eb195ac19fabc11dec2f960f4a36845c9f6a8ad88da53a96e56ad",
+    "runs/heldout/side/904119.json": "25ffadf1d82986905c20ae5a5ed23b94d44b2480177954520023bc7ed5a2d6d1",
+    "runs/heldout/side/904120.json": "150f4809719529abe36d76e7dfea7c4959fff298f60bf927b76cee6d4076ae3d",
+    "runs/heldout/side/904121.json": "5e8ad8ed6599f6c00812e66fd8c206a237033b1d145423de9b1676fc6c204fd0",
+    "runs/heldout/side/904122.json": "5bfa11cd97f9b6069b567d3c838ed0a43e1504285f71b189e9ae0e337b52a30d",
+    "runs/heldout/side/904123.json": "7672c892446403fbc362f1e123f0a80e38c7b28dd22068f6a8558f1150d408a0",
+    "runs/heldout/side/904124.json": "5f74454549810a70dc59a6fd797cd66ac692215f207ed1cdff881480f69554c1",
+    "runs/heldout/side/904125.json": "5d87ad1edf8734875e7ea2a33e96669c8bd450bdfdd8703edb663d93b69586e9",
+    "runs/heldout/side/904126.json": "c285b619b6037013695028cf32cb9eaa255f8f46b37b6c0d5d48c4e3f81f9914",
+    "runs/heldout/side/904127.json": "cbe7d561569c3b31dfa0daa03250eb9dab90d46af9e2b38ace32ad6d8e5b1cfc",
+    "runs/heldout/side/904128.json": "7437787e247ab7b9f54d8a7d3a87ffec3b151e3b2be36d010fa8270ba5374a55",
+    "runs/heldout/side/904129.json": "88be76e6b9b76aeb452c196ba7beb1b7b5f3735365f69067277a5a01f5924dc6",
+    "runs/heldout/side/904130.json": "8709451dfdc2e2f8e5e7a079fdce41bb8bdbf1a98e83db4be7fb925c08b4c09f",
+    "runs/heldout/side/904131.json": "1de8fe68323b1edd04c873084dbe11bef1734ea4a6e5927eab6bdbfd9a3a6117",
+    "runs/heldout/side/904132.json": "b96f12c69682f935582d8b0d2de2ddab187ef5a0d2ae14f0e8fd413417b826a3",
+    "runs/heldout/side/904133.json": "a1a91dfccc6c304395d3ec4b1c79f96ddec83fd6c437dd9345aa20394519a3fc",
+    "runs/heldout/side/904134.json": "81a9d34a8722938315867f13c9f2a684224c6869d32674b9d013591c331ffeb5",
+    "runs/heldout/side/904135.json": "46e99be1142d6f2e831e0d7dade681a51b704ccf6a881634235e6b7aa3d9709e",
+    "runs/heldout/side/904136.json": "a918c289d3e3eb9e96ab58f6317f4faa548ecfb07157fe832a799637962abd81",
+    "runs/heldout/side/904137.json": "111b347cb36c8dd5dada6e93c68719d0581174038647b865562e236655bcd361",
+    "runs/heldout/side/904138.json": "1a064588d24b552d7d1c708b597547e6d51ac77339ce2b90dde55ba998cb4787",
+    "runs/heldout/side/904139.json": "4991c1605c7be02afd2a6489c3ebc62ae4f3f2cebbc3a4de8733dd44b400ddd3",
+    "runs/heldout/side/904140.json": "348b405881c1f9c86ad92f6ad4e5fbaacf3d2922efd8e68d471ae29d03412388",
+    "runs/heldout/side/904141.json": "c7f6dafac8dd36cda776a8f7d1486b30f0baf942c1abe0b96d4704705dca6f66",
+    "runs/heldout/side/904142.json": "9963ecf2c1a44c1c78cffb2a00958fa127566b742ac53661286d241bb7a43c44",
+    "runs/heldout/side/904143.json": "b85adba40382567f7cfe16a4cb6606e35a129f6d420690f16fd0cd3206bd9122",
+    "runs/heldout/side/904144.json": "cce4a6d72cec0d9ad2d7dd283b45245699d8e3c5f11025154a5a8d1e35c71a69",
+    "runs/heldout/side/904145.json": "bd70c9f2522547fb99e1b2c81e048b6b88aacba56f786d6c451c95567c37ee82",
+    "runs/heldout/side/904146.json": "2722236f220c67f0cb68337525a206c5494e695a80d74e2f90cd025c92529781",
+    "runs/heldout/side/904147.json": "c6a13cf7623c84b7247201ba28465c1fb446a062ccdf9671d02c0f03f0b0e74f",
+    "runs/heldout/side/904148.json": "112d4671c698e63715ce8e6a9ade3483f8894b5e1a9c76974eac98409ec34b27",
+    "runs/heldout/side/904149.json": "25d0c1697c1a05f599008c2fb7251550c29bdf83fef8ff1f5606e533aa0eb819",
+    "runs/heldout/side/904150.json": "3dcfb21b13b5f77cb6df6f1e769580711dbaac8a4782db5473ec699cc02ed173",
+    "runs/heldout/side/904151.json": "18769c9934e48a8ee4dd5c58738b89ad6e8de21ee76c1f39098d268832b42e75",
+    "runs/heldout/side/904152.json": "6c57e912ba3596f7759516736ccbdf0a78d9b0433d30a2da931ca189e4740329",
+    "runs/heldout/side/904153.json": "b2808efc26814889887875a49644c6471f198200594ee805f833bcd531c0dd2f",
+    "runs/heldout/side/904154.json": "d3ae363565d7de2f50adf2e058e3c9d15eb5e6c4ee0fd6eb4c03ff2d240680b9",
+    "runs/heldout/side/904155.json": "d1ed3a3c159ad8f2219936c1a06392337406c98e922bb8e7db4ce22383dea1d3",
+    "runs/heldout/side/904156.json": "de6652c7084ecbb6afd55e9b1f8e5ace0c0b453786b8e06328f0506db0ef82c0",
+    "runs/heldout/side/904157.json": "6e9e99a1b942acc66b99692e328b8372ef9d218bf74ed584f3804a9616dca5c2",
+    "runs/heldout/side/904158.json": "b2ba3e950258ddae16b14cc5c143f3c6645fff2eb386925b71f77624ce18e8e7",
+    "runs/heldout/side/904159.json": "b625aa6607d4989cd077f52fc396988ef4090a57481068dfddfb01f77cd50f76",
+    "runs/heldout/side/904160.json": "8905aae19720ba3530951419b68e1e77f76ec77bf677489123da1909841a9db7",
+    "runs/heldout/side/904161.json": "0b0aa42684d062c13ed859b1f0678c5f1ad295b7534bcfddc060b6e081230928",
+    "runs/heldout/side/904162.json": "fb177cd582731126073e24d5302c31bc997c6a1817bc3cc6aaf41e300adbff78",
+    "runs/heldout/side/904163.json": "865eb6debb1c69714f3dd43bde4c418a6efd83cf32d1ced015e6e8fb8e718b73"
+  }
+}

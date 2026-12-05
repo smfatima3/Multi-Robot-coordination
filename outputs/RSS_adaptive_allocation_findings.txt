@@ -1,0 +1,41 @@
+Public-priority privacy allocation in warehouse dispatch
+
+Research question
+
+At the same sender-message privacy budget, does changing the privacy share of each customer's order improve delivery relative to a fixed split? All private comparisons use the same public priority signal, sender input, dispatch clock and receiver information. The primary setting uses one public dispatch release, epsilon 20 and delta 0.00001. Each of two independent, equally likely left/right orders is represented by a sign of magnitude one. The scout is given a constructed private order ledger. The ledger and public priority are additions to the two-bay warehouse. Navigation uses a scripted controller that corrects course when the shelf comes into view.
+
+One order served
+
+When the two transmitted fields always represent customer A and customer B, the best fixed split was 50/50. Allocating 85% of the budget to the publicly prioritized customer and 15% to the other increased first-bay accuracy from 86.66% to 92.61% and reduced expected delivery time from 33.20 to 31.77 steps. Assigning the same shares independently of priority gave 82.73% and 34.14 steps. A fixed 50/50 sender that encoded the requested order in both fields reached 94.18% and 31.40 steps. All deliveries eventually succeeded.
+
+Two orders served
+
+We combined two physically independent warehouse stations, one serving each customer. Both deliveries have operational value. Each physical trajectory ends at a requested-shelf queue change confirmed by simulator reward. Assigning three times as much weight to the urgent customer's time gives the following exact expectations.
+
+Strategy                         Urgent steps   Ordinary steps   Weighted steps   Both on time
+Best fixed customer split              33.20            33.20            33.20         75.09%
+85/15 adaptive customer split          31.77            36.52            32.96         67.46%
+Fixed 85/15 priority slots             31.77            36.52            32.96         67.46%
+Send only the urgent order             31.40            42.00            34.05         47.09%
+
+The adaptive split gained 0.24 weighted steps (0.73%) over fixed customer slots. Mean completion time with equal order weights increased from 33.20 to 34.14 steps. The adaptive rule starts improving the weighted endpoint only when the urgent order receives more than 69.86% of the weight for this design. The fraction was 75% in the primary protocol. At a per-release budget calibrated for 500 releases with only the initial release observed at dispatch, weighted time changed from 41.52 to 41.47 steps. The fixed-priority encoder tied the adaptive rule at both release rates and all four epsilon values.
+
+Why the priority-slot comparison ties
+
+A sender can always place the urgent order in slot one, the ordinary order in slot two, and use a fixed 85/15 split. Both recipients know the public priority and can undo that permutation. Coupling the noise by rank makes the decoded messages identical for every noise sample. This equivalence holds whether one or both orders must be delivered. The unprotected endpoints concern simulator behavior. The privacy claim covers the sender's messages conditional on the public inputs.
+
+Analytical benchmark for fixed customer fields
+
+For replacement of the two-entry ledger, each scalar has sensitivity at most 2. Under independent Gaussian releases with total cost rho and fraction f for the queried order, sigma = sqrt(2/(rho f)). Given the balanced binary orders, identical courier observations for opposite hidden requests, and independence of the other field, the Bayes sign decoder has accuracy g(f) = Phi(sqrt(rho f/2)). This function is increasing and strictly concave for f > 0. An equally likely priority yields fixed-split mean accuracy [g(f) + g(1-f)]/2, maximized at f = 1/2. The distribution of physical wrong-route penalties is the same for either customer's identity, so the same optimum applies to the primary completion-time comparisons. A development-grid search confirmed this before evaluating disjoint distances.
+
+General Gaussian encoding equivalence
+
+Let x_l be clipped so that ||x_l|| <= C_l, and let f_l be positive public fractions summing to one. Encode a single joint vector by concatenating sqrt(f_l) x_l / C_l. Its L2 norm is at most one, so under replacement its sensitivity is at most two. Add isotropic Gaussian noise of standard deviation sqrt(2/rho) to this vector. Multiply the released block l by C_l / sqrt(f_l). The decoded block is x_l plus independent Gaussian noise with standard deviation C_l sqrt(2/(rho f_l)), exactly the original layerwise mechanism. The accountant and the decoded message law agree at each release for fixed public fractions. With a shared public history, the equality extends step by step. The joint encoder is itself context dependent. This identity concerns the representation of the mechanism. It does not identify an improvement over a system that can already adapt its encoder to the public cue. The identity was checked against V8's Gaussian implementation over 3,145,728 scalar outputs with maximum float64 error below 5e-13.
+
+Evidence and scope
+
+The new tasks use a fixed private dispatch link and scripted local navigation. The 48 evaluation trajectories cover distances 11, 13 and 15, both headings, both scout sides, both requested bays and both possible first choices. Another 48 trajectories at distances 4, 6 and 8 were used for development. Both studies reuse outcomes when a dispatch decision leads to the same course. The two-order analysis covers 1,152 finite-design combinations and assumes separate stations without shared aisles or collisions. Gaussian noise is integrated analytically. Repeated noise draws verify the implementation and do not increase the number of independent warehouse trajectories. The experiments supply no adaptive-policy training or fleet-throughput result.
+
+For the paper
+
+Under fixed customer-specific message meanings, directing a larger share to the urgent order reduces its expected delivery time. Once the sender can reorder the same fields using the same public priority, a fixed split achieves exactly the same outcome. Comparable future learned baselines should receive the same public information and freedom to encode it. A claim specific to the allocator requires a justified engineering constraint that fixes field meanings or independently restricts the encoder. Alternatively, evaluate a context-aware communication system end to end, grant that same flexibility to competing methods, and measure actual deliveries and delay at equal certified privacy budgets.

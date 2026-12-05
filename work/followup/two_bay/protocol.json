@@ -1,0 +1,16 @@
+{
+  "study": "Two-bay request localization, finite factorial warehouse diagnostic v1",
+  "design": "Enumerate each combination exactly once. No fitting, pilot-based selection or stochastic sampling. One registered RWARE v2 custom layout for each symmetric half-distance. Reset intervention sets the request and initial robot poses only. All subsequent transitions, observations and deliveries come from RWARE 2.0.0.",
+  "distances_from_center": [4,6,8],
+  "scout_sides": [0,1],
+  "courier_orientations": ["UP","DOWN"],
+  "requested_sides": [0,1],
+  "masked_fallback_sides": [0,1],
+  "independent_message_sides": [0,1],
+  "observability": ["hidden","order_board"],
+  "channels": ["live","masked","independent"],
+  "primary": "Mean time to first requested-shelf delivery, masked minus live, within each information condition, and the hidden-minus-order_board interaction. Report all unfinished as right-censored at 4*d+12 and report counts. A failed delivery contributes the horizon to restricted times.",
+  "secondary": "First route target accuracy, paired change in first physical action, delivery by 2*d+5, eventual delivery. The on-time deadline allows one extra action beyond a geometrically direct route from either start heading. Run through recovery even after missing that deadline.",
+  "policy": "Scripted transparent reference controller. In order: direct board if present, the one peer bit if delivered, otherwise the balanced fallback. Correct immediately once the courier sees either shelf's actual request flag. Steer horizontally along the central aisle, toggle load at the requested shelf and return to the central goal. The scout stays still. The honest bit is inferred from the scout's own native sensor at its nearby bay and the public one-of-two rule.",
+  "scope": "Constructed assignment with public shelf locations and exactly one outstanding order. No learned communication, Gaussian privacy or fleet task allocation claim. Use exact finite-design effects without a population CI. Test verified local observation twins and native queue replacement/reward agreement."
+}

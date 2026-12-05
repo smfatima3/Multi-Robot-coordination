@@ -1,0 +1,136 @@
+{
+  "scope": "Clean, first-decision representation audit. Each four-agent-trained pilot is applied to two robots on a custom matched reset. No training, privacy noise, actor retuning or return is measured here.",
+  "pairs": "Three checkpoint seeds times twelve geometry/heading/scout blocks, each evaluated on opposite shelf request labels. Forced edge means only scout-to-courier peer delivery. Global/zone alternate payloads are representation probes.",
+  "metric": "Largest absolute coordinate difference between twin-request vectors, computed with torch.float32 on CPU. Exact nonzero and absolute > tolerance are both reported.",
+  "tolerance": 1e-06,
+  "model_seed_checkpoint_sha256": {
+    "6101": "76b8f34071bec5cc1111d73f4217ecca61e7924e60f6536b613ac5f686727e54",
+    "6102": "887a2c6320eafc54339f5a2d4ade84ad1c8d252cc4ae76a60b99d4b93aac47a7",
+    "6103": "add6d94a9e068901090bbd857818f60a1d4fd1c0fcda4e28b6021ecfea61442d"
+  },
+  "code_sha256": {
+    "audit.py": "9806574959cde605347af0040717c95ebbf8d36409edc64552a585bc97120364",
+    "run_probe.py": "7b6d87ded254ba28d82da3b9a5a5bb99e1fdefc3c0e9808b3ec12b8b608ceefa",
+    "protocol.json": "e49e9b3d151fd0c32df9c764a9b6b894888b112afe23f8fdb09cdf2e912865d6",
+    "model.py": "5138854d12c946ffa55e53f3029b5a49bd312190a5739e8dc531013ada683fe0",
+    "contexts.py": "2e860b18d4e979c5f75fdc13f8261cb7f29cc39ae20fea3358662b8668d91290",
+    "privacy.py": "b58e21a3e97c4558d65469b364f5d34354ab10a3bf0763a02f2688901c7d9016",
+    "env.py": "5dd77b65a3ce1e505e30db36e0e9cb59273bc3db11016b680e211c530a3de4ef"
+  },
+  "versions": {
+    "torch": "2.13.0",
+    "numpy": "2.3.0",
+    "gymnasium": "1.4.0",
+    "rware": "2.0.0"
+  },
+  "graph_and_greedy": {
+    "twin_pairs": 36,
+    "accepted_both": 24,
+    "accepted_neither": 12,
+    "edge_flips": 0,
+    "native_greedy_action_flips": 0
+  },
+  "by_seed": {
+    "6101": {
+      "twin_pairs": 12,
+      "accepted_both": 6,
+      "accepted_neither": 6,
+      "edge_flips": 0,
+      "native_greedy_action_flips": 0
+    },
+    "6102": {
+      "twin_pairs": 12,
+      "accepted_both": 6,
+      "accepted_neither": 6,
+      "edge_flips": 0,
+      "native_greedy_action_flips": 0
+    },
+    "6103": {
+      "twin_pairs": 12,
+      "accepted_both": 12,
+      "accepted_neither": 0,
+      "edge_flips": 0,
+      "native_greedy_action_flips": 0
+    }
+  },
+  "twin_differences": {
+    "courier_native_logit_max_abs_diff": {
+      "exactly_different_pairs": 0,
+      "different_pairs_above_tolerance": 0,
+      "smallest_positive": null,
+      "maximum": 0.0
+    },
+    "raw_scout_global_max_abs_diff": {
+      "exactly_different_pairs": 36,
+      "different_pairs_above_tolerance": 36,
+      "smallest_positive": 0.03999999910593033,
+      "maximum": 0.03999999910593033
+    },
+    "clipped_scout_global_max_abs_diff": {
+      "exactly_different_pairs": 36,
+      "different_pairs_above_tolerance": 36,
+      "smallest_positive": 0.0034480690956115723,
+      "maximum": 0.007214963436126709
+    },
+    "native_aggregate_global_max_abs_diff": {
+      "exactly_different_pairs": 24,
+      "different_pairs_above_tolerance": 24,
+      "smallest_positive": 0.0034480690956115723,
+      "maximum": 0.007214963436126709
+    },
+    "forced_aggregate_global_max_abs_diff": {
+      "exactly_different_pairs": 36,
+      "different_pairs_above_tolerance": 36,
+      "smallest_positive": 0.0034480690956115723,
+      "maximum": 0.007214963436126709
+    },
+    "raw_scout_zone_max_abs_diff": {
+      "exactly_different_pairs": 36,
+      "different_pairs_above_tolerance": 36,
+      "smallest_positive": 0.1666666716337204,
+      "maximum": 0.1666666716337204
+    },
+    "clipped_scout_zone_max_abs_diff": {
+      "exactly_different_pairs": 36,
+      "different_pairs_above_tolerance": 36,
+      "smallest_positive": 0.016671448945999146,
+      "maximum": 0.02750786393880844
+    },
+    "native_aggregate_zone_max_abs_diff": {
+      "exactly_different_pairs": 24,
+      "different_pairs_above_tolerance": 24,
+      "smallest_positive": 0.016671448945999146,
+      "maximum": 0.02750786393880844
+    },
+    "forced_aggregate_zone_max_abs_diff": {
+      "exactly_different_pairs": 36,
+      "different_pairs_above_tolerance": 36,
+      "smallest_positive": 0.016671448945999146,
+      "maximum": 0.02750786393880844
+    },
+    "raw_scout_individual_max_abs_diff": {
+      "exactly_different_pairs": 0,
+      "different_pairs_above_tolerance": 0,
+      "smallest_positive": null,
+      "maximum": 0.0
+    },
+    "clipped_scout_individual_max_abs_diff": {
+      "exactly_different_pairs": 0,
+      "different_pairs_above_tolerance": 0,
+      "smallest_positive": null,
+      "maximum": 0.0
+    },
+    "native_aggregate_individual_max_abs_diff": {
+      "exactly_different_pairs": 0,
+      "different_pairs_above_tolerance": 0,
+      "smallest_positive": null,
+      "maximum": 0.0
+    },
+    "forced_aggregate_individual_max_abs_diff": {
+      "exactly_different_pairs": 0,
+      "different_pairs_above_tolerance": 0,
+      "smallest_positive": null,
+      "maximum": 0.0
+    }
+  }
+}

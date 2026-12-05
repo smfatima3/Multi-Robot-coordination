@@ -1,0 +1,73 @@
+{
+  "arms": {
+    "hidden_live": {
+      "correct_first_target": 1.0,
+      "restricted_time": 16.0,
+      "on_time": 1.0,
+      "delivered": 1.0,
+      "n_design_cells": 96,
+      "censored": 0
+    },
+    "hidden_masked": {
+      "correct_first_target": 0.5,
+      "restricted_time": 21.0,
+      "on_time": 0.5,
+      "delivered": 1.0,
+      "n_design_cells": 96,
+      "censored": 0
+    },
+    "hidden_independent": {
+      "correct_first_target": 0.5,
+      "restricted_time": 21.0,
+      "on_time": 0.5,
+      "delivered": 1.0,
+      "n_design_cells": 96,
+      "censored": 0
+    },
+    "order_board_live": {
+      "correct_first_target": 1.0,
+      "restricted_time": 16.0,
+      "on_time": 1.0,
+      "delivered": 1.0,
+      "n_design_cells": 96,
+      "censored": 0
+    },
+    "order_board_masked": {
+      "correct_first_target": 1.0,
+      "restricted_time": 16.0,
+      "on_time": 1.0,
+      "delivered": 1.0,
+      "n_design_cells": 96,
+      "censored": 0
+    },
+    "order_board_independent": {
+      "correct_first_target": 1.0,
+      "restricted_time": 16.0,
+      "on_time": 1.0,
+      "delivered": 1.0,
+      "n_design_cells": 96,
+      "censored": 0
+    }
+  },
+  "paired": {
+    "hidden_masked": {
+      "excess_steps": 5.0,
+      "first_action_changes": 48
+    },
+    "hidden_independent": {
+      "excess_steps": 5.0,
+      "first_action_changes": 48
+    },
+    "order_board_masked": {
+      "excess_steps": 0.0,
+      "first_action_changes": 0
+    },
+    "order_board_independent": {
+      "excess_steps": 0.0,
+      "first_action_changes": 0
+    }
+  },
+  "hidden_minus_visible_extra_steps": 5.0,
+  "geometry_heading_scout_blocks": 12,
+  "protocol_sha256": "e49e9b3d151fd0c32df9c764a9b6b894888b112afe23f8fdb09cdf2e912865d6"
+}

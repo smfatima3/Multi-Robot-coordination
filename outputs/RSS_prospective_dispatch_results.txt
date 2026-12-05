@@ -1,0 +1,28 @@
+When does a private peer report change a delivery?
+Frozen study 8b022974f0a726019ea03c880dfbba404ed8503ed8e413fa1bd6bbefff5bf5e2
+
+Three stationary scouts reported to one carrier in a four-rack RWARE dispatch. The same receiver, public map, release clock, random flips, tie rank and navigator were paired across conditions. The carrier either had a noisy advance assignment or had to rely on peers. A perfect assignment provided a secondary consistency check. Each scout sent a binary report once at dispatch with 80% truth probability and pure sender epsilon ln(4). Masked trials generated the same private packets and hid their payloads. Clean reports used the same clock and carried no privacy guarantee.
+
+The primary endpoint was one requested order delivered by step 34. A change of one on-time order per ten episodes was designated practically meaningful. Both primary paired intervals must satisfy their separate tests: local80 strictly inside (-0.10,+0.10); peer_only strictly above +0.10. Bonferroni-corrected exact intervals on paired win/loss probabilities provide simultaneous coverage of at least 95%. The 768 scenario seeds were the independent units.
+
+Condition | Masked | Private | Clean | Unrelated | Private minus masked [interval]
+local80 | 607 | 623 | 768 | 440 | +0.0208 [-0.0205,+0.0619]
+peer_only | 185 | 465 | 768 | 216 | +0.3646 [+0.2947,+0.4300]
+local_exact | 768 | 768 | 768 | 768 | +0.0000 [-0.0057,+0.0057]
+The exact-label result is secondary and uses a pointwise interval.
+
+Joint criterion passed: True
+
+local80: private messages changed the first target in 98 starts and first movement in 98. They corrected 48 wrong initial choices and spoiled 32 correct choices. Every one of the 48 on-time gains and 32 on-time losses followed a change in the first target.
+Mean steps per requested delivery (masked / private / clean): 29.89 / 29.26 / 23.08.
+peer_only: private messages changed the first target in 527 starts and first movement in 527. They corrected 328 wrong initial choices and spoiled 48 correct choices. Every one of the 328 on-time gains and 48 on-time losses followed a change in the first target.
+Mean steps per requested delivery (masked / private / clean): 49.14 / 36.80 / 23.08.
+local_exact: private messages changed the first target in 0 starts and first movement in 0. They corrected 0 wrong initial choices and spoiled 0 correct choices. Every one of the 0 on-time gains and 0 on-time losses followed a change in the first target.
+Mean steps per requested delivery (masked / private / clean): 23.08 / 23.08 / 23.08.
+
+All conditions eventually delivered the single requested shelf by step 110. Across all simulated routes a correct first rack took 19–27 steps to deliver; a wrong first rack took 35–78 steps. The prespecified 34-step horizon measures whether the carrier avoided a costly detour.
+Exact enumeration of the declared observation law gives private and masked first-rack accuracy of 61.6% and 25% for peer-only, and 81.44% and 80% for local80. Cue and mechanism reliabilities were known to the receiver by design.
+The service-window result is limited to this controlled single-order fixture and a fixed privacy budget. Role overlap, congestion, continuous order volume, unknown cue reliability and adaptive allocation were outside the test. Earlier 500-step fleet results measure a separate operating regime.
+
+The independent auditor recomputed 9216 decision records and intervals from 3072 simulated trajectories. The publisher also replayed all four physical routes for every 96th seed (32 routes) with exact actions and native delivery events.
+To inspect a fresh evidence extraction run python audit_decisions.py RSS_dispatch_heldout_evidence.zip. To reproduce, run the supplied notebook on CPU, or unpack the inner evidence ZIP and use python experiment.py --mode heldout --out replay. Run versions, source and protocol hashes, full decisions and per-seed traces are in the inner ZIP.

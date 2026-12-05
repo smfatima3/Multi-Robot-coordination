@@ -1,0 +1,2 @@
+Independent native receipt audit passed (heldout).
+{"focal_delta_100": 33, "focal_delta_500": 10, "omissions": 182, "other_delta_100": 32, "other_delta_500": 83, "starts": 128, "starts_with_corrections": 104, "team_delta_100": 65, "team_delta_500": 93, "trajectories": 310}

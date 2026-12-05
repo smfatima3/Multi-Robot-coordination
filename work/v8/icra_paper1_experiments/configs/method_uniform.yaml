@@ -1,0 +1,5 @@
+method:
+  name: uniform_dp
+privacy:
+  enabled: true
+  allocation_mode: uniform

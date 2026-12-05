@@ -1,0 +1,228 @@
+{
+  "n": 4,
+  "unique_physical_trajectories": 16,
+  "arms": {
+    "local80/private": {
+      "on_time": 3,
+      "eventual": 4,
+      "first_correct": 3,
+      "mean_censored_steps": 38.5
+    },
+    "local80/masked": {
+      "on_time": 4,
+      "eventual": 4,
+      "first_correct": 4,
+      "mean_censored_steps": 25.5
+    },
+    "local80/clean": {
+      "on_time": 4,
+      "eventual": 4,
+      "first_correct": 4,
+      "mean_censored_steps": 25.5
+    },
+    "local80/unrelated": {
+      "on_time": 2,
+      "eventual": 4,
+      "first_correct": 2,
+      "mean_censored_steps": 51.0
+    },
+    "peer_only/private": {
+      "on_time": 1,
+      "eventual": 4,
+      "first_correct": 1,
+      "mean_censored_steps": 63.0
+    },
+    "peer_only/masked": {
+      "on_time": 0,
+      "eventual": 4,
+      "first_correct": 0,
+      "mean_censored_steps": 67.5
+    },
+    "peer_only/clean": {
+      "on_time": 4,
+      "eventual": 4,
+      "first_correct": 4,
+      "mean_censored_steps": 25.5
+    },
+    "peer_only/unrelated": {
+      "on_time": 1,
+      "eventual": 4,
+      "first_correct": 1,
+      "mean_censored_steps": 63.5
+    },
+    "local_exact/private": {
+      "on_time": 4,
+      "eventual": 4,
+      "first_correct": 4,
+      "mean_censored_steps": 25.5
+    },
+    "local_exact/masked": {
+      "on_time": 4,
+      "eventual": 4,
+      "first_correct": 4,
+      "mean_censored_steps": 25.5
+    },
+    "local_exact/clean": {
+      "on_time": 4,
+      "eventual": 4,
+      "first_correct": 4,
+      "mean_censored_steps": 25.5
+    },
+    "local_exact/unrelated": {
+      "on_time": 4,
+      "eventual": 4,
+      "first_correct": 4,
+      "mean_censored_steps": 25.5
+    }
+  },
+  "comparisons": {
+    "local80/private-masked": {
+      "mean": -0.25,
+      "ci": [
+        -0.880263058082247,
+        0.7172631618863705
+      ],
+      "wins": 0,
+      "losses": 1,
+      "ties": 3,
+      "changed_target": 1,
+      "changed_first_motion": 1,
+      "corrected_target": 0,
+      "spoiled_target": 1,
+      "on_time_wins_with_target_change": 0,
+      "on_time_losses_with_target_change": 1
+    },
+    "local80/clean-masked": {
+      "mean": 0.0,
+      "ci": [
+        -0.6656298475117892,
+        0.6656298475117892
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4,
+      "changed_target": 0,
+      "changed_first_motion": 0,
+      "corrected_target": 0,
+      "spoiled_target": 0,
+      "on_time_wins_with_target_change": 0,
+      "on_time_losses_with_target_change": 0
+    },
+    "local80/unrelated-masked": {
+      "mean": -0.5,
+      "ci": [
+        -0.9528792079360333,
+        0.6185090554478224
+      ],
+      "wins": 0,
+      "losses": 2,
+      "ties": 2,
+      "changed_target": 2,
+      "changed_first_motion": 2,
+      "corrected_target": 0,
+      "spoiled_target": 2,
+      "on_time_wins_with_target_change": 0,
+      "on_time_losses_with_target_change": 2
+    },
+    "peer_only/private-masked": {
+      "mean": 0.25,
+      "ci": [
+        -0.7172631618863705,
+        0.880263058082247
+      ],
+      "wins": 1,
+      "losses": 0,
+      "ties": 3,
+      "changed_target": 2,
+      "changed_first_motion": 2,
+      "corrected_target": 1,
+      "spoiled_target": 0,
+      "on_time_wins_with_target_change": 1,
+      "on_time_losses_with_target_change": 0
+    },
+    "peer_only/clean-masked": {
+      "mean": 1.0,
+      "ci": [
+        -0.3312596950235782,
+        1.0
+      ],
+      "wins": 4,
+      "losses": 0,
+      "ties": 0,
+      "changed_target": 4,
+      "changed_first_motion": 4,
+      "corrected_target": 4,
+      "spoiled_target": 0,
+      "on_time_wins_with_target_change": 4,
+      "on_time_losses_with_target_change": 0
+    },
+    "peer_only/unrelated-masked": {
+      "mean": 0.25,
+      "ci": [
+        -0.6624900913361628,
+        0.8477699852319125
+      ],
+      "wins": 1,
+      "losses": 0,
+      "ties": 3,
+      "changed_target": 1,
+      "changed_first_motion": 1,
+      "corrected_target": 1,
+      "spoiled_target": 0,
+      "on_time_wins_with_target_change": 1,
+      "on_time_losses_with_target_change": 0
+    },
+    "local_exact/private-masked": {
+      "mean": 0.0,
+      "ci": [
+        -0.6656298475117892,
+        0.6656298475117892
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4,
+      "changed_target": 0,
+      "changed_first_motion": 0,
+      "corrected_target": 0,
+      "spoiled_target": 0,
+      "on_time_wins_with_target_change": 0,
+      "on_time_losses_with_target_change": 0
+    },
+    "local_exact/clean-masked": {
+      "mean": 0.0,
+      "ci": [
+        -0.6656298475117892,
+        0.6656298475117892
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4,
+      "changed_target": 0,
+      "changed_first_motion": 0,
+      "corrected_target": 0,
+      "spoiled_target": 0,
+      "on_time_wins_with_target_change": 0,
+      "on_time_losses_with_target_change": 0
+    },
+    "local_exact/unrelated-masked": {
+      "mean": 0.0,
+      "ci": [
+        -0.6656298475117892,
+        0.6656298475117892
+      ],
+      "wins": 0,
+      "losses": 0,
+      "ties": 4,
+      "changed_target": 0,
+      "changed_first_motion": 0,
+      "corrected_target": 0,
+      "spoiled_target": 0,
+      "on_time_wins_with_target_change": 0,
+      "on_time_losses_with_target_change": 0
+    }
+  },
+  "local_equivalence": false,
+  "peer_only_benefit": false,
+  "both_pass": false,
+  "mode": "smoke"
+}

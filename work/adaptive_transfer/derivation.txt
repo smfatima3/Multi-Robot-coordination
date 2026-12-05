@@ -1,0 +1,61 @@
+Four-robot transfer under the original V8 receiver
+
+Question. How much can changing a publicly chosen layer allocation change
+expected deliveries when the policy weights, receiver, sensor inputs, release
+clock, and total per-step rho all stay fixed?
+
+Assumptions. There are four robots, 500 fresh releases, three independently
+noised 32-dimensional layers, equal alignment weights, an off-diagonal
+alignment threshold of 0.9, and replacement sensitivity 2 C_l for each
+L2-clipped vector. Allocations are positive and sum to one at each release.
+They may depend on public history before the release. The current private noise
+is independent conditional on history. Both arms use the same frozen actor
+and coupled initial state, environment randomness, and action randomness.
+No stale messages, diagnostic noise, direct allocation input to the actor, or
+other peer path is present. The analysis uses ideal Gaussians and real
+arithmetic. The sender-transcript accountant applies with fixed other inputs.
+
+1. In the centered reference law Q, for a pair and one layer the cosine X
+between two independent spherical directions has density
+c (1-X^2)^a, with a=(d-3)/2 and c=1/B(1/2,a+1). The three cosines are
+independent. Put U_i=1-X_i and T=3(1-tau). An edge requires sum U_i<T.
+The joint density is c^3 2^(3a) product_i U_i^a (1-U_i/2)^a. At sum s,
+the product of the last three factors is at most (1-s/6)^(3a), by AM-GM.
+The remaining simplex integral over sum below T has normalization
+T^k Gamma(a+1)^3/Gamma(k+1), where k=3(a+1). Multiplying by
+integral_0^1 k u^(k-1) (1-Tu/6)^(3a) du tightens the bound. This yields
+q <= 7.28e-36 at d=32, tau=0.9. Code checks the normalized integral using
+both direct numerical quadrature and the hypergeometric formula.
+
+2. Condition on history and whiten all six messages for the pair. Each of the
+two clipped means has whitened squared norm at most rho_l/2 in layer l.
+Hence the joint squared shift D is at most the RELEASE rho, for every split.
+The acceptance event is unchanged by simultaneous sign reversal of all
+messages. Under Q we can therefore average the likelihood ratios at shifts
+m and -m; this gives exp(-D/2) cosh(m'Z). For a fixed Q mass, the largest
+integral of this weight occurs in the two tails of |m'Z|, since the weight
+increases with |m'Z|. Thus P(edge) <= Phi(Phi^-1(q/2)+sqrt(D)) +
+Phi(Phi^-1(q/2)-sqrt(D)). The RHS increases in q and D. Substitute D=rho.
+This is an upper bound, not an observed probability or an exact optimum.
+
+3. Before a link appears in either arm, both policies receive identical
+local actor inputs and zero peer aggregates. Under the coupling they take
+identical actions in identical states. Even under a history-dependent
+allocation rule, the conditional pair bound p holds before divergence.
+By step t the chance of a divergence is at most 2 arms x 6 pairs x t x p.
+RWARE checks two goal cells once per step; at most two requested deliveries
+can occur per step. Consequently the absolute difference of expected episode
+deliveries is at most 2 goals x 2 arms x 6 pairs x [H(H+1)/2] x p.
+At epsilon=20, delta=1e-5, H=500 this is below 4.11e-29 shelves per episode.
+
+4. The independent empirical check reads all eight full-budget paired traces.
+Their 256 epsilon-20 private/live episodes contained zero of 768,000 possible
+links. Matched masked and live four-robot action tensors and all stepwise
+delivery counts agreed. These were uniform-private rollouts. The dynamic
+versus fixed result above is analytic, not an empirical adaptive-policy run.
+
+The comparison does not address independently retrained policies, changing
+the hard gate, fresh noise with data-dependent unaccounted allocations, or
+reallocating privacy budget between release times. Reusing this bound with
+a sparse release schedule or a task-aware payload on an always-on link would
+answer a different question.

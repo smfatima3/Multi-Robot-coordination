@@ -1,0 +1,8 @@
+{
+  "purpose":"Follow-up motivated by the primary study's clean sparse control. Distinguish public message frequency from how many shelf coordinates one packet can carry in an unperturbed radio. Report all arms and contrasts.",
+  "seeds":[842700,842731],
+  "clock":[5,500],
+  "payload":["one","all"],
+  "controller":"Identical held-out geometry, controller, navigation, assigned rack responsibilities and 500-step horizon to the primary diagnosis. New start and mechanism seeds. All four factorial arms use exactly the same source candidate sets (foreign-owned requested racks observed within eight steps, refreshed by both positive and negative observations) and unchanged peer-set dispatch. A 'one' packet contains the freshest candidate breaking ties lexicographically; an 'all' packet contains the entire candidate set. A separate masked arm receives nothing.",
+  "analysis":"Measure native deliveries. Predicted positive dense-all minus sparse-one. Report frequency effects for each payload, payload effects for each clock, their difference-of-differences and versus masking. 20000 common paired scenario bootstrap draws, seed 70213; pointwise intervals conditional on fixed layout and controller. This clean study does not measure privacy or cost of variable-length traffic. No clairvoyant cue, no additional training, no use of primary evaluation resets."
+}

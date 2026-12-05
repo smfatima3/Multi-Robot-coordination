@@ -1,0 +1,275 @@
+{
+  "arms": [
+    {
+      "arm": "clean_live",
+      "episodes": 24,
+      "steps": 12000,
+      "deliveries": 0,
+      "positive_episodes": 0,
+      "throughput": 0.0,
+      "blocked_forward": 31505,
+      "noop_actions": 0,
+      "eligible_pairs": 72000,
+      "edges": 26408,
+      "steps_any_edge": 9498,
+      "receivers": 48000,
+      "nonempty_receivers": 28974,
+      "nonzero_aggregates": 28974,
+      "steps_nonzero": 9498,
+      "same_state_action_changes": 1,
+      "same_state_team_changes": 1,
+      "live_shuffle_action_changes": 4,
+      "clean_edges": 26408,
+      "graph_overlap": 26408,
+      "graph_union": 26408,
+      "clipped_by_layer": [
+        2896,
+        5502,
+        16998
+      ],
+      "median_of_seed_median_native_batch_ms": 3.13215
+    },
+    {
+      "arm": "clean_masked",
+      "episodes": 24,
+      "steps": 12000,
+      "deliveries": 0,
+      "positive_episodes": 0,
+      "throughput": 0.0,
+      "blocked_forward": 31510,
+      "noop_actions": 0,
+      "eligible_pairs": 72000,
+      "edges": 27900,
+      "steps_any_edge": 9498,
+      "receivers": 48000,
+      "nonempty_receivers": 29470,
+      "nonzero_aggregates": 29470,
+      "steps_nonzero": 9498,
+      "same_state_action_changes": 1,
+      "same_state_team_changes": 1,
+      "live_shuffle_action_changes": 4,
+      "clean_edges": 27900,
+      "graph_overlap": 27900,
+      "graph_union": 27900,
+      "clipped_by_layer": [
+        2896,
+        5502,
+        16998
+      ],
+      "median_of_seed_median_native_batch_ms": 2.9928
+    },
+    {
+      "arm": "clean_shuffled",
+      "episodes": 24,
+      "steps": 12000,
+      "deliveries": 0,
+      "positive_episodes": 0,
+      "throughput": 0.0,
+      "blocked_forward": 31535,
+      "noop_actions": 0,
+      "eligible_pairs": 72000,
+      "edges": 23916,
+      "steps_any_edge": 9498,
+      "receivers": 48000,
+      "nonempty_receivers": 29466,
+      "nonzero_aggregates": 29466,
+      "steps_nonzero": 9498,
+      "same_state_action_changes": 79,
+      "same_state_team_changes": 46,
+      "live_shuffle_action_changes": 81,
+      "clean_edges": 23916,
+      "graph_overlap": 23916,
+      "graph_union": 23916,
+      "clipped_by_layer": [
+        2896,
+        5502,
+        16998
+      ],
+      "median_of_seed_median_native_batch_ms": 2.85375
+    },
+    {
+      "arm": "private_live",
+      "episodes": 24,
+      "steps": 12000,
+      "deliveries": 0,
+      "positive_episodes": 0,
+      "throughput": 0.0,
+      "blocked_forward": 31510,
+      "noop_actions": 0,
+      "eligible_pairs": 72000,
+      "edges": 0,
+      "steps_any_edge": 0,
+      "receivers": 48000,
+      "nonempty_receivers": 0,
+      "nonzero_aggregates": 0,
+      "steps_nonzero": 0,
+      "same_state_action_changes": 0,
+      "same_state_team_changes": 0,
+      "live_shuffle_action_changes": 0,
+      "clean_edges": 27900,
+      "graph_overlap": 0,
+      "graph_union": 27900,
+      "clipped_by_layer": [
+        2896,
+        5502,
+        16998
+      ],
+      "median_of_seed_median_native_batch_ms": 3.04265
+    },
+    {
+      "arm": "private_masked",
+      "episodes": 24,
+      "steps": 12000,
+      "deliveries": 0,
+      "positive_episodes": 0,
+      "throughput": 0.0,
+      "blocked_forward": 31510,
+      "noop_actions": 0,
+      "eligible_pairs": 72000,
+      "edges": 0,
+      "steps_any_edge": 0,
+      "receivers": 48000,
+      "nonempty_receivers": 0,
+      "nonzero_aggregates": 0,
+      "steps_nonzero": 0,
+      "same_state_action_changes": 0,
+      "same_state_team_changes": 0,
+      "live_shuffle_action_changes": 0,
+      "clean_edges": 27900,
+      "graph_overlap": 0,
+      "graph_union": 27900,
+      "clipped_by_layer": [
+        2896,
+        5502,
+        16998
+      ],
+      "median_of_seed_median_native_batch_ms": 3.00445
+    },
+    {
+      "arm": "private_shuffled",
+      "episodes": 24,
+      "steps": 12000,
+      "deliveries": 0,
+      "positive_episodes": 0,
+      "throughput": 0.0,
+      "blocked_forward": 31510,
+      "noop_actions": 0,
+      "eligible_pairs": 72000,
+      "edges": 0,
+      "steps_any_edge": 0,
+      "receivers": 48000,
+      "nonempty_receivers": 0,
+      "nonzero_aggregates": 0,
+      "steps_nonzero": 0,
+      "same_state_action_changes": 0,
+      "same_state_team_changes": 0,
+      "live_shuffle_action_changes": 0,
+      "clean_edges": 27900,
+      "graph_overlap": 0,
+      "graph_union": 27900,
+      "clipped_by_layer": [
+        2896,
+        5502,
+        16998
+      ],
+      "median_of_seed_median_native_batch_ms": 3.01
+    },
+    {
+      "arm": "random",
+      "episodes": 24,
+      "steps": 12000,
+      "deliveries": 2,
+      "positive_episodes": 2,
+      "throughput": 0.00016666666666666666,
+      "blocked_forward": 3536,
+      "noop_actions": 9522
+    }
+  ],
+  "effects": [
+    {
+      "live": "clean_live",
+      "reference": "clean_masked",
+      "training_seeds": [
+        6101,
+        6102,
+        6103
+      ],
+      "seed_differences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_difference": 0.0,
+      "ci_low": null,
+      "ci_high": null
+    },
+    {
+      "live": "private_live",
+      "reference": "private_masked",
+      "training_seeds": [
+        6101,
+        6102,
+        6103
+      ],
+      "seed_differences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_difference": 0.0,
+      "ci_low": null,
+      "ci_high": null
+    },
+    {
+      "live": "clean_live",
+      "reference": "clean_shuffled",
+      "training_seeds": [
+        6101,
+        6102,
+        6103
+      ],
+      "seed_differences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_difference": 0.0,
+      "ci_low": null,
+      "ci_high": null
+    },
+    {
+      "live": "private_live",
+      "reference": "private_shuffled",
+      "training_seeds": [
+        6101,
+        6102,
+        6103
+      ],
+      "seed_differences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean_difference": 0.0,
+      "ci_low": null,
+      "ci_high": null
+    },
+    {
+      "live": "clean_live",
+      "reference": "random",
+      "training_seeds": [
+        6101,
+        6102,
+        6103
+      ],
+      "seed_differences": [
+        0.0,
+        -0.00025,
+        -0.00025
+      ],
+      "mean_difference": -0.00016666666666666666,
+      "ci_low": -0.0005252210608080118,
+      "ci_high": 0.00019188772747467852
+    }
+  ]
+}

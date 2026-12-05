@@ -1,0 +1,11 @@
+{
+  "study": "Effect of removing rack assignments on the value of clean shelf reports",
+  "pilot_addendum_seeds": [794100, 794119],
+  "fresh_seeds": [795100, 795123],
+  "source_notebook_sha256": "b5a9f77e76ff72ca5cd0811e4d0634b3d4b93e6144d24d942277b736f5ef39a5",
+  "fitted_receipt_sha256": "2499c1b7b18fa6e01857e7ed6bd95d8d2c8dbaf74f8d0460dea059543391b8d4",
+  "arms": ["assigned_live", "assigned_masked", "unrestricted_live", "unrestricted_masked"],
+  "primary": "Live minus masked under assigned racks in the 24 new held-out resets, with the existing count-table dispatch, geometry and navigation frozen.",
+  "secondary": "Unrestricted live minus unrestricted masked on fresh resets and its difference from the assigned-rack effect. A separate post hoc addendum fills only the missing unrestricted-live arm for the first pilot. Both cohorts reported separately.",
+  "uncertainty": "Paired percentile interval over reset IDs, 20000 draws, RNG seed 254197; conditional on this controller and layout; secondary intervals pointwise. No tuning, adaptive allocation, private arm or new model training in this verification."
+}

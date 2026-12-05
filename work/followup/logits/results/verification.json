@@ -1,0 +1,123 @@
+{
+  "all_checks": "pass",
+  "seed_metrics": [
+    {
+      "seed": 6101,
+      "alternative": "masked",
+      "tv_mean": 0.013416683698882855,
+      "argmax_changes": 1
+    },
+    {
+      "seed": 6101,
+      "alternative": "shuffled",
+      "tv_mean": 0.001994412609260478,
+      "argmax_changes": 4
+    },
+    {
+      "seed": 6102,
+      "alternative": "masked",
+      "tv_mean": 0.00946810739017527,
+      "argmax_changes": 0
+    },
+    {
+      "seed": 6102,
+      "alternative": "shuffled",
+      "tv_mean": 0.0027917970612649557,
+      "argmax_changes": 0
+    },
+    {
+      "seed": 6103,
+      "alternative": "masked",
+      "tv_mean": 0.010185609715511953,
+      "argmax_changes": 0
+    },
+    {
+      "seed": 6103,
+      "alternative": "shuffled",
+      "tv_mean": 0.004342245533104672,
+      "argmax_changes": 0
+    }
+  ],
+  "descriptive_by_decision": [
+    {
+      "alternative": "masked",
+      "stratum": "all",
+      "count": 48000,
+      "mean": 0.011023466934856693,
+      "p95": 0.04533476702853778,
+      "maximum": 0.05781266679583835
+    },
+    {
+      "alternative": "masked",
+      "stratum": "empty",
+      "count": 19026,
+      "mean": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    {
+      "alternative": "masked",
+      "stratum": "nonempty",
+      "count": 28974,
+      "mean": 0.0182621113023097,
+      "p95": 0.05379374174940318,
+      "maximum": 0.05781266679583835
+    },
+    {
+      "alternative": "masked",
+      "stratum": "partial",
+      "count": 22061,
+      "mean": 0.019684448026347463,
+      "p95": 0.05450248904664981,
+      "maximum": 0.05781266679583835
+    },
+    {
+      "alternative": "masked",
+      "stratum": "full",
+      "count": 6913,
+      "mean": 0.013723102121202068,
+      "p95": 0.01591879791872571,
+      "maximum": 0.022861717518510044
+    },
+    {
+      "alternative": "shuffled",
+      "stratum": "all",
+      "count": 48000,
+      "mean": 0.0030428184012100358,
+      "p95": 0.016329404764472765,
+      "maximum": 0.04127812771736372
+    },
+    {
+      "alternative": "shuffled",
+      "stratum": "empty",
+      "count": 19026,
+      "mean": 0.0,
+      "p95": 0.0,
+      "maximum": 0.0
+    },
+    {
+      "alternative": "shuffled",
+      "stratum": "nonempty",
+      "count": 28974,
+      "mean": 0.0050409085130835125,
+      "p95": 0.018458302238141835,
+      "maximum": 0.04127812771736372
+    },
+    {
+      "alternative": "shuffled",
+      "stratum": "partial",
+      "count": 22061,
+      "mean": 0.006620517711718955,
+      "p95": 0.019452332774279713,
+      "maximum": 0.04127812771736372
+    },
+    {
+      "alternative": "shuffled",
+      "stratum": "full",
+      "count": 6913,
+      "mean": 6.078381288279832e-09,
+      "p95": 1.3291348191502016e-08,
+      "maximum": 2.982876078083674e-08
+    }
+  ]
+}

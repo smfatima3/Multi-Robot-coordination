@@ -1,0 +1,14 @@
+{
+  "mathematical_unit_checks": {
+    "fit_exact": true,
+    "allocation_certificate": true,
+    "shape_constraints": true,
+    "reject_extrapolation": true,
+    "reject_infeasible": true
+  },
+  "syntax_python_files": 55,
+  "collection_design": "PASS",
+  "empirical_surrogate_validity": "NO-GO: missing data",
+  "robotics_runtime": "not tested: torch and rware unavailable",
+  "fixtures": "Only analytical solver tests, not benchmark observations"
+}

@@ -1,0 +1,137 @@
+{
+  "summary": [
+    {
+      "model": "task_aware",
+      "allocation": "clipped_clean",
+      "accuracy": 1.0,
+      "mean_steps": 18.0
+    },
+    {
+      "model": "task_aware",
+      "allocation": "low_payload",
+      "accuracy": 0.5050537109375,
+      "mean_steps": 23.93857421875
+    },
+    {
+      "model": "task_aware",
+      "allocation": "uniform",
+      "accuracy": 0.5076131184895833,
+      "mean_steps": 23.907470703125
+    },
+    {
+      "model": "task_aware",
+      "allocation": "high_payload",
+      "accuracy": 0.5097493489583333,
+      "mean_steps": 23.881803385416667
+    },
+    {
+      "model": "individual_only",
+      "allocation": "clipped_clean",
+      "accuracy": 0.5,
+      "mean_steps": 24.0
+    },
+    {
+      "model": "individual_only",
+      "allocation": "low_payload",
+      "accuracy": 0.5,
+      "mean_steps": 24.0
+    },
+    {
+      "model": "individual_only",
+      "allocation": "uniform",
+      "accuracy": 0.5,
+      "mean_steps": 24.0
+    },
+    {
+      "model": "individual_only",
+      "allocation": "high_payload",
+      "accuracy": 0.5,
+      "mean_steps": 24.0
+    }
+  ],
+  "rho_per_release": 0.009861837750658143,
+  "accounts": {
+    "low_payload": {
+      "total_rho_per_release": 0.009861837750658143,
+      "window_releases": 500,
+      "total_rho_window": 4.930918875329072,
+      "delta": 1e-05,
+      "epsilon_window": 20.0,
+      "layer_rhos": {
+        "global": 0.005424010762861979,
+        "zone": 0.002958551325197443,
+        "individual": 0.0014792756625987215
+      },
+      "layer_sigmas": {
+        "global": 19.202365264413725,
+        "zone": 26.00012547799078,
+        "individual": 36.76973007437681
+      },
+      "layer_sensitivities": {
+        "global": 2.0,
+        "zone": 2.0,
+        "individual": 2.0
+      }
+    },
+    "uniform": {
+      "total_rho_per_release": 0.009861837750658143,
+      "window_releases": 500,
+      "total_rho_window": 4.930918875329072,
+      "delta": 1e-05,
+      "epsilon_window": 20.0,
+      "layer_rhos": {
+        "global": 0.003287279250219381,
+        "zone": 0.003287279250219381,
+        "individual": 0.003287279250219381
+      },
+      "layer_sigmas": {
+        "global": 24.665884788187483,
+        "zone": 24.665884788187483,
+        "individual": 24.665884788187483
+      },
+      "layer_sensitivities": {
+        "global": 2.0,
+        "zone": 2.0,
+        "individual": 2.0
+      }
+    },
+    "high_payload": {
+      "total_rho_per_release": 0.009861837750658143,
+      "window_releases": 500,
+      "total_rho_window": 4.930918875329072,
+      "delta": 1e-05,
+      "epsilon_window": 20.0,
+      "layer_rhos": {
+        "global": 0.0014792756625987215,
+        "zone": 0.002958551325197443,
+        "individual": 0.005424010762861979
+      },
+      "layer_sigmas": {
+        "global": 36.76973007437681,
+        "zone": 26.00012547799078,
+        "individual": 19.202365264413725
+      },
+      "layer_sensitivities": {
+        "global": 2.0,
+        "zone": 2.0,
+        "individual": 2.0
+      }
+    }
+  },
+  "balanced_binary_best_possible_accuracy_single_clipped_message": {
+    "low_payload": 0.5108484099896774,
+    "uniform": 0.5161694187961128,
+    "high_payload": 0.5207662975874874
+  },
+  "source_sha256": {
+    "followup\\learned\\protocol.json": "ac14b47bd63b01fad9d32688d9528d53b1a980b54e8e4b870ec7ce9e8ec3211e",
+    "followup\\learned\\run.py": "54c823dbb1dee38a47cd16892350cb315a08a2eebc23552873bf30a52419f114",
+    "followup\\learned\\training.csv": "0049b58c5b7f1e532398ce8924b79a7a2e16eff8e814d14040896d03f2ebe9e7",
+    "followup\\learned\\simulator_trajectories.csv": "eb519d4dc17be69655acc0fb19d34301c0b7d874c93c8907cab6b27103497d81",
+    "followup\\two_bay\\run_probe.py": "7b6d87ded254ba28d82da3b9a5a5bb99e1fdefc3c0e9808b3ec12b8b608ceefa",
+    "v8\\icra_paper1_experiments\\src\\icra_privacy\\privacy.py": "b58e21a3e97c4558d65469b364f5d34354ab10a3bf0763a02f2688901c7d9016",
+    "allocation_probe\\protocol.json": "b4dd85f17a1546467191dc8c8d74ef833a60ec7f7dfce6483d9abf97a680b8f9",
+    "allocation_probe\\probe.py": "9730ee0e5e4336e99cef07bcc2797075fb168cd180af0439616a0a9d6d19b6d7"
+  },
+  "torch": "2.13.0+cpu"
+}
