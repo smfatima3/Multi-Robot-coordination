@@ -1,0 +1,316 @@
+{
+  "data_sha256": "0855acb0c43c6d4189fe94ae99347f2c90c0d96611226b86aa8d5cfafb2b26a2",
+  "lock": "847898edb102bcf1cd52f00e3546dc025baabdbfd93d1c9d4fb3ead44953baec",
+  "primary": {
+    "interaction_pp": {
+      "criterion": "lower > 0",
+      "estimate": -3.7162162162162176,
+      "family": 3,
+      "hi": 3.907473007504985,
+      "lo": -11.997804054054058,
+      "passed": false
+    },
+    "reserved_minus_pooled_pp": {
+      "criterion": "lower > 0",
+      "estimate": -0.7319819819819813,
+      "family": 3,
+      "hi": 6.42391612243292,
+      "lo": -7.7300769041124155,
+      "passed": false
+    },
+    "volume_per_shift": {
+      "criterion": "lower > -1",
+      "estimate": 0.078125,
+      "family": 3,
+      "hi": 2.354296875000017,
+      "lo": -2.198046875,
+      "passed": false
+    }
+  },
+  "shifts": 576,
+  "starts": 64,
+  "study": 7,
+  "totals": {
+    "assigned_all": {
+      "addressed_reads": 183,
+      "blocked_candidates": 0,
+      "due": 1776,
+      "duplicates": 0,
+      "eligible": 752,
+      "n": 64,
+      "on": 605,
+      "on_time_pct": 34.06531531531532,
+      "opened": 752,
+      "packets": 1280,
+      "packets_per_shift": 20.0,
+      "per_shift": 18.4375,
+      "positive_matches": 204,
+      "positive_truth": 232,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 1280.0,
+      "targets": 8817,
+      "truth_matches": 1165,
+      "volume": 1180
+    },
+    "assigned_masked": {
+      "addressed_reads": 0,
+      "blocked_candidates": 0,
+      "due": 1776,
+      "duplicates": 0,
+      "eligible": 736,
+      "n": 64,
+      "on": 594,
+      "on_time_pct": 33.445945945945944,
+      "opened": 0,
+      "packets": 1280,
+      "packets_per_shift": 20.0,
+      "per_shift": 18.46875,
+      "positive_matches": 193,
+      "positive_truth": 219,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 1280.0,
+      "targets": 6822,
+      "truth_matches": 1157,
+      "volume": 1182
+    },
+    "assigned_truth": {
+      "addressed_reads": 123,
+      "blocked_candidates": 0,
+      "due": 1776,
+      "duplicates": 0,
+      "eligible": 751,
+      "n": 64,
+      "on": 620,
+      "on_time_pct": 34.909909909909906,
+      "opened": 751,
+      "packets": 1280,
+      "packets_per_shift": 20.0,
+      "per_shift": 18.953125,
+      "positive_matches": 220,
+      "positive_truth": 220,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "targets": 8326,
+      "truth_matches": 1280,
+      "volume": 1213
+    },
+    "pooled_all": {
+      "addressed_reads": 147,
+      "blocked_candidates": 0,
+      "due": 1776,
+      "duplicates": 781,
+      "eligible": 562,
+      "n": 64,
+      "on": 1130,
+      "on_time_pct": 63.626126126126124,
+      "opened": 562,
+      "packets": 1280,
+      "packets_per_shift": 20.0,
+      "per_shift": 23.421875,
+      "positive_matches": 196,
+      "positive_truth": 220,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 1280.0,
+      "targets": 11074,
+      "truth_matches": 1164,
+      "volume": 1499
+    },
+    "pooled_masked": {
+      "addressed_reads": 0,
+      "blocked_candidates": 0,
+      "due": 1776,
+      "duplicates": 686,
+      "eligible": 560,
+      "n": 64,
+      "on": 1134,
+      "on_time_pct": 63.851351351351354,
+      "opened": 0,
+      "packets": 1280,
+      "packets_per_shift": 20.0,
+      "per_shift": 23.625,
+      "positive_matches": 170,
+      "positive_truth": 192,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 1280.0,
+      "targets": 10462,
+      "truth_matches": 1154,
+      "volume": 1512
+    },
+    "pooled_truth": {
+      "addressed_reads": 98,
+      "blocked_candidates": 0,
+      "due": 1776,
+      "duplicates": 803,
+      "eligible": 565,
+      "n": 64,
+      "on": 1115,
+      "on_time_pct": 62.781531531531535,
+      "opened": 565,
+      "packets": 1280,
+      "packets_per_shift": 20.0,
+      "per_shift": 22.8125,
+      "positive_matches": 201,
+      "positive_truth": 201,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "targets": 10520,
+      "truth_matches": 1280,
+      "volume": 1460
+    },
+    "reserved_all": {
+      "addressed_reads": 134,
+      "blocked_candidates": 2860,
+      "due": 1776,
+      "duplicates": 0,
+      "eligible": 553,
+      "n": 64,
+      "on": 1117,
+      "on_time_pct": 62.89414414414414,
+      "opened": 553,
+      "packets": 1280,
+      "packets_per_shift": 20.0,
+      "per_shift": 23.5,
+      "positive_matches": 197,
+      "positive_truth": 219,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 1280.0,
+      "targets": 11837,
+      "truth_matches": 1158,
+      "volume": 1504
+    },
+    "reserved_masked": {
+      "addressed_reads": 0,
+      "blocked_candidates": 2236,
+      "due": 1776,
+      "duplicates": 0,
+      "eligible": 573,
+      "n": 64,
+      "on": 1187,
+      "on_time_pct": 66.83558558558559,
+      "opened": 0,
+      "packets": 1280,
+      "packets_per_shift": 20.0,
+      "per_shift": 24.625,
+      "positive_matches": 183,
+      "positive_truth": 201,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 1280.0,
+      "targets": 11598,
+      "truth_matches": 1158,
+      "volume": 1576
+    },
+    "reserved_truth": {
+      "addressed_reads": 97,
+      "blocked_candidates": 3329,
+      "due": 1776,
+      "duplicates": 0,
+      "eligible": 576,
+      "n": 64,
+      "on": 1097,
+      "on_time_pct": 61.76801801801802,
+      "opened": 576,
+      "packets": 1280,
+      "packets_per_shift": 20.0,
+      "per_shift": 23.40625,
+      "positive_matches": 211,
+      "positive_truth": 211,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "targets": 11901,
+      "truth_matches": 1280,
+      "volume": 1498
+    }
+  },
+  "vs_masked_pointwise": {
+    "assigned_all": {
+      "pp": {
+        "estimate": 0.6193693693693731,
+        "family": 1,
+        "hi": 3.8354156694478916,
+        "lo": -2.588668965814434
+      },
+      "volume_per_shift": {
+        "estimate": -0.03125,
+        "family": 1,
+        "hi": 1.5625,
+        "lo": -1.625
+      }
+    },
+    "assigned_truth": {
+      "pp": {
+        "estimate": 1.4639639639639626,
+        "family": 1,
+        "hi": 4.479408855121293,
+        "lo": -1.5254668686248922
+      },
+      "volume_per_shift": {
+        "estimate": 0.484375,
+        "family": 1,
+        "hi": 1.90625,
+        "lo": -0.90625
+      }
+    },
+    "pooled_all": {
+      "pp": {
+        "estimate": -0.22522522522523047,
+        "family": 1,
+        "hi": 5.823466658033116,
+        "lo": -6.078087704567133
+      },
+      "volume_per_shift": {
+        "estimate": -0.203125,
+        "family": 1,
+        "hi": 2.015625,
+        "lo": -2.328125
+      }
+    },
+    "pooled_truth": {
+      "pp": {
+        "estimate": -1.0698198198198199,
+        "family": 1,
+        "hi": 4.764574785895431,
+        "lo": -6.873283450704234
+      },
+      "volume_per_shift": {
+        "estimate": -0.8125,
+        "family": 1,
+        "hi": 1.140625,
+        "lo": -2.734375
+      }
+    },
+    "reserved_all": {
+      "pp": {
+        "estimate": -3.941441441441448,
+        "family": 1,
+        "hi": 1.7455446920990898,
+        "lo": -9.502326827145202
+      },
+      "volume_per_shift": {
+        "estimate": -1.125,
+        "family": 1,
+        "hi": 0.5472656249999943,
+        "lo": -2.8125
+      }
+    },
+    "reserved_truth": {
+      "pp": {
+        "estimate": -5.067567567567572,
+        "family": 1,
+        "hi": 0.0,
+        "lo": -10.152284263959388
+      },
+      "volume_per_shift": {
+        "estimate": -1.21875,
+        "family": 1,
+        "hi": 0.296875,
+        "lo": -2.734375
+      }
+    }
+  }
+}
