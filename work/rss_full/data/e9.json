@@ -1,0 +1,247 @@
+{
+  "data_sha256": "af9683a3fac0e5646ef771c2033a702c0e4ddce241684413fd6707fb2c0a5a23",
+  "lock": "847898edb102bcf1cd52f00e3546dc025baabdbfd93d1c9d4fb3ead44953baec",
+  "primary": {
+    "pull_minus_fixed_pp": {
+      "criterion": "lower > 0",
+      "estimate": -0.2212389380530979,
+      "family": 4,
+      "hi": 2.3204587224012467,
+      "lo": -2.8216079761767023,
+      "passed": false
+    },
+    "pull_minus_late_pp": {
+      "criterion": "lower > 0",
+      "estimate": -0.608407079646021,
+      "family": 4,
+      "hi": 2.2026761661833225,
+      "lo": -3.427307904919843,
+      "passed": false
+    },
+    "trigger_minus_fixed_pp": {
+      "criterion": "lower > 0",
+      "estimate": 0.5530973451327412,
+      "family": 4,
+      "hi": 2.047033514270954,
+      "lo": -0.9384521086492493,
+      "passed": false
+    },
+    "trigger_minus_late_pp": {
+      "criterion": "lower > 0",
+      "estimate": 0.1659292035398181,
+      "family": 4,
+      "hi": 3.17945017413293,
+      "lo": -2.8216079761767023,
+      "passed": false
+    }
+  },
+  "shifts": 384,
+  "starts": 64,
+  "study": 9,
+  "totals": {
+    "every": {
+      "addressed_reads": 448,
+      "blocked_candidates": 0,
+      "due": 1808,
+      "duplicates": 0,
+      "eligible": 780,
+      "n": 64,
+      "on": 613,
+      "on_time_pct": 33.90486725663717,
+      "opened": 780,
+      "packets": 1280,
+      "packets_per_shift": 20.0,
+      "per_shift": 20.375,
+      "positive_matches": 68,
+      "positive_truth": 252,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 256.0,
+      "targets": 11439,
+      "truth_matches": 478,
+      "volume": 1304
+    },
+    "fixed": {
+      "addressed_reads": 174,
+      "blocked_candidates": 0,
+      "due": 1808,
+      "duplicates": 0,
+      "eligible": 776,
+      "n": 64,
+      "on": 582,
+      "on_time_pct": 32.190265486725664,
+      "opened": 776,
+      "packets": 512,
+      "packets_per_shift": 8.0,
+      "per_shift": 19.34375,
+      "positive_matches": 58,
+      "positive_truth": 117,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 256.0,
+      "targets": 8694,
+      "truth_matches": 301,
+      "volume": 1238
+    },
+    "late": {
+      "addressed_reads": 115,
+      "blocked_candidates": 0,
+      "due": 1808,
+      "duplicates": 0,
+      "eligible": 781,
+      "n": 64,
+      "on": 589,
+      "on_time_pct": 32.57743362831859,
+      "opened": 781,
+      "packets": 512,
+      "packets_per_shift": 8.0,
+      "per_shift": 20.171875,
+      "positive_matches": 46,
+      "positive_truth": 90,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 256.0,
+      "targets": 8543,
+      "truth_matches": 318,
+      "volume": 1291
+    },
+    "masked": {
+      "addressed_reads": 0,
+      "blocked_candidates": 0,
+      "due": 1808,
+      "duplicates": 0,
+      "eligible": 775,
+      "n": 64,
+      "on": 600,
+      "on_time_pct": 33.1858407079646,
+      "opened": 0,
+      "packets": 1280,
+      "packets_per_shift": 20.0,
+      "per_shift": 19.796875,
+      "positive_matches": 79,
+      "positive_truth": 273,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 256.0,
+      "targets": 7425,
+      "truth_matches": 478,
+      "volume": 1267
+    },
+    "pull": {
+      "addressed_reads": 185,
+      "blocked_candidates": 0,
+      "due": 1808,
+      "duplicates": 0,
+      "eligible": 766,
+      "n": 64,
+      "on": 578,
+      "on_time_pct": 31.969026548672566,
+      "opened": 766,
+      "packets": 485,
+      "packets_per_shift": 7.578125,
+      "per_shift": 19.046875,
+      "positive_matches": 72,
+      "positive_truth": 146,
+      "queries": 657,
+      "requests_per_shift": 10.265625,
+      "sum_max_charge": 256.0,
+      "targets": 8463,
+      "truth_matches": 268,
+      "volume": 1219
+    },
+    "trigger": {
+      "addressed_reads": 190,
+      "blocked_candidates": 0,
+      "due": 1808,
+      "duplicates": 0,
+      "eligible": 782,
+      "n": 64,
+      "on": 592,
+      "on_time_pct": 32.743362831858406,
+      "opened": 782,
+      "packets": 511,
+      "packets_per_shift": 7.984375,
+      "per_shift": 19.84375,
+      "positive_matches": 66,
+      "positive_truth": 143,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 256.0,
+      "targets": 8990,
+      "truth_matches": 280,
+      "volume": 1270
+    }
+  },
+  "vs_masked_pointwise": {
+    "every": {
+      "pp": {
+        "estimate": 0.7190265486725664,
+        "family": 1,
+        "hi": 3.0956329463792116,
+        "lo": -1.6556748746844268
+      },
+      "volume_per_shift": {
+        "estimate": 0.578125,
+        "family": 1,
+        "hi": 1.9847656249999943,
+        "lo": -0.890625
+      }
+    },
+    "fixed": {
+      "pp": {
+        "estimate": -0.995575221238937,
+        "family": 1,
+        "hi": 0.7786754704236476,
+        "lo": -2.773194324664225
+      },
+      "volume_per_shift": {
+        "estimate": -0.453125,
+        "family": 1,
+        "hi": 0.578125,
+        "lo": -1.53125
+      }
+    },
+    "late": {
+      "pp": {
+        "estimate": -0.6084070796460139,
+        "family": 1,
+        "hi": 0.99945863409217,
+        "lo": -2.2689540675152173
+      },
+      "volume_per_shift": {
+        "estimate": 0.375,
+        "family": 1,
+        "hi": 1.28125,
+        "lo": -0.5
+      }
+    },
+    "pull": {
+      "pp": {
+        "estimate": -1.216814159292035,
+        "family": 1,
+        "hi": 1.0567444009698486,
+        "lo": -3.539823008849556
+      },
+      "volume_per_shift": {
+        "estimate": -0.75,
+        "family": 1,
+        "hi": 0.421875,
+        "lo": -2.015625
+      }
+    },
+    "trigger": {
+      "pp": {
+        "estimate": -0.4424778761061958,
+        "family": 1,
+        "hi": 1.6031177996448418,
+        "lo": -2.437673130193904
+      },
+      "volume_per_shift": {
+        "estimate": 0.046875,
+        "family": 1,
+        "hi": 1.125,
+        "lo": -1.078125
+      }
+    }
+  }
+}
