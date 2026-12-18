@@ -1,0 +1,733 @@
+{
+  "data_sha256": "0909e188bba2aeb4516f4cb2222016f9ffa0a969838421a529ee4ee6588379b6",
+  "lock": "847898edb102bcf1cd52f00e3546dc025baabdbfd93d1c9d4fb3ead44953baec",
+  "primary": {
+    "full_peer_full_local_pp": {
+      "criterion": "inside +/-2",
+      "estimate": 1.5029223490119676,
+      "family": 5,
+      "hi": 3.977746870653686,
+      "lo": -0.8379946868773652,
+      "passed": false
+    },
+    "full_peer_weak_local_pp": {
+      "criterion": "lower > 2",
+      "estimate": 2.811021430559423,
+      "family": 5,
+      "hi": 4.654410055324892,
+      "lo": 0.9708710947698798,
+      "passed": false
+    },
+    "interaction_pp": {
+      "criterion": "lower > 0",
+      "estimate": 2.031728360701363,
+      "family": 5,
+      "hi": 4.602226434112944,
+      "lo": -0.5004170141784812,
+      "passed": false
+    },
+    "volume_per_shift": {
+      "criterion": "lower > -1",
+      "estimate": 1.75,
+      "family": 5,
+      "hi": 2.6719531249999875,
+      "lo": 0.828125,
+      "passed": true
+    },
+    "weak_minus_full_local_pp": {
+      "criterion": "lower > 0",
+      "estimate": 1.3080990815474554,
+      "family": 5,
+      "hi": 4.03590694348425,
+      "lo": -1.6939880322225427,
+      "passed": false
+    }
+  },
+  "shifts": 2560,
+  "starts": 128,
+  "study": 4,
+  "totals": {
+    "p100_l100_all": {
+      "addressed_reads": 343,
+      "blocked_candidates": 0,
+      "changed_target": 314,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1522,
+      "n": 128,
+      "on": 1219,
+      "on_time_pct": 33.92708043417757,
+      "opened": 1522,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 19.6796875,
+      "positive_matches": 406,
+      "positive_truth": 466,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 16898,
+      "truth_matches": 2341,
+      "volume": 2519
+    },
+    "p100_l100_local": {
+      "addressed_reads": 318,
+      "blocked_candidates": 0,
+      "changed_target": 314,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1522,
+      "n": 128,
+      "on": 1219,
+      "on_time_pct": 33.92708043417757,
+      "opened": 1368,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 19.65625,
+      "positive_matches": 406,
+      "positive_truth": 466,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 16905,
+      "truth_matches": 2341,
+      "volume": 2516
+    },
+    "p100_l100_masked": {
+      "addressed_reads": 0,
+      "blocked_candidates": 0,
+      "changed_target": 0,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1505,
+      "n": 128,
+      "on": 1165,
+      "on_time_pct": 32.4241580851656,
+      "opened": 0,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 19.5390625,
+      "positive_matches": 426,
+      "positive_truth": 496,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 14505,
+      "truth_matches": 2340,
+      "volume": 2501
+    },
+    "p100_l100_proposed": {
+      "addressed_reads": 203,
+      "blocked_candidates": 0,
+      "changed_target": 202,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1514,
+      "n": 128,
+      "on": 1206,
+      "on_time_pct": 33.56526579460061,
+      "opened": 569,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 19.46875,
+      "positive_matches": 421,
+      "positive_truth": 487,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 16067,
+      "truth_matches": 2342,
+      "volume": 2492
+    },
+    "p100_l100_truth": {
+      "addressed_reads": 254,
+      "blocked_candidates": 0,
+      "changed_target": 236,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1498,
+      "n": 128,
+      "on": 1215,
+      "on_time_pct": 33.81575285276927,
+      "opened": 1498,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 19.28125,
+      "positive_matches": 478,
+      "positive_truth": 478,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "targets": 16027,
+      "truth_matches": 2560,
+      "volume": 2468
+    },
+    "p100_l25_all": {
+      "addressed_reads": 479,
+      "blocked_candidates": 0,
+      "changed_target": 461,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1916,
+      "n": 128,
+      "on": 592,
+      "on_time_pct": 16.4764820484275,
+      "opened": 1916,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 13.984375,
+      "positive_matches": 495,
+      "positive_truth": 565,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 11461,
+      "truth_matches": 2341,
+      "volume": 1790
+    },
+    "p100_l25_local": {
+      "addressed_reads": 462,
+      "blocked_candidates": 0,
+      "changed_target": 461,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1917,
+      "n": 128,
+      "on": 593,
+      "on_time_pct": 16.50431394377957,
+      "opened": 1827,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 13.9921875,
+      "positive_matches": 495,
+      "positive_truth": 564,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 11445,
+      "truth_matches": 2342,
+      "volume": 1791
+    },
+    "p100_l25_masked": {
+      "addressed_reads": 0,
+      "blocked_candidates": 0,
+      "changed_target": 0,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1949,
+      "n": 128,
+      "on": 491,
+      "on_time_pct": 13.665460617868076,
+      "opened": 0,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 12.234375,
+      "positive_matches": 471,
+      "positive_truth": 545,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 6470,
+      "truth_matches": 2320,
+      "volume": 1566
+    },
+    "p100_l25_proposed": {
+      "addressed_reads": 283,
+      "blocked_candidates": 0,
+      "changed_target": 283,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1905,
+      "n": 128,
+      "on": 580,
+      "on_time_pct": 16.142499304202616,
+      "opened": 849,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 13.3046875,
+      "positive_matches": 478,
+      "positive_truth": 547,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 9555,
+      "truth_matches": 2341,
+      "volume": 1703
+    },
+    "p100_l25_truth": {
+      "addressed_reads": 375,
+      "blocked_candidates": 0,
+      "changed_target": 364,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1911,
+      "n": 128,
+      "on": 617,
+      "on_time_pct": 17.172279432229335,
+      "opened": 1911,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 13.984375,
+      "positive_matches": 559,
+      "positive_truth": 559,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "targets": 10324,
+      "truth_matches": 2560,
+      "volume": 1790
+    },
+    "p25_l100_all": {
+      "addressed_reads": 204,
+      "blocked_candidates": 0,
+      "changed_target": 184,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1546,
+      "n": 128,
+      "on": 1228,
+      "on_time_pct": 34.17756749234623,
+      "opened": 1546,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 20.2265625,
+      "positive_matches": 119,
+      "positive_truth": 143,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 16604,
+      "truth_matches": 2342,
+      "volume": 2589
+    },
+    "p25_l100_local": {
+      "addressed_reads": 185,
+      "blocked_candidates": 0,
+      "changed_target": 183,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1541,
+      "n": 128,
+      "on": 1228,
+      "on_time_pct": 34.17756749234623,
+      "opened": 1381,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 20.1796875,
+      "positive_matches": 119,
+      "positive_truth": 143,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 16548,
+      "truth_matches": 2343,
+      "volume": 2583
+    },
+    "p25_l100_masked": {
+      "addressed_reads": 0,
+      "blocked_candidates": 0,
+      "changed_target": 0,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1505,
+      "n": 128,
+      "on": 1165,
+      "on_time_pct": 32.4241580851656,
+      "opened": 0,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 19.5390625,
+      "positive_matches": 108,
+      "positive_truth": 131,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 14505,
+      "truth_matches": 2340,
+      "volume": 2501
+    },
+    "p25_l100_proposed": {
+      "addressed_reads": 102,
+      "blocked_candidates": 0,
+      "changed_target": 101,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1523,
+      "n": 128,
+      "on": 1207,
+      "on_time_pct": 33.593097689952685,
+      "opened": 589,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 19.7421875,
+      "positive_matches": 109,
+      "positive_truth": 133,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 15494,
+      "truth_matches": 2345,
+      "volume": 2527
+    },
+    "p25_l100_truth": {
+      "addressed_reads": 83,
+      "blocked_candidates": 0,
+      "changed_target": 75,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1516,
+      "n": 128,
+      "on": 1209,
+      "on_time_pct": 33.64876148065683,
+      "opened": 1516,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 19.609375,
+      "positive_matches": 138,
+      "positive_truth": 138,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "targets": 15050,
+      "truth_matches": 2560,
+      "volume": 2510
+    },
+    "p25_l25_all": {
+      "addressed_reads": 260,
+      "blocked_candidates": 0,
+      "changed_target": 244,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1927,
+      "n": 128,
+      "on": 528,
+      "on_time_pct": 14.695240745894795,
+      "opened": 1927,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 13.453125,
+      "positive_matches": 117,
+      "positive_truth": 139,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 9476,
+      "truth_matches": 2337,
+      "volume": 1722
+    },
+    "p25_l25_local": {
+      "addressed_reads": 245,
+      "blocked_candidates": 0,
+      "changed_target": 244,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1926,
+      "n": 128,
+      "on": 529,
+      "on_time_pct": 14.723072641246869,
+      "opened": 1835,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 13.484375,
+      "positive_matches": 117,
+      "positive_truth": 139,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 9459,
+      "truth_matches": 2337,
+      "volume": 1726
+    },
+    "p25_l25_masked": {
+      "addressed_reads": 0,
+      "blocked_candidates": 0,
+      "changed_target": 0,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1949,
+      "n": 128,
+      "on": 491,
+      "on_time_pct": 13.665460617868076,
+      "opened": 0,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 12.234375,
+      "positive_matches": 119,
+      "positive_truth": 147,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 6470,
+      "truth_matches": 2320,
+      "volume": 1566
+    },
+    "p25_l25_proposed": {
+      "addressed_reads": 142,
+      "blocked_candidates": 0,
+      "changed_target": 142,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1953,
+      "n": 128,
+      "on": 514,
+      "on_time_pct": 14.305594210965767,
+      "opened": 878,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 12.8125,
+      "positive_matches": 122,
+      "positive_truth": 142,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "sum_max_charge": 2560.0,
+      "targets": 8055,
+      "truth_matches": 2332,
+      "volume": 1640
+    },
+    "p25_l25_truth": {
+      "addressed_reads": 114,
+      "blocked_candidates": 0,
+      "changed_target": 109,
+      "due": 3593,
+      "duplicates": 0,
+      "eligible": 1937,
+      "n": 128,
+      "on": 538,
+      "on_time_pct": 14.97355969941553,
+      "opened": 1937,
+      "packets": 2560,
+      "packets_per_shift": 20.0,
+      "per_shift": 12.984375,
+      "positive_matches": 142,
+      "positive_truth": 142,
+      "queries": 0,
+      "requests_per_shift": 0.0,
+      "targets": 7699,
+      "truth_matches": 2560,
+      "volume": 1662
+    }
+  },
+  "vs_masked_pointwise": {
+    "p100_l100_all": {
+      "pp": {
+        "estimate": 1.5029223490119676,
+        "family": 1,
+        "hi": 3.347164591977865,
+        "lo": -0.2808098306404776
+      },
+      "volume_per_shift": {
+        "estimate": 0.140625,
+        "family": 1,
+        "hi": 1.0859375,
+        "lo": -0.8125
+      }
+    },
+    "p100_l100_local": {
+      "pp": {
+        "estimate": 1.5029223490119676,
+        "family": 1,
+        "hi": 3.347164591977865,
+        "lo": -0.2808098306404776
+      },
+      "volume_per_shift": {
+        "estimate": 0.1171875,
+        "family": 1,
+        "hi": 1.0625,
+        "lo": -0.8359375
+      }
+    },
+    "p100_l100_proposed": {
+      "pp": {
+        "estimate": 1.141107709435012,
+        "family": 1,
+        "hi": 2.8110409950181525,
+        "lo": -0.5015394512691426
+      },
+      "volume_per_shift": {
+        "estimate": -0.0703125,
+        "family": 1,
+        "hi": 0.796875,
+        "lo": -0.9533203124999998
+      }
+    },
+    "p100_l100_truth": {
+      "pp": {
+        "estimate": 1.3915947676036708,
+        "family": 1,
+        "hi": 3.363026193021585,
+        "lo": -0.41736227045075225
+      },
+      "volume_per_shift": {
+        "estimate": -0.2578125,
+        "family": 1,
+        "hi": 0.671875,
+        "lo": -1.1796875
+      }
+    },
+    "p100_l25_all": {
+      "pp": {
+        "estimate": 2.811021430559423,
+        "family": 1,
+        "hi": 4.217956410308123,
+        "lo": 1.4166470016657406
+      },
+      "volume_per_shift": {
+        "estimate": 1.75,
+        "family": 1,
+        "hi": 2.46875,
+        "lo": 1.0625
+      }
+    },
+    "p100_l25_local": {
+      "pp": {
+        "estimate": 2.8388533259114954,
+        "family": 1,
+        "hi": 4.242419210466777,
+        "lo": 1.4444243938552657
+      },
+      "volume_per_shift": {
+        "estimate": 1.7578125,
+        "family": 1,
+        "hi": 2.4765625,
+        "lo": 1.0703125
+      }
+    },
+    "p100_l25_proposed": {
+      "pp": {
+        "estimate": 2.4770386863345397,
+        "family": 1,
+        "hi": 3.722414279973882,
+        "lo": 1.2472283813747218
+      },
+      "volume_per_shift": {
+        "estimate": 1.0703125,
+        "family": 1,
+        "hi": 1.734375,
+        "lo": 0.4375
+      }
+    },
+    "p100_l25_truth": {
+      "pp": {
+        "estimate": 3.5068188143612584,
+        "family": 1,
+        "hi": 4.85034553669725,
+        "lo": 2.1920088790233088
+      },
+      "volume_per_shift": {
+        "estimate": 1.75,
+        "family": 1,
+        "hi": 2.3671875,
+        "lo": 1.140625
+      }
+    },
+    "p25_l100_all": {
+      "pp": {
+        "estimate": 1.7534094071806265,
+        "family": 1,
+        "hi": 3.307443968227735,
+        "lo": 0.24999652970571892
+      },
+      "volume_per_shift": {
+        "estimate": 0.6875,
+        "family": 1,
+        "hi": 1.4609375,
+        "lo": -0.0546875
+      }
+    },
+    "p25_l100_local": {
+      "pp": {
+        "estimate": 1.7534094071806265,
+        "family": 1,
+        "hi": 3.307443968227735,
+        "lo": 0.24999652970571892
+      },
+      "volume_per_shift": {
+        "estimate": 0.640625,
+        "family": 1,
+        "hi": 1.421875,
+        "lo": -0.1171875
+      }
+    },
+    "p25_l100_proposed": {
+      "pp": {
+        "estimate": 1.1689396047870844,
+        "family": 1,
+        "hi": 2.387579040987598,
+        "lo": -0.02767994316286204
+      },
+      "volume_per_shift": {
+        "estimate": 0.203125,
+        "family": 1,
+        "hi": 0.78125,
+        "lo": -0.359375
+      }
+    },
+    "p25_l100_truth": {
+      "pp": {
+        "estimate": 1.2246033954912292,
+        "family": 1,
+        "hi": 2.4410540915395273,
+        "lo": 0.02783964365256253
+      },
+      "volume_per_shift": {
+        "estimate": 0.0703125,
+        "family": 1,
+        "hi": 0.5546875,
+        "lo": -0.3828125
+      }
+    },
+    "p25_l25_all": {
+      "pp": {
+        "estimate": 1.0297801280267187,
+        "family": 1,
+        "hi": 1.9761058526832187,
+        "lo": 0.055508912753985354
+      },
+      "volume_per_shift": {
+        "estimate": 1.21875,
+        "family": 1,
+        "hi": 1.796875,
+        "lo": 0.6640625
+      }
+    },
+    "p25_l25_local": {
+      "pp": {
+        "estimate": 1.057612023378793,
+        "family": 1,
+        "hi": 2.0055710306406684,
+        "lo": 0.08323968930805306
+      },
+      "volume_per_shift": {
+        "estimate": 1.25,
+        "family": 1,
+        "hi": 1.828125,
+        "lo": 0.6875
+      }
+    },
+    "p25_l25_proposed": {
+      "pp": {
+        "estimate": 0.6401335930976906,
+        "family": 1,
+        "hi": 1.5046078644240908,
+        "lo": -0.25090779882922937
+      },
+      "volume_per_shift": {
+        "estimate": 0.578125,
+        "family": 1,
+        "hi": 1.0390625,
+        "lo": 0.1484375
+      }
+    },
+    "p25_l25_truth": {
+      "pp": {
+        "estimate": 1.3080990815474536,
+        "family": 1,
+        "hi": 1.953138627721183,
+        "lo": 0.7220166493945397
+      },
+      "volume_per_shift": {
+        "estimate": 0.75,
+        "family": 1,
+        "hi": 1.171875,
+        "lo": 0.359375
+      }
+    }
+  }
+}

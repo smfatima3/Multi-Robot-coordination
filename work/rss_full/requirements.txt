@@ -1,0 +1,8 @@
+rware==2.0.0
+gymnasium==1.4.0
+networkx==3.5
+numpy==2.3.0
+PyYAML==6.0.2
+pyglet==1.5.31
+cloudpickle==3.1.2
+Farama-Notifications==0.0.4
