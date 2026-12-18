@@ -6,6 +6,32 @@ the [input lock](lock.json) records the software and source hashes. E6 has an
 independent model, protocol and seed ranges. No physical fleet data enter these
 simulations.
 
+## Findings from 768 paired starts
+
+The six studies cover **9,280 simulated shifts**. The largest RWARE gain
+in the visibility experiment occurred with full peer visibility and weak local
+sensing. The separate guided-aisle model supported the prediction that the
+benefit depends on both information sources. The RWARE comparison between
+visibility conditions remained uncertain.
+
+| Study | Main observation | Interpretation |
+|---|---|---|
+| E4 | With full peer and weak local visibility, private accept-all met 592 of 3,593 deadlines versus 491 with masking. The gain was 2.81 percentage points [0.97, 4.65] and 1.75 deliveries per shift [0.83, 2.67]. | The interval supports a gain but includes effects below the two-point target. The interaction was +2.03 points [−0.50, 4.60]. Only the volume safeguard passed. |
+| E5 | Masked service ranged from 20.76% to 75.54%. The largest observed private gain was 5.13 points at one arrival per 22 actions. | Both planned comparisons of intermediate loads with the extremes included zero. The peak location is uncertain. |
+| E6 | Private reports met 498 additional deadlines across 58,137 due orders with weak cues and full label readability. The equally weighted gain across the four settings was 0.80 points [0.61, 0.98]. | All four planned criteria passed in the independent guided-aisle model. It uses its own policy, timing and sensor model. |
+| E7 | Under private accept-all, one-step reservations eliminated 781 simultaneous duplicate target selections. Service changed by −0.73 points [−7.73, 6.42] versus unrestricted pooling. | The lock prevented duplicate choices by construction. Its deadline benefit remains unresolved. |
+| E8 | At sender caps from 0.5 through 20, the fraction of truthful packets under accept-all rose from 25.31% to 91.56%. | All six simultaneous service intervals versus masking included zero. Packet accuracy includes blank symbols. |
+| E9 | Pull used 7.58 broadcasts plus 10.27 queries per shift on average. Sender triggering used 7.98 broadcasts. Fixed schedules used eight. | All four deadline comparisons with fixed schedules included zero. Every policy reached a mean maximum sender charge of 4. |
+
+Intervals above are simultaneous 95% intervals within the indicated study.
+Only E6 met its complete set of planned criteria. The results support a
+conditional value of peer information in simulation. They leave the advantage
+of selective reading or active scheduling over simple controls unresolved.
+
+[Full RWARE tables, including pointwise controls](tables.md) ·
+[Guided-aisle results by fleet size and load](e6/README.md) ·
+[Per-start RWARE data and primary estimates](data/)
+
 ## Evidence
 
 | Study | Paired starts | Design |
@@ -71,6 +97,7 @@ python -B work/rss_full/study.py --check
 python -B work/rss_full/analyze.py 4
 python -B work/rss_full/replay.py 4 0 1
 python -B work/rss_full/e6/verify.py
+python -B work/rss_full/tables.py
 ```
 
 The first check compares four disjoint development shifts against the prior
