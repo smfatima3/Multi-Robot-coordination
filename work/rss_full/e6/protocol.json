@@ -1,0 +1,42 @@
+{
+  "study": "E6, independent guided-aisle simulation. A new simplified travel model, not a validation on an external simulator.",
+  "design": "Four independent strata, 96 matched shifts each. All comparisons use every due request in every shift, including unserved requests. No tuning or early success stopping. Pilot and unit-test seeds are outside the final ranges.",
+  "fleet_sizes": [20, 50],
+  "arrival_period_seconds": [120, 80],
+  "starts_per_stratum": 96,
+  "seed_base": 6400000,
+  "seed_rule": "base + 10000 * (2 * fleet_index + period_index) + replication, zero based in listed order",
+  "horizon_seconds": 500,
+  "deadline_windows_seconds": [55, 85, 115],
+  "stations": 5,
+  "aisles": 4,
+  "station_service_seconds": [6, 7, 8],
+  "clock_seconds": [50, 150, 250, 350, 450],
+  "epsilon_per_sender_packet": 4,
+  "coverage": [0.25, 1.0],
+  "local_cue_accuracy": [0.25, 0.8],
+  "arms": "Masking once per cue regime, shared across coverage because movement ignores the reports. Clean and private each cross both factors. Reports are fixed-clock, tied to one public peer and FIFO request ID, and delivered before the next decision. A missed bay requires physical recirculation. Peers can learn positive rack labels only when visiting the corresponding aisle during the request's unpicked lifetime. Coverage is fixed per label, sampled independently of the local cue.",
+  "kinematics": {
+    "acceleration_m_s2": 1.0,
+    "empty_speed_m_s": 1.6,
+    "loaded_speed_m_s": 1.2,
+    "quarter_turn_seconds": 0.75,
+    "launch_m": 4,
+    "entry_m": 3,
+    "exit_m": 3,
+    "recirculation_m": 2,
+    "return_m": 4,
+    "inspection_seconds": 0.8,
+    "pickup_seconds": 2
+  },
+  "estimand": "Ratio of pooled timely to due requests within each fleet and period stratum. Average stratum effects equally. Volume is completed requests per robot by shift end, including orders due later. Compare paired complete shift policies. Diagnostic timely gains and losses are paired by ID.",
+  "primary_family": [
+    "Private minus masked on-time percentage points with 25% cue accuracy and 100% peer coverage, lower bound above zero.",
+    "That effect minus its counterpart at 80% cue accuracy and 100% coverage, lower bound above zero.",
+    "That effect minus its counterpart at 25% cue accuracy and 25% coverage, lower bound above zero.",
+    "Private minus masked completions per robot with 25% cue accuracy and 100% peer coverage, lower bound above -0.1 (research margin)."
+  ],
+  "inference": "Paired start bootstrap within each stratum, percentile intervals, two-sided familywise 95% via Bonferroni for four primary contrasts. Require all four for the directional transfer claim. Other estimates are descriptive.",
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 631962
+}
