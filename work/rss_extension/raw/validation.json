@@ -1,0 +1,32 @@
+{
+  "l50_p25_by_true_symbol": {
+    "-1": {
+      "records": 3337,
+      "retained": 2652
+    },
+    "0": {
+      "records": 605,
+      "retained": 463
+    },
+    "1": {
+      "records": 538,
+      "retained": 431
+    }
+  },
+  "primary_recalculation": [
+    8.8671875,
+    8.6015625,
+    6.2578125,
+    4.859375,
+    0.060781249999999995
+  ],
+  "ternary_expected_retention": 0.7869860421615985,
+  "verified": {
+    "collisions": 0,
+    "motion_frames": 13440,
+    "order_records": 44800,
+    "repeat_attempts": 0,
+    "shifts": 640,
+    "starts": 64
+  }
+}

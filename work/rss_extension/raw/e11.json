@@ -1,0 +1,362 @@
+{
+  "archive_sha256": "ce9c9d3a8b57754b7e9882184e0cbc4b414836ed13cc620803c21ec45398f956",
+  "columns": [
+    "xy_25",
+    "xy_50",
+    "xy_100",
+    "symbol"
+  ],
+  "primary": [
+    {
+      "contrast": "Motion during private operation minus chance",
+      "interval": [
+        44.359375,
+        43.132763671875,
+        45.546875
+      ],
+      "met": true,
+      "threshold": 0
+    },
+    {
+      "contrast": "Motion during masked operation minus chance",
+      "interval": [
+        33.8984375,
+        31.812451171875,
+        35.9375
+      ],
+      "met": true,
+      "threshold": 0
+    },
+    {
+      "contrast": "Private motion minus private symbol",
+      "interval": [
+        11.734375,
+        10.046875,
+        13.445361328125017
+      ],
+      "met": true,
+      "threshold": 0
+    },
+    {
+      "contrast": "Private motion minus masked motion",
+      "interval": [
+        10.4609375,
+        8.1953125,
+        12.781298828125017
+      ],
+      "met": true,
+      "threshold": 0
+    }
+  ],
+  "reference_pct": {
+    "masked_motion": 83.8984375,
+    "private_motion": 94.359375,
+    "private_packet": 82.625
+  },
+  "totals": {
+    "20": {
+      "l50_masked": {
+        "accuracy_pct": [
+          52.96875,
+          67.1875,
+          87.109375,
+          50.0
+        ],
+        "requests": 640,
+        "ties_or_blanks": [
+          2,
+          32,
+          75,
+          640
+        ]
+      },
+      "l50_p100_clean": {
+        "accuracy_pct": [
+          73.90625,
+          96.40625,
+          99.84375,
+          100.0
+        ],
+        "requests": 640,
+        "ties_or_blanks": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "l50_p100_private": {
+        "accuracy_pct": [
+          65.3125,
+          83.125,
+          94.6875,
+          81.5625
+        ],
+        "requests": 640,
+        "ties_or_blanks": [
+          0,
+          14,
+          32,
+          70
+        ]
+      },
+      "l50_p25_clean": {
+        "accuracy_pct": [
+          58.671875,
+          74.921875,
+          90.78125,
+          64.0625
+        ],
+        "requests": 640,
+        "ties_or_blanks": [
+          1,
+          23,
+          58,
+          460
+        ]
+      },
+      "l50_p25_private": {
+        "accuracy_pct": [
+          56.875,
+          73.125,
+          89.609375,
+          57.65625
+        ],
+        "requests": 640,
+        "ties_or_blanks": [
+          2,
+          30,
+          69,
+          384
+        ]
+      },
+      "l80_masked": {
+        "accuracy_pct": [
+          64.53125,
+          84.609375,
+          94.765625,
+          50.0
+        ],
+        "requests": 640,
+        "ties_or_blanks": [
+          2,
+          21,
+          35,
+          640
+        ]
+      },
+      "l80_p100_clean": {
+        "accuracy_pct": [
+          73.90625,
+          96.40625,
+          99.84375,
+          100.0
+        ],
+        "requests": 640,
+        "ties_or_blanks": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "l80_p100_private": {
+        "accuracy_pct": [
+          67.5,
+          87.03125,
+          96.015625,
+          81.5625
+        ],
+        "requests": 640,
+        "ties_or_blanks": [
+          0,
+          10,
+          21,
+          70
+        ]
+      },
+      "l80_p25_clean": {
+        "accuracy_pct": [
+          68.203125,
+          87.890625,
+          96.484375,
+          64.0625
+        ],
+        "requests": 640,
+        "ties_or_blanks": [
+          1,
+          11,
+          21,
+          460
+        ]
+      },
+      "l80_p25_private": {
+        "accuracy_pct": [
+          64.453125,
+          83.046875,
+          93.90625,
+          57.65625
+        ],
+        "requests": 640,
+        "ties_or_blanks": [
+          1,
+          23,
+          46,
+          384
+        ]
+      }
+    },
+    "50": {
+      "l50_masked": {
+        "accuracy_pct": [
+          50.5,
+          58.90625,
+          80.6875,
+          50.0
+        ],
+        "requests": 1600,
+        "ties_or_blanks": [
+          6,
+          53,
+          214,
+          1600
+        ]
+      },
+      "l50_p100_clean": {
+        "accuracy_pct": [
+          67.1875,
+          88.25,
+          99.1875,
+          100.0
+        ],
+        "requests": 1600,
+        "ties_or_blanks": [
+          2,
+          2,
+          2,
+          0
+        ]
+      },
+      "l50_p100_private": {
+        "accuracy_pct": [
+          61.46875,
+          78.84375,
+          94.03125,
+          83.6875
+        ],
+        "requests": 1600,
+        "ties_or_blanks": [
+          3,
+          23,
+          73,
+          160
+        ]
+      },
+      "l50_p25_clean": {
+        "accuracy_pct": [
+          54.65625,
+          67.0625,
+          86.28125,
+          63.125
+        ],
+        "requests": 1600,
+        "ties_or_blanks": [
+          3,
+          44,
+          153,
+          1180
+        ]
+      },
+      "l50_p25_private": {
+        "accuracy_pct": [
+          54.125,
+          64.3125,
+          84.96875,
+          58.6875
+        ],
+        "requests": 1600,
+        "ties_or_blanks": [
+          4,
+          56,
+          189,
+          970
+        ]
+      },
+      "l80_masked": {
+        "accuracy_pct": [
+          60.03125,
+          75.71875,
+          92.34375,
+          50.0
+        ],
+        "requests": 1600,
+        "ties_or_blanks": [
+          3,
+          25,
+          81,
+          1600
+        ]
+      },
+      "l80_p100_clean": {
+        "accuracy_pct": [
+          67.1875,
+          88.25,
+          99.1875,
+          100.0
+        ],
+        "requests": 1600,
+        "ties_or_blanks": [
+          2,
+          2,
+          2,
+          0
+        ]
+      },
+      "l80_p100_private": {
+        "accuracy_pct": [
+          62.34375,
+          80.03125,
+          95.0625,
+          83.6875
+        ],
+        "requests": 1600,
+        "ties_or_blanks": [
+          3,
+          15,
+          64,
+          160
+        ]
+      },
+      "l80_p25_clean": {
+        "accuracy_pct": [
+          61.6875,
+          78.1875,
+          94.28125,
+          63.125
+        ],
+        "requests": 1600,
+        "ties_or_blanks": [
+          2,
+          16,
+          61,
+          1180
+        ]
+      },
+      "l80_p25_private": {
+        "accuracy_pct": [
+          58.40625,
+          75.4375,
+          91.53125,
+          58.6875
+        ],
+        "requests": 1600,
+        "ties_or_blanks": [
+          5,
+          28,
+          101,
+          970
+        ]
+      }
+    }
+  }
+}

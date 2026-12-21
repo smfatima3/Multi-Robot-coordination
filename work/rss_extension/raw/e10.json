@@ -1,0 +1,555 @@
+{
+  "archive_sha256": "ce9c9d3a8b57754b7e9882184e0cbc4b414836ed13cc620803c21ec45398f956",
+  "primary": [
+    {
+      "contrast": "Private vs masked, weak cue and full coverage (pp)",
+      "interval": [
+        8.8671875,
+        7.109375,
+        10.6953125
+      ],
+      "met": true,
+      "threshold": 2
+    },
+    {
+      "contrast": "Extra benefit with a weak vs reliable cue at full coverage (pp)",
+      "interval": [
+        8.6015625,
+        6.8124609375,
+        10.390703125000016
+      ],
+      "met": true,
+      "threshold": 0
+    },
+    {
+      "contrast": "Extra benefit with full vs limited coverage at weak cue (pp)",
+      "interval": [
+        6.2578125,
+        4.3359375,
+        8.117226562500008
+      ],
+      "met": true,
+      "threshold": 0
+    },
+    {
+      "contrast": "Cue by coverage interaction in the benefit (pp)",
+      "interval": [
+        4.859375,
+        2.3984375,
+        7.484414062500008
+      ],
+      "met": true,
+      "threshold": 0
+    },
+    {
+      "contrast": "Service volume difference per robot, reference",
+      "interval": [
+        0.06078124999999868,
+        0.04609374999999982,
+        0.07499999999999929
+      ],
+      "met": true,
+      "threshold": -0.1
+    }
+  ],
+  "timing": {
+    "arrival": [
+      8.9453125,
+      7.4921875,
+      10.46875
+    ],
+    "closed": [
+      9.4765625,
+      8.0625,
+      10.953125
+    ]
+  },
+  "totals": {
+    "20": {
+      "l50_masked": {
+        "closed": 1249,
+        "closed_on": 839,
+        "collisions": 0,
+        "correct_plan": 679,
+        "dispatched": 1280,
+        "distance_cm": 12760583,
+        "due": 1280,
+        "gain_pointwise_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "on": 996,
+        "retries": 0,
+        "service_pct": 77.8125,
+        "station_on": 1006,
+        "verified_correct": 679,
+        "visits": 1280,
+        "volume": 1268,
+        "volume_per_shift": 39.625
+      },
+      "l50_p100_clean": {
+        "closed": 1278,
+        "closed_on": 1069,
+        "collisions": 0,
+        "correct_plan": 1280,
+        "dispatched": 1280,
+        "distance_cm": 11659772,
+        "due": 1280,
+        "gain_pointwise_pp": [
+          16.5625,
+          13.90625,
+          19.21875
+        ],
+        "on": 1208,
+        "retries": 0,
+        "service_pct": 94.375,
+        "station_on": 1214,
+        "verified_correct": 1280,
+        "visits": 1280,
+        "volume": 1280,
+        "volume_per_shift": 40.0
+      },
+      "l50_p100_private": {
+        "closed": 1271,
+        "closed_on": 1002,
+        "collisions": 0,
+        "correct_plan": 1072,
+        "dispatched": 1280,
+        "distance_cm": 12026887,
+        "due": 1280,
+        "gain_pointwise_pp": [
+          11.015625,
+          8.75,
+          13.4375
+        ],
+        "on": 1137,
+        "retries": 0,
+        "service_pct": 88.828125,
+        "station_on": 1143,
+        "verified_correct": 1072,
+        "visits": 1280,
+        "volume": 1279,
+        "volume_per_shift": 39.96875
+      },
+      "l50_p25_clean": {
+        "closed": 1257,
+        "closed_on": 889,
+        "collisions": 0,
+        "correct_plan": 819,
+        "dispatched": 1280,
+        "distance_cm": 12509998,
+        "due": 1280,
+        "gain_pointwise_pp": [
+          2.8125,
+          0.78125,
+          4.84375
+        ],
+        "on": 1032,
+        "retries": 0,
+        "service_pct": 80.625,
+        "station_on": 1041,
+        "verified_correct": 819,
+        "visits": 1280,
+        "volume": 1273,
+        "volume_per_shift": 39.78125
+      },
+      "l50_p25_private": {
+        "closed": 1256,
+        "closed_on": 884,
+        "collisions": 0,
+        "correct_plan": 766,
+        "dispatched": 1280,
+        "distance_cm": 12558568,
+        "due": 1280,
+        "gain_pointwise_pp": [
+          2.34375,
+          -0.078125,
+          4.765625
+        ],
+        "on": 1026,
+        "retries": 0,
+        "service_pct": 80.15625,
+        "station_on": 1036,
+        "verified_correct": 766,
+        "visits": 1280,
+        "volume": 1274,
+        "volume_per_shift": 39.8125
+      },
+      "l80_masked": {
+        "closed": 1274,
+        "closed_on": 1000,
+        "collisions": 0,
+        "correct_plan": 1048,
+        "dispatched": 1280,
+        "distance_cm": 12091313,
+        "due": 1280,
+        "gain_pointwise_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "on": 1132,
+        "retries": 0,
+        "service_pct": 88.4375,
+        "station_on": 1140,
+        "verified_correct": 1048,
+        "visits": 1280,
+        "volume": 1280,
+        "volume_per_shift": 40.0
+      },
+      "l80_p100_clean": {
+        "closed": 1278,
+        "closed_on": 1069,
+        "collisions": 0,
+        "correct_plan": 1280,
+        "dispatched": 1280,
+        "distance_cm": 11659772,
+        "due": 1280,
+        "gain_pointwise_pp": [
+          5.9375,
+          3.671875,
+          8.28125
+        ],
+        "on": 1208,
+        "retries": 0,
+        "service_pct": 94.375,
+        "station_on": 1214,
+        "verified_correct": 1280,
+        "visits": 1280,
+        "volume": 1280,
+        "volume_per_shift": 40.0
+      },
+      "l80_p100_private": {
+        "closed": 1270,
+        "closed_on": 1005,
+        "collisions": 0,
+        "correct_plan": 1119,
+        "dispatched": 1280,
+        "distance_cm": 11971813,
+        "due": 1280,
+        "gain_pointwise_pp": [
+          0.0,
+          -1.875,
+          1.953125
+        ],
+        "on": 1132,
+        "retries": 0,
+        "service_pct": 88.4375,
+        "station_on": 1139,
+        "verified_correct": 1119,
+        "visits": 1280,
+        "volume": 1276,
+        "volume_per_shift": 39.875
+      },
+      "l80_p25_clean": {
+        "closed": 1274,
+        "closed_on": 1019,
+        "collisions": 0,
+        "correct_plan": 1108,
+        "dispatched": 1280,
+        "distance_cm": 11984227,
+        "due": 1280,
+        "gain_pointwise_pp": [
+          1.328125,
+          0.0,
+          2.8125
+        ],
+        "on": 1149,
+        "retries": 0,
+        "service_pct": 89.765625,
+        "station_on": 1155,
+        "verified_correct": 1108,
+        "visits": 1280,
+        "volume": 1278,
+        "volume_per_shift": 39.9375
+      },
+      "l80_p25_private": {
+        "closed": 1276,
+        "closed_on": 970,
+        "collisions": 0,
+        "correct_plan": 1008,
+        "dispatched": 1280,
+        "distance_cm": 12127933,
+        "due": 1280,
+        "gain_pointwise_pp": [
+          -0.859375,
+          -2.96875,
+          1.40625
+        ],
+        "on": 1121,
+        "retries": 0,
+        "service_pct": 87.578125,
+        "station_on": 1131,
+        "verified_correct": 1008,
+        "visits": 1280,
+        "volume": 1278,
+        "volume_per_shift": 39.9375
+      }
+    },
+    "50": {
+      "l50_masked": {
+        "closed": 2297,
+        "closed_on": 944,
+        "collisions": 0,
+        "correct_plan": 1519,
+        "dispatched": 3193,
+        "distance_cm": 30361244,
+        "due": 3200,
+        "gain_pointwise_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "on": 1159,
+        "retries": 0,
+        "service_pct": 36.21875,
+        "station_on": 1178,
+        "verified_correct": 1506,
+        "visits": 3177,
+        "volume": 2408,
+        "volume_per_shift": 75.25
+      },
+      "l50_p100_clean": {
+        "closed": 2497,
+        "closed_on": 1199,
+        "collisions": 0,
+        "correct_plan": 3200,
+        "dispatched": 3197,
+        "distance_cm": 28511648,
+        "due": 3200,
+        "gain_pointwise_pp": [
+          8.4375,
+          7.125,
+          9.8125
+        ],
+        "on": 1429,
+        "retries": 0,
+        "service_pct": 44.65625,
+        "station_on": 1458,
+        "verified_correct": 3184,
+        "visits": 3184,
+        "volume": 2618,
+        "volume_per_shift": 81.8125
+      },
+      "l50_p100_private": {
+        "closed": 2455,
+        "closed_on": 1143,
+        "collisions": 0,
+        "correct_plan": 2691,
+        "dispatched": 3199,
+        "distance_cm": 29186716,
+        "due": 3200,
+        "gain_pointwise_pp": [
+          6.71875,
+          5.28125,
+          8.15625
+        ],
+        "on": 1374,
+        "retries": 0,
+        "service_pct": 42.9375,
+        "station_on": 1408,
+        "verified_correct": 2675,
+        "visits": 3184,
+        "volume": 2575,
+        "volume_per_shift": 80.46875
+      },
+      "l50_p25_clean": {
+        "closed": 2361,
+        "closed_on": 1038,
+        "collisions": 0,
+        "correct_plan": 1938,
+        "dispatched": 3195,
+        "distance_cm": 29958124,
+        "due": 3200,
+        "gain_pointwise_pp": [
+          3.25,
+          2.1875,
+          4.375
+        ],
+        "on": 1263,
+        "retries": 0,
+        "service_pct": 39.46875,
+        "station_on": 1289,
+        "verified_correct": 1927,
+        "visits": 3182,
+        "volume": 2471,
+        "volume_per_shift": 77.21875
+      },
+      "l50_p25_private": {
+        "closed": 2361,
+        "closed_on": 1037,
+        "collisions": 0,
+        "correct_plan": 1828,
+        "dispatched": 3192,
+        "distance_cm": 30081506,
+        "due": 3200,
+        "gain_pointwise_pp": [
+          2.875,
+          1.1875,
+          4.5
+        ],
+        "on": 1251,
+        "retries": 0,
+        "service_pct": 39.09375,
+        "station_on": 1279,
+        "verified_correct": 1817,
+        "visits": 3180,
+        "volume": 2479,
+        "volume_per_shift": 77.46875
+      },
+      "l80_masked": {
+        "closed": 2441,
+        "closed_on": 1129,
+        "collisions": 0,
+        "correct_plan": 2536,
+        "dispatched": 3196,
+        "distance_cm": 29346492,
+        "due": 3200,
+        "gain_pointwise_pp": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "on": 1359,
+        "retries": 0,
+        "service_pct": 42.46875,
+        "station_on": 1386,
+        "verified_correct": 2523,
+        "visits": 3180,
+        "volume": 2564,
+        "volume_per_shift": 80.125
+      },
+      "l80_p100_clean": {
+        "closed": 2497,
+        "closed_on": 1199,
+        "collisions": 0,
+        "correct_plan": 3200,
+        "dispatched": 3197,
+        "distance_cm": 28511648,
+        "due": 3200,
+        "gain_pointwise_pp": [
+          2.1875,
+          1.03125,
+          3.4375
+        ],
+        "on": 1429,
+        "retries": 0,
+        "service_pct": 44.65625,
+        "station_on": 1458,
+        "verified_correct": 3184,
+        "visits": 3184,
+        "volume": 2618,
+        "volume_per_shift": 81.8125
+      },
+      "l80_p100_private": {
+        "closed": 2447,
+        "closed_on": 1150,
+        "collisions": 0,
+        "correct_plan": 2791,
+        "dispatched": 3194,
+        "distance_cm": 29071833,
+        "due": 3200,
+        "gain_pointwise_pp": [
+          0.53125,
+          -0.75,
+          1.84375
+        ],
+        "on": 1376,
+        "retries": 0,
+        "service_pct": 43.0,
+        "station_on": 1412,
+        "verified_correct": 2774,
+        "visits": 3181,
+        "volume": 2567,
+        "volume_per_shift": 80.21875
+      },
+      "l80_p25_clean": {
+        "closed": 2441,
+        "closed_on": 1138,
+        "collisions": 0,
+        "correct_plan": 2685,
+        "dispatched": 3197,
+        "distance_cm": 29108591,
+        "due": 3200,
+        "gain_pointwise_pp": [
+          0.03125,
+          -1.0,
+          1.125
+        ],
+        "on": 1360,
+        "retries": 0,
+        "service_pct": 42.5,
+        "station_on": 1388,
+        "verified_correct": 2672,
+        "visits": 3185,
+        "volume": 2563,
+        "volume_per_shift": 80.09375
+      },
+      "l80_p25_private": {
+        "closed": 2406,
+        "closed_on": 1092,
+        "collisions": 0,
+        "correct_plan": 2445,
+        "dispatched": 3191,
+        "distance_cm": 29447939,
+        "due": 3200,
+        "gain_pointwise_pp": [
+          -1.40625,
+          -2.65625,
+          -0.21875
+        ],
+        "on": 1314,
+        "retries": 0,
+        "service_pct": 41.0625,
+        "station_on": 1338,
+        "verified_correct": 2432,
+        "visits": 3180,
+        "volume": 2524,
+        "volume_per_shift": 78.875
+      }
+    }
+  },
+  "transitions": {
+    "20": {
+      "corrected": {
+        "gains": 157,
+        "losses": 16,
+        "orders": 468,
+        "ties": 295
+      },
+      "reversed": {
+        "gains": 4,
+        "losses": 17,
+        "orders": 75,
+        "ties": 54
+      },
+      "unchanged": {
+        "gains": 67,
+        "losses": 54,
+        "orders": 737,
+        "ties": 616
+      }
+    },
+    "50": {
+      "corrected": {
+        "gains": 444,
+        "losses": 110,
+        "orders": 1319,
+        "ties": 765
+      },
+      "reversed": {
+        "gains": 8,
+        "losses": 60,
+        "orders": 147,
+        "ties": 79
+      },
+      "unchanged": {
+        "gains": 250,
+        "losses": 317,
+        "orders": 1734,
+        "ties": 1167
+      }
+    }
+  }
+}

@@ -1,8 +1,16 @@
 # When do private peer reports help warehouse robots meet delivery deadlines?
 
-[Interactive warehouse replay and project page](https://smfatima3.github.io/Multi-Robot-coordination/) · [All experiment results](outputs/rss_paper_notes/README.md) · [Industry questions and uses](outputs/rss_paper_notes/04_industry_questions_and_use.md) · [Video](docs/assets/warehouse-shift.mp4)
+[Interactive warehouse replay and project page](https://smfatima3.github.io/Multi-Robot-coordination/) · [Original experiment results](outputs/rss_paper_notes/README.md) · [Industry questions and uses](outputs/rss_paper_notes/04_industry_questions_and_use.md) · [Video](docs/assets/warehouse-shift.mp4)
 
 We test when a peer's private rack report changes the receiving robot's choice, whether the requested shelf reaches a picking station by its deadline, and what the other robots complete during the same shift. All reported fleet outcomes come from simulation.
+
+## New fleet experiments
+
+[Replay the 20- and 50-robot simulations](https://smfatima3.github.io/Multi-Robot-coordination/#fleet) · [E9 revised through E11, data and reproduction](work/rss_extension/README.md) · [Route-based sensing pilot and benchmark checks](work/rss_extension/paths.md)
+
+In adapted RAWSim-O, private access improved on-time station service by 8.87 percentage points [7.11, 10.70] with weak local cues and complete peer coverage, giving each fleet equal weight. The warehouse system reserves the true pod and the peer observations are synthetic. Changing transmission timing showed no consistent advantage in RWARE. A separate observer could often identify the requested rack from public motion. The new simulations measure item service at the station.
+
+## Original four-robot and controlled experiments
 
 | Question | Finding |
 |---|---|

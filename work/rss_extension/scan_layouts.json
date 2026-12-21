@@ -1,0 +1,38 @@
+{
+  "commit": "f04d860374ab636ddd6199c5643e3b78b5f5505b",
+  "base": "https://raw.githubusercontent.com/juknierim/Lay2Graph-MAPD-Framework/f04d860374ab636ddd6199c5643e3b78b5f5505b/ScenarioEvaluationServices/scenario_evaluation/evaluation_mapd/",
+  "cases": [
+    {
+      "layout": "Warehouse_35x21",
+      "nodes": 2540,
+      "orders": 200,
+      "robots": 20,
+      "starts_on_graph": 20,
+      "unique_release_times": 200,
+      "slack_seconds": [
+        86400.0
+      ],
+      "files": {
+        "lif_files/LIF_warehouse_35x21_dist_0.5_grid.json": "52720111b60d6e609b500efc496760d8204f3338d107ca44857537213a77fa8d",
+        "system_state_files/system_state_file_warehouse_35x21_grid_0.5_20_amr.json": "edf67d48605671b79348591cc80e800b3fc4b08732c1988bd39c9f3ad7864d90",
+        "order_files/orders_scenario_warehouse_35x21_grid_0.5_200_seed_1_fq_1.json": "98b3bccf8c1f316054de68e737dac3201f0264b8faa52d196843dbab9c95430c"
+      }
+    },
+    {
+      "layout": "Warehouse_35x21_with_bottlenecks",
+      "nodes": 1640,
+      "orders": 200,
+      "robots": 20,
+      "starts_on_graph": 20,
+      "unique_release_times": 200,
+      "slack_seconds": [
+        86400.0
+      ],
+      "files": {
+        "lif_files/LIF_warehouse_35x21_own1_dist_0.5_grid.json": "865d8f8ecfbcaef827a5ca531f7586d6fb0622865fb773a9dd324d14120ea08a",
+        "system_state_files/system_state_file_warehouse_35x21_own1_grid_0.5_20_amr.json": "188b77977b4851f5f83c0c5057d1f77a0cce0dca54015e276ee4732267589f0e",
+        "order_files/orders_scenario_warehouse_35x21_own1_grid_0.5_200_seed_11_fq_1.json": "5bd9fcecddb620761c780dfe0c0fe86c50ee3c561c939d8b8051a5d8b746ba0d"
+      }
+    }
+  ]
+}
