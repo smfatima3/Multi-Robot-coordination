@@ -1,0 +1,80 @@
+{
+  "native": {
+    "checks": {
+      "affected_starts": 49,
+      "paired_starts": 224,
+      "local": 1256,
+      "M": 1102,
+      "D": 1093,
+      "P": 1111,
+      "L": 1085,
+      "right_other_scan": 432,
+      "reversed": 52,
+      "right_opposite_scan": 9,
+      "wrong_other_scan": 29,
+      "corrected": 5,
+      "wrong_opposite_scan": 2
+    },
+    "age": {
+      "over_30s_admitted": 254,
+      "over_30s_own_right": 227,
+      "over_30s_packet_right": 199,
+      "at_most_30s_admitted": 126,
+      "at_most_30s_own_right": 126,
+      "at_most_30s_packet_right": 107
+    },
+    "original_transitions": {
+      "same_0": 1094,
+      "same_-1": 49,
+      "same_1": 56,
+      "disputed_0": 39,
+      "disputed_-1": 17,
+      "disputed_1": 1
+    },
+    "local_endpoint_totals": {
+      "M_arrived": 1111,
+      "M_item_service": 1102,
+      "M_closed": 980,
+      "D_arrived": 1100,
+      "D_item_service": 1093,
+      "D_closed": 987,
+      "P_arrived": 1119,
+      "P_item_service": 1111,
+      "P_closed": 1003,
+      "L_arrived": 1096,
+      "L_item_service": 1085,
+      "L_closed": 970
+    }
+  },
+  "graph": {
+    "checks": {
+      "affected_starts": 41,
+      "paired_starts": 512,
+      "local": 591,
+      "M": 380,
+      "D": 366,
+      "P": 374,
+      "L": 372,
+      "right_other_scan": 176,
+      "reversed": 30,
+      "wrong_opposite_scan": 18,
+      "corrected": 15,
+      "right_opposite_scan": 12,
+      "wrong_other_scan": 11
+    },
+    "age": {
+      "at_most_30s_admitted": 192,
+      "at_most_30s_own_right": 166,
+      "at_most_30s_packet_right": 151
+    },
+    "original_transitions": {
+      "same_0": 519,
+      "disputed_-1": 13,
+      "same_-1": 17,
+      "disputed_1": 6,
+      "disputed_0": 26,
+      "same_1": 10
+    },
+    "local_endpoint_totals": {}
+  }
+}

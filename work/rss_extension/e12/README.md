@@ -12,6 +12,10 @@ Only 472 local-read orders also had a matched peer opportunity. For those orders
 
 ![Deadline effects and simultaneous intervals in both simulation studies](effects.svg)
 
+### Why local observations were overridden
+
+The [follow-up audit and counterfactual replays](override_audit/README.md) found 57 conflicts between a local scan and an eligible private packet, including 52 that displaced a correct local choice. Giving the local scan priority produced 17 additional timely station services and 15 additional timely sink arrivals in the two studies. These exploratory comparisons use the same starts. The original equivalence test remains inconclusive.
+
 ### Question
 
 Can a receiver anticipate the deadline benefit of a report from its own information and the sender’s past route? The primary study uses adapted RAWSim-O v1.0.14. It tests **station item service within 120 seconds**. An external sensitivity analysis uses public Lay2Graph-MAPD inputs, another controller and **arrival at a sink within 55 seconds**. The clocks, observation processes and endpoints differ. The results are reported separately.
