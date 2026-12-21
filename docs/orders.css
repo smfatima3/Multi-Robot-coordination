@@ -1,0 +1,20 @@
+#trajectory {scroll-margin-top:12px}
+#trajectory .console {padding:clamp(14px,2.2vw,30px)}
+#trajectory select {background:#24444e;color:#fff;border:1px solid #58767d;border-radius:5px;padding:7px;font:inherit}
+#trajectory .trace-grid {display:grid;grid-template-columns:1.36fr 1fr;gap:26px;margin-top:17px}
+#t-map {width:100%;display:block;border-radius:6px}
+#trajectory .key {font-size:.84rem;color:#c5d9d8;margin:9px 0}
+#trajectory .trace-grid p {line-height:1.46;margin:8px 0;font-size:.94rem}
+#trajectory .trace-grid h3 {font:normal clamp(1.55rem,2.2vw,2rem)/1.15 Georgia,serif;letter-spacing:-.025em;margin:6px 0 15px}
+#trajectory .pair {border-top:1px solid #41616a;margin-top:16px;padding-top:7px}
+#trajectory .masked {color:#b5c9ff}#trajectory .priv {color:#7aefb2}
+#trajectory .timebar {font-variant-numeric:tabular-nums;gap:12px}
+#t-seek {accent-color:#91f6d3;flex:1;min-width:100px}
+#t-play {min-width:83px}
+#t-time {min-width:88px}
+#t-caption {font-size:.85rem;color:#c5d9d8}
+#trajectory .results-chart {margin:24px 0 16px}
+#trajectory .results-chart strong {color:#105547}
+#trajectory .results-chart p {font-size:1rem}
+@media(max-width:830px){#trajectory .trace-grid {grid-template-columns:1fr;gap:12px}}
+@media(max-width:520px){#t-seek{flex-basis:100%}}

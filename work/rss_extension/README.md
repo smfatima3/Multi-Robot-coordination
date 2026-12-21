@@ -10,7 +10,7 @@ We ran **2,240 new CPU simulations across 128 matched starts**. The two experime
 | E10 · When do private reports improve service? | With chance-level local information and full peer coverage, private access gained 8.87 points [7.11, 10.70] over masking. Raising peer coverage from 25% to 100% increased the gain 4.86 points more [2.40, 7.48] for a weak cue than for an 80%-reliable cue. | [Design](raw/design.md) · [All arms](raw/e10.md) · [Validation](raw/validation.json) · [Data](raw/paired.jsonl.gz) |
 | E11 · What can a motion observer infer? | Given two candidate addresses and the carrier’s identity, a 100-second path identified the requested rack with 94.36% accuracy under private operation and 83.90% under masking. A single private packet yielded 82.63%. The paired motion advantage over the packet was 11.73 points [10.05, 13.45]. | [Observer and results](raw/e11.md) · [Independent calculation](raw/check_observer.py) |
 
-**Separate development work.** The [trajectory pilot and benchmark audit](paths.md) check whether robot routes create an opportunity to see a rack. No new-layout deadline effect has been estimated.
+**Follow-up study.** The [trajectory pilot and benchmark audit](paths.md) led to the [E12 test on new warehouse layouts](e12/README.md). Across two new RAWSim-O layouts the private-minus-masked effect on timely service was +6.63 points [+4.01, +9.26] with a peer opportunity and no local read, and −0.73 points [−2.77, +1.30] with a local read. These are simultaneous 95% intervals. The local interval extends below −2 points, so a negligible effect remains unconfirmed. The study above covers E9R through E11 only.
 
 ## How to interpret the experiments
 

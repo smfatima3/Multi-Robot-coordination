@@ -1,0 +1,552 @@
+{
+  "archive_sha256": "d1fb7861f8b30f93c066a3b1e640a5ee1b5eab745321ba92f6ba34a5b7e5b096",
+  "protocol": "c67eefb22fb8b6c0c33a57d0c8dcc673d6b8bae6c19ed33f80b2de8f77d6b772",
+  "paired_starts": 224,
+  "distinct_shifts": 1208,
+  "layouts": {
+    "1": {
+      "cells": {
+        "peer": {
+          "orders": 639,
+          "starts": 112,
+          "gains": 70,
+          "losses": 41,
+          "peer_opportunities": 639,
+          "on_time": {
+            "masked": 528,
+            "route": 557,
+            "clean": 577,
+            "fixed": 526,
+            "recent": 556,
+            "stale": 534,
+            "perfect": 590,
+            "accept": 552
+          },
+          "served": {
+            "masked": 629,
+            "route": 632,
+            "clean": 634,
+            "fixed": 626,
+            "recent": 631,
+            "stale": 631,
+            "perfect": 637,
+            "accept": 635
+          },
+          "right_choice": {
+            "masked": 393,
+            "route": 508,
+            "clean": 593,
+            "fixed": 400,
+            "recent": 498,
+            "stale": 393,
+            "perfect": 639,
+            "accept": 508
+          }
+        },
+        "local": {
+          "orders": 617,
+          "starts": 112,
+          "gains": 26,
+          "losses": 34,
+          "peer_opportunities": 238,
+          "on_time": {
+            "masked": 565,
+            "route": 557,
+            "clean": 565,
+            "fixed": 567,
+            "recent": 557,
+            "stale": 501,
+            "perfect": 567,
+            "accept": 543
+          },
+          "served": {
+            "masked": 614,
+            "route": 613,
+            "clean": 613,
+            "fixed": 614,
+            "recent": 613,
+            "stale": 610,
+            "perfect": 615,
+            "accept": 609
+          },
+          "right_choice": {
+            "masked": 581,
+            "route": 558,
+            "clean": 579,
+            "fixed": 580,
+            "recent": 561,
+            "stale": 349,
+            "perfect": 617,
+            "accept": 514
+          }
+        },
+        "none": {
+          "orders": 984,
+          "starts": 112,
+          "gains": 69,
+          "losses": 74,
+          "peer_opportunities": 0,
+          "on_time": {
+            "masked": 777,
+            "route": 772,
+            "clean": 785,
+            "fixed": 779,
+            "recent": 777,
+            "stale": 761,
+            "perfect": 865,
+            "accept": 752
+          },
+          "served": {
+            "masked": 962,
+            "route": 973,
+            "clean": 968,
+            "fixed": 962,
+            "recent": 973,
+            "stale": 962,
+            "perfect": 980,
+            "accept": 965
+          },
+          "right_choice": {
+            "masked": 583,
+            "route": 583,
+            "clean": 583,
+            "fixed": 584,
+            "recent": 583,
+            "stale": 583,
+            "perfect": 984,
+            "accept": 559
+          }
+        },
+        "both": {
+          "orders": 238,
+          "starts": 98,
+          "gains": 10,
+          "losses": 16,
+          "peer_opportunities": 238,
+          "on_time": {
+            "masked": 219,
+            "route": 213,
+            "clean": 221,
+            "fixed": 219,
+            "recent": 213,
+            "stale": 191,
+            "perfect": 219,
+            "accept": 210
+          },
+          "served": {
+            "masked": 237,
+            "route": 237,
+            "clean": 237,
+            "fixed": 237,
+            "recent": 237,
+            "stale": 235,
+            "perfect": 237,
+            "accept": 237
+          },
+          "right_choice": {
+            "masked": 222,
+            "route": 199,
+            "clean": 220,
+            "fixed": 221,
+            "recent": 202,
+            "stale": 131,
+            "perfect": 238,
+            "accept": 199
+          }
+        },
+        "all": {
+          "orders": 2240,
+          "starts": 112,
+          "gains": 165,
+          "losses": 149,
+          "peer_opportunities": 877,
+          "on_time": {
+            "masked": 1870,
+            "route": 1886,
+            "clean": 1927,
+            "fixed": 1872,
+            "recent": 1890,
+            "stale": 1796,
+            "perfect": 2022,
+            "accept": 1847
+          },
+          "served": {
+            "masked": 2205,
+            "route": 2218,
+            "clean": 2215,
+            "fixed": 2202,
+            "recent": 2217,
+            "stale": 2203,
+            "perfect": 2232,
+            "accept": 2209
+          },
+          "right_choice": {
+            "masked": 1557,
+            "route": 1649,
+            "clean": 1755,
+            "fixed": 1564,
+            "recent": 1642,
+            "stale": 1325,
+            "perfect": 2240,
+            "accept": 1581
+          }
+        }
+      },
+      "pointwise": {
+        "peer": [
+          4.538341158059468,
+          1.7350157728706626,
+          7.413016555548661
+        ],
+        "local": [
+          -1.2965964343598055,
+          -3.51683878106127,
+          0.8375209380234506
+        ],
+        "interaction": [
+          5.834937592419273,
+          2.0422054648798835,
+          9.763879486677753
+        ],
+        "volume": [
+          0.005803571428571429,
+          0.0008928571428571428,
+          0.010714285714285718
+        ],
+        "all": [
+          0.7142857142857144,
+          -0.5357142857142857,
+          1.964285714285714
+        ],
+        "route_minus_fixed": [
+          0.625,
+          -0.5803571428571431,
+          1.830357142857143
+        ],
+        "route_minus_recent": [
+          -0.17857142857142858,
+          -0.625,
+          0.22321428571428573
+        ],
+        "clean_minus_masked": [
+          2.5446428571428554,
+          1.3392857142857149,
+          3.7946428571428563
+        ],
+        "no_contact": [
+          -0.508130081300813,
+          -2.6522593320235757,
+          1.5640273704789833
+        ],
+        "both_contact": [
+          -2.5210084033613445,
+          -6.6115702479338845,
+          1.4853332348160029
+        ]
+      }
+    },
+    "2": {
+      "cells": {
+        "peer": {
+          "orders": 607,
+          "starts": 112,
+          "gains": 82,
+          "losses": 29,
+          "peer_opportunities": 607,
+          "on_time": {
+            "masked": 446,
+            "route": 499,
+            "clean": 512,
+            "fixed": 450,
+            "recent": 493,
+            "stale": 458,
+            "perfect": 524,
+            "accept": 492
+          },
+          "served": {
+            "masked": 592,
+            "route": 596,
+            "clean": 600,
+            "fixed": 591,
+            "recent": 597,
+            "stale": 598,
+            "perfect": 603,
+            "accept": 591
+          },
+          "right_choice": {
+            "masked": 374,
+            "route": 482,
+            "clean": 541,
+            "fixed": 387,
+            "recent": 485,
+            "stale": 374,
+            "perfect": 607,
+            "accept": 482
+          }
+        },
+        "local": {
+          "orders": 639,
+          "starts": 112,
+          "gains": 31,
+          "losses": 32,
+          "peer_opportunities": 234,
+          "on_time": {
+            "masked": 537,
+            "route": 536,
+            "clean": 539,
+            "fixed": 543,
+            "recent": 537,
+            "stale": 470,
+            "perfect": 558,
+            "accept": 514
+          },
+          "served": {
+            "masked": 630,
+            "route": 626,
+            "clean": 633,
+            "fixed": 630,
+            "recent": 628,
+            "stale": 621,
+            "perfect": 635,
+            "accept": 629
+          },
+          "right_choice": {
+            "masked": 603,
+            "route": 579,
+            "clean": 598,
+            "fixed": 603,
+            "recent": 579,
+            "stale": 394,
+            "perfect": 639,
+            "accept": 536
+          }
+        },
+        "none": {
+          "orders": 994,
+          "starts": 112,
+          "gains": 59,
+          "losses": 64,
+          "peer_opportunities": 0,
+          "on_time": {
+            "masked": 711,
+            "route": 706,
+            "clean": 705,
+            "fixed": 707,
+            "recent": 709,
+            "stale": 712,
+            "perfect": 830,
+            "accept": 702
+          },
+          "served": {
+            "masked": 954,
+            "route": 963,
+            "clean": 967,
+            "fixed": 958,
+            "recent": 964,
+            "stale": 958,
+            "perfect": 988,
+            "accept": 965
+          },
+          "right_choice": {
+            "masked": 574,
+            "route": 574,
+            "clean": 574,
+            "fixed": 574,
+            "recent": 575,
+            "stale": 574,
+            "perfect": 994,
+            "accept": 571
+          }
+        },
+        "both": {
+          "orders": 234,
+          "starts": 97,
+          "gains": 11,
+          "losses": 18,
+          "peer_opportunities": 234,
+          "on_time": {
+            "masked": 197,
+            "route": 190,
+            "clean": 198,
+            "fixed": 200,
+            "recent": 192,
+            "stale": 171,
+            "perfect": 210,
+            "accept": 190
+          },
+          "served": {
+            "masked": 229,
+            "route": 228,
+            "clean": 229,
+            "fixed": 229,
+            "recent": 229,
+            "stale": 222,
+            "perfect": 233,
+            "accept": 232
+          },
+          "right_choice": {
+            "masked": 219,
+            "route": 195,
+            "clean": 214,
+            "fixed": 220,
+            "recent": 196,
+            "stale": 151,
+            "perfect": 234,
+            "accept": 195
+          }
+        },
+        "all": {
+          "orders": 2240,
+          "starts": 112,
+          "gains": 172,
+          "losses": 125,
+          "peer_opportunities": 841,
+          "on_time": {
+            "masked": 1694,
+            "route": 1741,
+            "clean": 1756,
+            "fixed": 1700,
+            "recent": 1739,
+            "stale": 1640,
+            "perfect": 1912,
+            "accept": 1708
+          },
+          "served": {
+            "masked": 2176,
+            "route": 2185,
+            "clean": 2200,
+            "fixed": 2179,
+            "recent": 2189,
+            "stale": 2177,
+            "perfect": 2226,
+            "accept": 2185
+          },
+          "right_choice": {
+            "masked": 1551,
+            "route": 1635,
+            "clean": 1713,
+            "fixed": 1564,
+            "recent": 1639,
+            "stale": 1342,
+            "perfect": 2240,
+            "accept": 1589
+          }
+        }
+      },
+      "pointwise": {
+        "peer": [
+          8.731466227347612,
+          5.7045886802352275,
+          11.803306333453126
+        ],
+        "local": [
+          -0.1564945226917058,
+          -2.443083903614938,
+          2.121212121212121
+        ],
+        "interaction": [
+          8.887960750039317,
+          4.875654347753163,
+          12.954622554225061
+        ],
+        "volume": [
+          0.0040178571428571425,
+          -0.004464285714285714,
+          0.0125
+        ],
+        "all": [
+          2.0982142857142856,
+          0.8482142857142859,
+          3.348214285714287
+        ],
+        "route_minus_fixed": [
+          1.8303571428571435,
+          0.5357142857142861,
+          3.125000000000001
+        ],
+        "route_minus_recent": [
+          0.08928571428571429,
+          -0.4017857142857143,
+          0.580357142857143
+        ],
+        "clean_minus_masked": [
+          2.7678571428571423,
+          1.4732142857142858,
+          4.107142857142857
+        ],
+        "no_contact": [
+          -0.5030181086519114,
+          -2.33739837398374,
+          1.3333675564681695
+        ],
+        "both_contact": [
+          -2.9914529914529915,
+          -7.203389830508475,
+          1.1364716557206958
+        ]
+      }
+    }
+  },
+  "simultaneous": {
+    "peer": [
+      6.63490369270354,
+      4.0102168362261486,
+      9.258249475604323
+    ],
+    "local": [
+      -0.7265454785257557,
+      -2.771892508721164,
+      1.302936279750606
+    ],
+    "interaction": [
+      7.361449171229295,
+      3.887665566518328,
+      10.934485518480159
+    ],
+    "volume": [
+      0.004910714285714286,
+      -0.0013392857142857154,
+      0.011160714285714288
+    ]
+  },
+  "pointwise": {
+    "all": [
+      1.40625,
+      0.5133928571428574,
+      2.2991071428571423
+    ],
+    "route_minus_fixed": [
+      1.2276785714285716,
+      0.3348214285714285,
+      2.120535714285714
+    ],
+    "route_minus_recent": [
+      -0.044642857142857144,
+      -0.3794642857142857,
+      0.2901785714285714
+    ],
+    "clean_minus_masked": [
+      2.656249999999999,
+      1.7633928571428577,
+      3.5491071428571423
+    ],
+    "no_contact": [
+      -0.5055740949763623,
+      -1.9289477959657708,
+      0.9219154361178415
+    ],
+    "both_contact": [
+      -2.756230697407168,
+      -5.6655973208739265,
+      0.06358321445173373
+    ]
+  },
+  "criteria": {
+    "peer": true,
+    "local": false,
+    "interaction": true,
+    "volume": true,
+    "support": true
+  },
+  "success": false
+}

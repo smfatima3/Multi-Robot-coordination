@@ -1,0 +1,408 @@
+{
+  "archive_sha256": "f0bfc532daa6c18b51c78a49e0f2e190ae636bb80142ed368774827e50527588",
+  "protocol": "2ab3cfe3dfb7edbf8d322f2931bef383640327cb0011f337d538973dbb72032e",
+  "distinct_policy_rollouts": 2683,
+  "layouts": {
+    "0": {
+      "groups": {
+        "peer": {
+          "orders": 2822,
+          "starts": 256,
+          "gains": 396,
+          "losses": 179,
+          "timely": {
+            "masked": 1664,
+            "private": 1881,
+            "clean": 2004,
+            "fixed": 1686,
+            "recency": 1872,
+            "record": 1663,
+            "oracle": 2123,
+            "accept": 1878
+          },
+          "peer_exposure": 2822
+        },
+        "local": {
+          "orders": 303,
+          "starts": 188,
+          "gains": 6,
+          "losses": 18,
+          "timely": {
+            "masked": 258,
+            "private": 246,
+            "clean": 254,
+            "fixed": 257,
+            "recency": 246,
+            "record": 231,
+            "oracle": 270,
+            "accept": 241
+          },
+          "peer_exposure": 124
+        },
+        "none": {
+          "orders": 1995,
+          "starts": 256,
+          "gains": 53,
+          "losses": 65,
+          "timely": {
+            "masked": 1217,
+            "private": 1205,
+            "clean": 1216,
+            "fixed": 1220,
+            "recency": 1204,
+            "record": 1217,
+            "oracle": 1523,
+            "accept": 1167
+          },
+          "peer_exposure": 0
+        }
+      },
+      "arms": {
+        "masked": {
+          "timely": 3139,
+          "served": 4921,
+          "first_correct": 3231,
+          "motion60": 74.423828125,
+          "packet": null,
+          "mean_wait_to_service_or_horizon": 1.5228515625,
+          "mean_recovery_m": 7.8146484375
+        },
+        "private": {
+          "timely": 3332,
+          "served": 4962,
+          "first_correct": 3723,
+          "motion60": 78.984375,
+          "packet": 65.15625,
+          "mean_wait_to_service_or_horizon": 1.4306640625,
+          "mean_recovery_m": 5.6693359375
+        },
+        "clean": {
+          "timely": 3474,
+          "served": 4971,
+          "first_correct": 4036,
+          "motion60": 82.24609375,
+          "packet": 72.041015625,
+          "mean_wait_to_service_or_horizon": 1.4421875,
+          "mean_recovery_m": 4.3802734375
+        },
+        "fixed": {
+          "timely": 3163,
+          "served": 4919,
+          "first_correct": 3285,
+          "motion60": 75.15625,
+          "packet": 51.767578125,
+          "mean_wait_to_service_or_horizon": 1.52578125,
+          "mean_recovery_m": 7.558984375
+        },
+        "recency": {
+          "timely": 3322,
+          "served": 4955,
+          "first_correct": 3716,
+          "motion60": 78.80859375,
+          "packet": 64.765625,
+          "mean_wait_to_service_or_horizon": 1.4369140625,
+          "mean_recovery_m": 5.696875
+        },
+        "record": {
+          "timely": 3111,
+          "served": 4912,
+          "first_correct": 3141,
+          "motion60": 74.0625,
+          "packet": null,
+          "mean_wait_to_service_or_horizon": 1.5359375,
+          "mean_recovery_m": 8.1623046875
+        },
+        "oracle": {
+          "timely": 3916,
+          "served": 5047,
+          "first_correct": 5120,
+          "motion60": 92.998046875,
+          "packet": null,
+          "mean_wait_to_service_or_horizon": 1.1765625,
+          "mean_recovery_m": 0.0
+        },
+        "accept": {
+          "timely": 3286,
+          "served": 4954,
+          "first_correct": 3661,
+          "motion60": 78.5546875,
+          "packet": 65.15625,
+          "mean_wait_to_service_or_horizon": 1.45859375,
+          "mean_recovery_m": 5.93515625
+        }
+      },
+      "pointwise": {
+        "peer": [
+          7.689581856839121,
+          5.941952528085662,
+          9.433962264150944
+        ],
+        "local": [
+          -3.9603960396039604,
+          -7.26643598615917,
+          -0.8954557569296434
+        ],
+        "interaction": [
+          11.649977896443081,
+          8.03442657910954,
+          15.411690943631887
+        ],
+        "volume": [
+          0.008007812500000001,
+          0.0031250000000000006,
+          0.012890625
+        ],
+        "all": [
+          3.7695312499999996,
+          2.734375,
+          4.8046875
+        ],
+        "private_minus_fixed": [
+          3.300781249999999,
+          2.28515625,
+          4.31640625
+        ],
+        "private_minus_recency": [
+          0.19531249999999997,
+          -0.17578125000000003,
+          0.5859375000000001
+        ],
+        "clean_minus_masked": [
+          6.542968749999998,
+          5.468749999999998,
+          7.656249999999999
+        ],
+        "none": [
+          -0.6015037593984962,
+          -1.6624685138539044,
+          0.44888901062371434
+        ]
+      }
+    },
+    "1": {
+      "groups": {
+        "peer": {
+          "orders": 2298,
+          "starts": 256,
+          "gains": 161,
+          "losses": 97,
+          "timely": {
+            "masked": 565,
+            "private": 629,
+            "clean": 688,
+            "fixed": 567,
+            "recency": 633,
+            "record": 557,
+            "oracle": 728,
+            "accept": 629
+          },
+          "peer_exposure": 2298
+        },
+        "local": {
+          "orders": 288,
+          "starts": 186,
+          "gains": 10,
+          "losses": 12,
+          "timely": {
+            "masked": 122,
+            "private": 120,
+            "clean": 122,
+            "fixed": 124,
+            "recency": 118,
+            "record": 92,
+            "oracle": 128,
+            "accept": 115
+          },
+          "peer_exposure": 93
+        },
+        "none": {
+          "orders": 2534,
+          "starts": 256,
+          "gains": 52,
+          "losses": 57,
+          "timely": {
+            "masked": 589,
+            "private": 584,
+            "clean": 594,
+            "fixed": 586,
+            "recency": 581,
+            "record": 594,
+            "oracle": 780,
+            "accept": 573
+          },
+          "peer_exposure": 0
+        }
+      },
+      "arms": {
+        "masked": {
+          "timely": 1276,
+          "served": 2829,
+          "first_correct": 3257,
+          "motion60": 64.1015625,
+          "packet": null,
+          "mean_wait_to_service_or_horizon": 4.4369140625,
+          "mean_recovery_m": 10.1134765625
+        },
+        "private": {
+          "timely": 1333,
+          "served": 2930,
+          "first_correct": 3617,
+          "motion60": 67.783203125,
+          "packet": 62.5,
+          "mean_wait_to_service_or_horizon": 4.3533203125,
+          "mean_recovery_m": 8.1458984375
+        },
+        "clean": {
+          "timely": 1404,
+          "served": 2967,
+          "first_correct": 3885,
+          "motion60": 70.087890625,
+          "packet": 68.2421875,
+          "mean_wait_to_service_or_horizon": 4.2966796875,
+          "mean_recovery_m": 6.6826171875
+        },
+        "fixed": {
+          "timely": 1277,
+          "served": 2853,
+          "first_correct": 3301,
+          "motion60": 64.43359375,
+          "packet": 51.38671875000001,
+          "mean_wait_to_service_or_horizon": 4.451953125,
+          "mean_recovery_m": 9.826953125
+        },
+        "recency": {
+          "timely": 1332,
+          "served": 2939,
+          "first_correct": 3612,
+          "motion60": 67.75390625,
+          "packet": 62.32421875000001,
+          "mean_wait_to_service_or_horizon": 4.3525390625,
+          "mean_recovery_m": 8.202734375
+        },
+        "record": {
+          "timely": 1243,
+          "served": 2781,
+          "first_correct": 3179,
+          "motion60": 63.41796875,
+          "packet": null,
+          "mean_wait_to_service_or_horizon": 4.4505859375,
+          "mean_recovery_m": 10.5453125
+        },
+        "oracle": {
+          "timely": 1636,
+          "served": 3327,
+          "first_correct": 5120,
+          "motion60": 81.328125,
+          "packet": null,
+          "mean_wait_to_service_or_horizon": 4.1421875,
+          "mean_recovery_m": 0.0
+        },
+        "accept": {
+          "timely": 1317,
+          "served": 2899,
+          "first_correct": 3534,
+          "motion60": 67.265625,
+          "packet": 62.5,
+          "mean_wait_to_service_or_horizon": 4.4193359375,
+          "mean_recovery_m": 8.436328125
+        }
+      },
+      "pointwise": {
+        "peer": [
+          2.78503046127067,
+          1.3826478307429138,
+          4.186695051470756
+        ],
+        "local": [
+          -0.6944444444444444,
+          -3.832752613240418,
+          2.5106483850576278
+        ],
+        "interaction": [
+          3.479474905715114,
+          -0.1251640306820629,
+          7.027092440902074
+        ],
+        "volume": [
+          0.019726562499999992,
+          0.005078125000000003,
+          0.0341796875
+        ],
+        "all": [
+          1.1132812499999998,
+          0.33203124999999994,
+          1.8945312500000002
+        ],
+        "private_minus_fixed": [
+          1.09375,
+          0.2929687500000001,
+          1.8945312499999998
+        ],
+        "private_minus_recency": [
+          0.01953125000000001,
+          -0.25390625,
+          0.29296875
+        ],
+        "clean_minus_masked": [
+          2.5000000000000004,
+          1.6601562499999996,
+          3.3789062499999996
+        ],
+        "none": [
+          -0.19731649565903708,
+          -1.014446106439352,
+          0.5995263764997594
+        ]
+      }
+    }
+  },
+  "simultaneous": {
+    "peer": [
+      5.237306159054896,
+      3.820669150321232,
+      6.6592910018129885
+    ],
+    "local": [
+      -2.3274202420242025,
+      -5.238837620514648,
+      0.5662241249007575
+    ],
+    "interaction": [
+      7.564726401079097,
+      4.240529488555415,
+      10.873103635448755
+    ],
+    "volume": [
+      0.013867187499999996,
+      0.004199218749999999,
+      0.023438110351562718
+    ]
+  },
+  "pointwise": {
+    "all": [
+      2.4414062499999996,
+      1.787109375,
+      3.0859375
+    ],
+    "private_minus_fixed": [
+      2.1972656249999996,
+      1.54296875,
+      2.841796875
+    ],
+    "private_minus_recency": [
+      0.10742187499999999,
+      -0.126953125,
+      0.35156249999999994
+    ],
+    "clean_minus_masked": [
+      4.521484374999999,
+      3.818359375,
+      5.224609374999999
+    ],
+    "none": [
+      -0.39941012752876665,
+      -1.0782148023554772,
+      0.2565892714382816
+    ]
+  }
+}

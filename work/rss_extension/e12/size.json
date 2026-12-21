@@ -1,0 +1,17 @@
+{
+  "development_sha256": "1c803ec8ffcd22576997d322072ce8e1efb644c3692c4d6c79869d4c7aef5ff3",
+  "starts": 18,
+  "variables": {
+    "peer": {
+      "count": 116,
+      "variance": 0.012830795597756012,
+      "starts_for_2pp": 200.11334273529033
+    },
+    "local": {
+      "count": 104,
+      "variance": 0.0051181571898743046,
+      "starts_for_2pp": 79.82447667466016
+    }
+  },
+  "per_layout": 112
+}

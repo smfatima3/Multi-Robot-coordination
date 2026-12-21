@@ -4,6 +4,12 @@
 
 We test when a peer's private rack report changes the receiving robot's choice, whether the requested shelf reaches a picking station by its deadline, and what the other robots complete during the same shift. All reported fleet outcomes come from simulation.
 
+## Can a past route predict the value of sharing?
+
+[Explore a matched order](https://smfatima3.github.io/Multi-Robot-coordination/#trajectory) · [E12 results](work/rss_extension/e12/tables.md) · [Protocol, code and data](work/rss_extension/e12/README.md) · [External comparison](work/rss_extension/e12/graph/README.md)
+
+Across two new RAWSim-O layouts the private-minus-masked effect on timely service was +6.63 points [+4.01, +9.26] with a peer opportunity and no local read, and −0.73 points [−2.77, +1.30] with a local read. These are simultaneous 95% intervals. The local interval extends below −2 points, so a negligible effect remains unconfirmed. The separate Lay2Graph-MAPD adaptation showed an all-order benefit of 2.44 percentage points across 10,240 requests. Both are simulations using analytical visibility models.
+
 ## New fleet experiments
 
 [Replay the 20- and 50-robot simulations](https://smfatima3.github.io/Multi-Robot-coordination/#fleet) · [E9 revised through E11, data and reproduction](work/rss_extension/README.md) · [Route-based sensing pilot and benchmark checks](work/rss_extension/paths.md)

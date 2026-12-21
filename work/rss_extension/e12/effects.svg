@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 495" width="1080" height="495" role="img" aria-labelledby="title desc">
+<title id="title">Deadline effects of private reports by information state</title>
+<desc id="desc">Peer opportunity benefits were positive on both simulators. Neither local interval fit within the two-point margin.</desc>
+<rect width="1080" height="495" fill="white"/>
+<text x="24" y="36" text-anchor="start" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#19353d">On-time service with private reports versus masking</text>
+<text x="24" y="67" text-anchor="start" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#19353d">Percentage-point effects with simultaneous 95% intervals within each study</text>
+<text x="24" y="106" text-anchor="start" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#19353d">Information at release</text>
+<text x="815" y="106" text-anchor="start" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#19353d">Estimate [95% interval]</text>
+<rect x="380" y="217" width="124" height="79" fill="#e4f3ee"/>
+<line x1="256" y1="121" x2="256" y2="399" stroke="#dbe3e5" stroke-width="1"/>
+<text x="256" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#19353d">−6</text>
+<line x1="318" y1="121" x2="318" y2="399" stroke="#dbe3e5" stroke-width="1"/>
+<text x="318" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#19353d">−4</text>
+<line x1="380" y1="121" x2="380" y2="399" stroke="#dbe3e5" stroke-width="1"/>
+<text x="380" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#19353d">−2</text>
+<line x1="442" y1="121" x2="442" y2="399" stroke="#53686c" stroke-width="2"/>
+<text x="442" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#19353d">0</text>
+<line x1="504" y1="121" x2="504" y2="399" stroke="#dbe3e5" stroke-width="1"/>
+<text x="504" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#19353d">2</text>
+<line x1="566" y1="121" x2="566" y2="399" stroke="#dbe3e5" stroke-width="1"/>
+<text x="566" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#19353d">4</text>
+<line x1="628" y1="121" x2="628" y2="399" stroke="#dbe3e5" stroke-width="1"/>
+<text x="628" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#19353d">6</text>
+<line x1="690" y1="121" x2="690" y2="399" stroke="#dbe3e5" stroke-width="1"/>
+<text x="690" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#19353d">8</text>
+<line x1="752" y1="121" x2="752" y2="399" stroke="#dbe3e5" stroke-width="1"/>
+<text x="752" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#19353d">10</text>
+<line x1="814" y1="121" x2="814" y2="399" stroke="#dbe3e5" stroke-width="1"/>
+<text x="814" y="422" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#19353d">12</text>
+<text x="24" y="165" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#19353d">Peer opportunity only</text>
+<line x1="22" y1="120" x2="1052" y2="120" stroke="#d6e2e3" stroke-width="1"/>
+<line x1="566.32" y1="149" x2="729.01" y2="149" stroke="#126c61" stroke-width="3"/>
+<line x1="566.32" y1="143" x2="566.32" y2="155" stroke="#126c61" stroke-width="2"/>
+<line x1="729.01" y1="143" x2="729.01" y2="155" stroke="#126c61" stroke-width="2"/>
+<circle cx="647.68" cy="149" r="6.5" fill="#126c61"/>
+<text x="815" y="155" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#126c61">+6.63 [+4.01, +9.26]</text>
+<line x1="560.44" y1="179" x2="648.44" y2="179" stroke="#865123" stroke-width="3"/>
+<line x1="560.44" y1="173" x2="560.44" y2="185" stroke="#865123" stroke-width="2"/>
+<line x1="648.44" y1="173" x2="648.44" y2="185" stroke="#865123" stroke-width="2"/>
+<rect x="598.36" y="173" width="12" height="12" fill="#865123"/>
+<text x="815" y="185" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#865123">+5.24 [+3.82, +6.66]</text>
+<text x="24" y="262" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#19353d">Local read available</text>
+<line x1="22" y1="217" x2="1052" y2="217" stroke="#d6e2e3" stroke-width="1"/>
+<line x1="356.07" y1="246" x2="482.39" y2="246" stroke="#126c61" stroke-width="3"/>
+<line x1="356.07" y1="240" x2="356.07" y2="252" stroke="#126c61" stroke-width="2"/>
+<line x1="482.39" y1="240" x2="482.39" y2="252" stroke="#126c61" stroke-width="2"/>
+<circle cx="419.48" cy="246" r="6.5" fill="#126c61"/>
+<text x="815" y="252" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#126c61">−0.73 [−2.77, +1.30]</text>
+<line x1="279.6" y1="276" x2="459.55" y2="276" stroke="#865123" stroke-width="3"/>
+<line x1="279.6" y1="270" x2="279.6" y2="282" stroke="#865123" stroke-width="2"/>
+<line x1="459.55" y1="270" x2="459.55" y2="282" stroke="#865123" stroke-width="2"/>
+<rect x="363.85" y="270" width="12" height="12" fill="#865123"/>
+<text x="815" y="282" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#865123">−2.33 [−5.24, +0.57]</text>
+<text x="24" y="359" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#19353d">Peer minus local</text>
+<line x1="22" y1="314" x2="1052" y2="314" stroke="#d6e2e3" stroke-width="1"/>
+<line x1="562.52" y1="343" x2="780.97" y2="343" stroke="#126c61" stroke-width="3"/>
+<line x1="562.52" y1="337" x2="562.52" y2="349" stroke="#126c61" stroke-width="2"/>
+<line x1="780.97" y1="337" x2="780.97" y2="349" stroke="#126c61" stroke-width="2"/>
+<circle cx="670.2" cy="343" r="6.5" fill="#126c61"/>
+<text x="815" y="349" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#126c61">+7.36 [+3.89, +10.93]</text>
+<line x1="573.46" y1="373" x2="779.07" y2="373" stroke="#865123" stroke-width="3"/>
+<line x1="573.46" y1="367" x2="573.46" y2="379" stroke="#865123" stroke-width="2"/>
+<line x1="779.07" y1="367" x2="779.07" y2="379" stroke="#865123" stroke-width="2"/>
+<rect x="670.51" y="367" width="12" height="12" fill="#865123"/>
+<text x="815" y="379" text-anchor="start" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#865123">+7.56 [+4.24, +10.87]</text>
+<text x="24" y="454" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#126c61">●  RAWSim-O station service</text>
+<text x="322" y="454" text-anchor="start" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#865123">■  Adapted Lay2Graph-MAPD sink arrival</text>
+<text x="24" y="481" text-anchor="start" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#19353d">Shading marks the ±2 point equivalence region for the local-read group. Each study weights its layouts equally.</text>
+</svg>

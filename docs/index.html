@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10292f"><title>When do private peer reports help warehouse robots?</title><link rel="stylesheet" href="style.css"><script defer src="replay.js"></script><link rel="stylesheet" href="fleet.css"><script defer src="fleet.js"></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10292f"><title>When do private peer reports help warehouse robots?</title><link rel="stylesheet" href="style.css"><script defer src="replay.js"></script><link rel="stylesheet" href="fleet.css"><script defer src="fleet.js"></script><link rel="stylesheet" href="orders.css"><script defer src="orders.js"></script></head>
 <body>
-<header><a class="brand" href="#main">Warehouse coordination</a><nav aria-label="On this page"><a href="#fleet">Fleet replay</a><a href="#extension">Results</a><a href="#replay">Four robots</a><a href="#use">Industry use</a><a href="https://github.com/smfatima3/Multi-Robot-coordination">GitHub ↗</a></nav></header>
+<header><a class="brand" href="#main">Warehouse coordination</a><nav aria-label="On this page"><a href="#fleet">Fleet replay</a><a href="#trajectory">Route test</a><a href="#extension">Results</a><a href="#replay">Four robots</a><a href="#use">Industry use</a><a href="https://github.com/smfatima3/Multi-Robot-coordination">GitHub ↗</a></nav></header>
 <main id="main"><section class="intro"><p class="kicker">Multi-robot systems &nbsp; / &nbsp; Warehouse fulfillment</p>
 <h1>When do private peer reports help robots meet deadlines?</h1>
 <div><p>A carrier can recover from a wrong turn and still finish the shift. But can it recover before the order is due? Compare the same warehouse with and without access to a teammate’s observation.</p>
 <a class="jump" href="#fleet">Run the replay ↓</a></div></section>
-<section id="fleet">
+<section id="fleet" aria-label="Earlier E10 comparison with synthetic scans">
   <div class="section-head">
-    <div><p class="kicker">01 &nbsp; / &nbsp; RAWSim-O &nbsp; · &nbsp; recorded simulation</p><h2>Follow one order through the fleet</h2></div>
+    <div><p class="kicker">01 &nbsp; / &nbsp; E10 · RAWSim-O recorded simulation</p><h2>Follow one order through the fleet</h2></div>
     <p>Two runs start with identical robots, orders and deadlines. Watch the highlighted carrier check an address, collect the rack and queue for service. The first stop can change when a peer shares a report.</p>
   </div>
   <div class="console fleet-shell">
@@ -41,8 +41,43 @@
   </div>
   <p class="fine">Grey squares mark initial rack locations. The marker shows the requested address for the viewer. A robot must have its item served at a station within 120 seconds of release to count as on time. The fleet counter includes both waves.</p>
 </section>
+<section id="trajectory">
+  <div class="section-head">
+    <div><p class="kicker">E12 &nbsp; / &nbsp; Route-based observations</p><h2>What could a peer see before dispatch?</h2></div>
+    <p>A robot passes a rack during an earlier trip. Its view can be blocked, its scanner can miss the label and the stock can move before the next order arrives. We tested whether sharing that record still helps.</p>
+  </div>
+  <div class="console">
+    <div class="fleet-bar">
+      <label>Aisles <select id="t-layout" disabled><option value="0">10 × 6 · East stations</option><option value="1">8 × 8 · West stations</option></select></label>
+      <label>Request <select id="t-order" disabled><option>Order 1</option></select></label>
+      <span id="t-caption" role="status">Loading observations…</span>
+    </div>
+    <div class="trace-grid">
+      <div><canvas width="1060" height="548" id="t-map" aria-label="Paths for the same carrier when the report is masked or private"></canvas>
+        <div class="key"><b class="masked">Dashed</b> masked &nbsp; · &nbsp; <b class="priv">Solid</b> private &nbsp; · &nbsp; Gold stations &nbsp; · &nbsp; 5 m grid</div>
+        <div class="timebar"><button id="t-play" disabled>Play</button><output id="t-time">0 / 100 s</output><input aria-label="Time after release in five-second increments" id="t-seek" type="range" min="0" max="20" step="1" value="0" disabled></div>
+      </div>
+      <div>
+        <h3 id="t-group">Pre-release information</h3>
+        <p id="t-local"></p><p id="t-peer"></p>
+        <div class="pair">
+          <p id="t-target"></p>
+          <p><b class="masked">Masked</b><br><span id="t-masked"></span></p>
+          <p><b class="priv">Private</b><br><span id="t-private"></span></p>
+        </div>
+      </div>
+    </div>
+    <p class="key">First held-out start per layout. Each line connects recorded carrier positions five seconds apart for the first 100 seconds after release. Service times cover the full 150 seconds. The target and scans are visible here for inspection. Two runs can have the same first stop and different service times because the rest of the fleet also responds to reports.</p>
+  </div>
+  <div class="results-chart">
+    <div class="fleet-chart"><h3>Two new aisle layouts</h3><p>Among the 4,480 requests, the effect of private reports on timely station service was <strong>+6.63 points [+4.01, +9.26]</strong> when the receiver had no local read and a peer had a viewing opportunity.</p><p>With a local read the effect was <strong>−0.73 points [−2.77, +1.30]</strong>. The difference between these effects was +7.36 points [+3.89, +10.93]. The local interval extends below −2 points, so a negligible effect remains unconfirmed.</p><p><a href="https://github.com/smfatima3/Multi-Robot-coordination/tree/main/work/rss_extension/e12">RAWSim-O results and decision criteria ↗</a></p></div>
+    <div class="takeaway"><h3>Two external warehouse graphs</h3><p>With a peer opportunity and no local read, private reports improved on-time sink arrival by <strong>5.24 points [3.82, 6.66]</strong>. With a local read the estimate was −2.33 [−5.24, 0.57].</p><p>Across 10,240 requests, private access met 250 additional deadlines. Its advantage over a recency rule remained uncertain.</p><p><a href="https://github.com/smfatima3/Multi-Robot-coordination/tree/main/work/rss_extension/e12/graph">Adapted Lay2Graph-MAPD comparison ↗</a></p></div>
+  </div>
+  <p class="fine">Effects compare private access with masking in percentage points, averaging the two layouts in each study equally. Brackets give simultaneous 95% intervals within each study. The first study measures item service at the station. The external check uses a separate controller and a 55-second sink-arrival deadline. The sensors simulate visibility and noisy records. They process no images.</p>
+</section>
+
 <section id="extension">
-  <div class="section-head"><div><p class="kicker">02 &nbsp; / &nbsp; Paired results</p><h2>When does a report buy time?</h2></div>
+  <div class="section-head"><div><p class="kicker">02 &nbsp; / &nbsp; E9R–E11 paired results</p><h2>When does a report buy time?</h2></div>
     <p>Across 64 matched starts, each treatment faced 4,480 orders. With weak local information, raising peer coverage from 25% to 100% increased the benefit of sharing by 4.86 percentage points more than with reliable local information [2.40, 7.48].</p></div>
   <div class="results-chart">
     <div class="fleet-chart">
@@ -70,7 +105,7 @@
     <article><strong>+8.87<span> points</span></strong><h3>When did private reports help?</h3><p>With weak local cues and full peer coverage, the average gain over masking was 8.87 points [7.11, 10.70], weighting the two fleets equally. With 80%-reliable cues, the observed gain was 0.27 points.</p><a href="https://github.com/smfatima3/Multi-Robot-coordination/blob/main/work/rss_extension/raw/e10.md">E10 · Service outcomes ↗</a></article>
     <article><strong>94.36<span>%</span></strong><h3>What did movement reveal?</h3><p>Given two locations and the carrier’s identity, an observer identified the requested rack from 100 seconds of motion in the same runs. Accuracy was 82.63% with the packet alone and 83.90% with motion under masking.</p><a href="https://github.com/smfatima3/Multi-Robot-coordination/blob/main/work/rss_extension/raw/e11.md">E11 · Observer study ↗</a></article>
   </div>
-  <p class="fine">Intervals above give simultaneous 95% coverage within each primary analysis. The warehouse system knows the correct rack and reserves it. Motion falls outside the packet privacy guarantee. These results cover controlled simulations on one RAWSim-O layout.</p>
+  <p class="fine">Intervals above give simultaneous 95% coverage within each primary analysis. The warehouse system knows the correct rack and reserves it. Motion falls outside the packet privacy guarantee. E10 and E11 use one RAWSim-O layout with assigned peer coverage. E12 uses two new aisle configurations.</p>
 </section>
 <section id="replay"><div class="section-head"><div><p class="kicker">03 &nbsp; / &nbsp; Four-robot study · RWARE 2.0.0</p><h2>One warehouse, two ways to use a report</h2></div><p>Compare the first moderate-load held-out start, seed 2600000. The routes follow the robots’ recorded actions. Both runs start with the same fleet and order stream.</p></div>
 <div class="console"><div class="panes"><article><h3>Reports masked</h3><canvas id="left" width="400" height="520" aria-label="Masked receiver warehouse map"></canvas><p class="metrics" id="lm"></p></article><article><label for="arm">Comparison receiver</label><select id="arm"><option value="proposed">Selective reading</option><option value="all">Accept all eligible reports</option></select><canvas id="right" width="400" height="520" aria-label="Comparison receiver warehouse map"></canvas><p class="metrics" id="rm"></p></article></div>
@@ -80,11 +115,11 @@
 <section id="evidence"><div class="section-head"><div><p class="kicker">Four-robot results</p><h2>What changed at the station?</h2></div><p>The replay illustrates one start. The figures below summarize the paired experiments. An order counted as on time only if the requested rack reached a station by its deadline.</p></div>
 <div class="findings"><article><strong>36.5<span> points</span></strong><h3>Only peers knew the rack</h3><p>In controlled dispatch, reports raised on-time service by 36.5 percentage points. With an 80%-reliable carrier cue the gain was 2.1 points.</p></article><article><strong>227<span> orders</span></strong><h3>Additional deadlines met</h3><p>Across 384 shifts, selective reading served 3,535 of 10,694 due requests on time. Masking served 3,308. The gain was 2.12 points [0.68, 3.50].</p></article><article><strong>−0.21<span> points</span></strong><h3>Selective versus accept-all</h3><p>Accept-all served 3,557 orders on time. The interval for selective minus accept-all was −1.03 to +0.63 points. Transfer to a new layout and dispatcher also remained uncertain.</p></article></div>
 <div class="plots"><figure><a href="assets/receiver-information.pdf"><img src="assets/receiver-information.png" loading="lazy" alt="Bar chart of on-time service with masked, private and clean reports under two local information conditions"></a><figcaption>Controlled dispatch · 768 matched starts · <a href="assets/receiver-information.pdf">Figure PDF</a></figcaption></figure><figure><a href="assets/shift-deadlines.pdf"><img src="assets/shift-deadlines.png" loading="lazy" alt="Estimated percentage-point effects and simultaneous uncertainty intervals for selective reading"></a><figcaption>Continuous shifts · Simultaneous 95% intervals within each experiment · <a href="assets/shift-deadlines.pdf">Figure PDF</a></figcaption></figure></div></section>
-<section id="use"><div class="section-head"><div><p class="kicker">04 &nbsp; / &nbsp; Industry relevance</p><h2>What would a warehouse team test?</h2></div><p>Choose a service cutoff that leaves time for picking, packing and dispatch. Replay the same demand, then measure which orders cross that cutoff. These examples motivate the study. None of these companies has validated the results.</p></div>
+<section id="use"><div class="section-head"><div><p class="kicker">04 &nbsp; / &nbsp; Industry relevance</p><h2>What would a warehouse team test?</h2></div><p>Choose a service cutoff that leaves time for picking, packing and dispatch. Replay the same demand, then measure which orders cross that cutoff. These examples motivate the study. This study reports no company validation or field deployment.</p></div>
 <div class="findings">
 <article><h3>Inventory discrepancies</h3><p><a href="https://www.dexory.com/dexoryview-integrity">Dexory</a> compares robot scans with warehouse records. An integrator could log when a nearby robot last saw a rack and test whether that record prevents a wasted trip.</p></article>
 <article><h3>Order cutoffs</h3><p><a href="https://www.amazon.science/publications/deadline-aware-multi-agent-tour-planning">Amazon Science</a> studies fleet planning for on-time packing. Here we measure an earlier event, station service. A site trial would also need the time from service to packing.</p></article>
 <article><h3>Unfinished work</h3><p><a href="https://arxiv.org/abs/2611.11789">Holiday Robotics’ 24/7-Bench</a> tracks work left unfinished across continuous tasks. Run a longer shift and check whether helping one order pushes another past its deadline.</p></article></div>
-<aside><h3>Can an actual route supply the observation?</h3><p>In a separate pilot, 122 of 560 requests could be matched to distinct peers that passed within 1.2 m of a candidate address in the previous 30 seconds when the carrier had no such opportunity. At 0.4 m, the count fell to 36. Proximity is only a first check. Visibility, scan errors and deadlines on new layouts remain to be tested.</p><a href="https://github.com/smfatima3/Multi-Robot-coordination/blob/main/work/rss_extension/paths.md">Read the pilot and proposed transfer test ↗</a></aside>
+<aside><h3>Can an actual route supply the observation?</h3><p>In a separate pilot, 122 of 560 requests could be matched to distinct peers that passed within 1.2 m of a candidate address in the previous 30 seconds when the carrier had no such opportunity. At 0.4 m, the count fell to 36. The <a href="#trajectory">follow-up study</a> added viewing angle, occlusion, missed reads and stock changes on new layouts. Hardware validation remains open.</p><a href="https://github.com/smfatima3/Multi-Robot-coordination/blob/main/work/rss_extension/paths.md">Read the original pilot and study proposal ↗</a></aside>
 <div class="resources"><a href="https://github.com/smfatima3/Multi-Robot-coordination/tree/main/work/rss_extension">Data, code and methods ↗</a><a href="https://github.com/smfatima3/Multi-Robot-coordination/tree/main/outputs/rss_paper_notes">Original experiments ↗</a><a href="https://github.com/smfatima3/Multi-Robot-coordination/tree/main/outputs/deadline_clock_revision">Clock correction ↗</a></div></section></main>
 <footer>Warehouse coordination &nbsp; · &nbsp; RWARE 2.0.0 &nbsp; / &nbsp; Adapted RAWSim-O v1.0.14 &nbsp; · &nbsp; Simulation study</footer></body></html>

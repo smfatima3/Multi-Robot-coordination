@@ -1,6 +1,6 @@
 # Can a robot’s past route predict whether its report will help?
 
-**Development check and proposed experiment.** The proximity and file checks below are complete. The test of service deadlines on new layouts is still open. The E10 and E11 results use the original synthetic coverage conditions.
+**Development check and proposed experiment.** The proximity and file checks below are complete. See [E12 results](e12/tables.md) for the subsequent service test and [the external graph check](e12/graph/README.md). The E10 and E11 results use the original synthetic coverage conditions.
 
 ## Which benchmark supports the test?
 
