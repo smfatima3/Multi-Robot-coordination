@@ -1,0 +1,28 @@
+{
+  "protocol_sha256": "18f0a9f02ac527d0d3ded797108927b82cabb8d78db0818a816649d308e2f79b",
+  "uncompressed_sha256": "dffecd6f467e468d76fa720487108a1071d0610bbb2fe44f3d8777d4b2b988f5",
+  "receiver_cases": 1134,
+  "unique_disjoint_from_previous_graph_starts": 2560,
+  "prior_starts_checked": 528,
+  "independent_decisions": 358400,
+  "reference_starts": [
+    97130000,
+    97130001,
+    97130640,
+    97131279,
+    97140000,
+    97140001,
+    97140640,
+    97141279
+  ],
+  "policies_verified_on_reference_starts": [
+    "M",
+    "D",
+    "P",
+    "R",
+    "R0",
+    "F",
+    "C"
+  ],
+  "all_endpoint_counts_and_layout_estimates_verified": true
+}

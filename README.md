@@ -4,7 +4,17 @@
 
 We test when a peer's private rack report changes the receiving robot's choice, whether the requested shelf reaches a picking station by its deadline, and what the other robots complete during the same shift. All reported fleet outcomes come from simulation.
 
-## Can a past route predict the value of sharing?
+## When should a robot keep its own reading?
+
+[Replay four paired cases](https://smfatima3.github.io/Multi-Robot-coordination/#priority) · [E13 study, code and archives](work/rss_extension/e13/README.md) · [Seven policies](work/rss_extension/e13/tables.md) · [Graph comparison](work/rss_extension/e13/graph/README.md)
+
+In 768 paired starts on two new RAWSim-O layouts, a receiver kept a successful local read and otherwise used an eligible private report. The fleet met **12,242 of 15,360 station deadlines**, 217 more than with reports masked and 57 more than with the original private receiver. The estimated benefit over a recency rule remained uncertain.
+
+![Effect of using private reports by information available before dispatch](work/rss_extension/e13/effects.svg)
+
+For orders without a local read whose assigned peer had a viewing opportunity, the gain over masking was **5.63 percentage points [3.96, 7.31]**. For orders with a local read, the net effect was **−0.78 points [−1.86, 0.28]**, inside the prespecified ±2-point margin. Remote decisions can still affect individual orders through fleet interactions. A separate test on two adapted graphs used fresh demand on previously studied layouts. Both studies met all four criteria independently. Sensing was simulated and each sender still used one private release.
+
+## E12 · Can a past route predict the value of sharing?
 
 [Explore a matched order](https://smfatima3.github.io/Multi-Robot-coordination/#trajectory) · [E12 results](work/rss_extension/e12/tables.md) · [Protocol, code and data](work/rss_extension/e12/README.md) · [External comparison](work/rss_extension/e12/graph/README.md)
 

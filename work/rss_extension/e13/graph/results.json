@@ -1,0 +1,2912 @@
+{
+  "protocol_sha256": "18f0a9f02ac527d0d3ded797108927b82cabb8d78db0818a816649d308e2f79b",
+  "uncompressed_sha256": "dffecd6f467e468d76fa720487108a1071d0610bbb2fe44f3d8777d4b2b988f5",
+  "starts": 2560,
+  "orders_per_policy": 51200,
+  "distinct_rollouts": 8579,
+  "layouts": {
+    "0": {
+      "policies": {
+        "M": {
+          "peer": {
+            "timely": 8294,
+            "served": 13446,
+            "first_correct": 8568,
+            "recovered": 5303,
+            "motion60_pct": 74.42019099590723,
+            "packet_pct": null,
+            "recovery_m": 8.187764773461621,
+            "moved_m": 51.32038486393337,
+            "wait_s": 1.4950814963739498,
+            "capped_service_s": 52.81546636030732
+          },
+          "local": {
+            "timely": 1224,
+            "served": 1479,
+            "first_correct": 1310,
+            "recovered": 189,
+            "motion60_pct": 79.28047968021319,
+            "packet_pct": null,
+            "recovery_m": 2.5889407061958694,
+            "moved_m": 39.22584943371086,
+            "wait_s": 0.8394403730846103,
+            "capped_service_s": 40.06528980679547
+          },
+          "none": {
+            "timely": 5981,
+            "served": 9769,
+            "first_correct": 6217,
+            "recovered": 3911,
+            "motion60_pct": 73.60892646480535,
+            "packet_pct": null,
+            "recovery_m": 8.401199370821864,
+            "moved_m": 51.78853716083366,
+            "wait_s": 1.4784703106567048,
+            "capped_service_s": 53.267007471490366
+          },
+          "all": {
+            "timely": 15499,
+            "served": 24694,
+            "first_correct": 16095,
+            "recovered": 9403,
+            "motion60_pct": 74.3828125,
+            "packet_pct": null,
+            "recovery_m": 7.944296875,
+            "moved_m": 50.797265625,
+            "wait_s": 1.4500390625,
+            "capped_service_s": 52.2473046875
+          }
+        },
+        "D": {
+          "peer": {
+            "timely": 9259,
+            "served": 13553,
+            "first_correct": 10746,
+            "recovered": 3143,
+            "motion60_pct": 81.87692970488978,
+            "packet_pct": 75.79880807065412,
+            "recovery_m": 4.87125727005098,
+            "moved_m": 48.249156315071446,
+            "wait_s": 1.3710777626193724,
+            "capped_service_s": 49.62023407769082
+          },
+          "local": {
+            "timely": 1203,
+            "served": 1478,
+            "first_correct": 1272,
+            "recovered": 227,
+            "motion60_pct": 79.3471019320453,
+            "packet_pct": 60.892738174550296,
+            "recovery_m": 3.0692871419053964,
+            "moved_m": 39.86542305129913,
+            "wait_s": 0.9526982011992006,
+            "capped_service_s": 40.81812125249834
+          },
+          "none": {
+            "timely": 5984,
+            "served": 9748,
+            "first_correct": 6217,
+            "recovered": 3898,
+            "motion60_pct": 74.10538733779,
+            "packet_pct": 50.17204089657884,
+            "recovery_m": 8.369642154935116,
+            "moved_m": 51.7289618560755,
+            "wait_s": 1.5693079040503342,
+            "capped_service_s": 53.298269760125834
+          },
+          "all": {
+            "timely": 16446,
+            "served": 24779,
+            "first_correct": 18235,
+            "recovered": 7268,
+            "motion60_pct": 78.640625,
+            "packet_pct": 64.7421875,
+            "recovery_m": 6.1556640625,
+            "moved_m": 49.1402734375,
+            "wait_s": 1.4253125,
+            "capped_service_s": 50.5655859375
+          }
+        },
+        "P": {
+          "peer": {
+            "timely": 9262,
+            "served": 13546,
+            "first_correct": 10746,
+            "recovered": 3142,
+            "motion60_pct": 81.83384792130394,
+            "packet_pct": 75.79880807065412,
+            "recovery_m": 4.875637251382207,
+            "moved_m": 48.2475766496733,
+            "wait_s": 1.3765347885402455,
+            "capped_service_s": 49.62411143821354
+          },
+          "local": {
+            "timely": 1218,
+            "served": 1476,
+            "first_correct": 1310,
+            "recovered": 190,
+            "motion60_pct": 79.31379080612925,
+            "packet_pct": 60.892738174550296,
+            "recovery_m": 2.55363091272485,
+            "moved_m": 39.24450366422385,
+            "wait_s": 0.9147235176548968,
+            "capped_service_s": 40.15922718187875
+          },
+          "none": {
+            "timely": 5985,
+            "served": 9748,
+            "first_correct": 6217,
+            "recovered": 3900,
+            "motion60_pct": 74.06114825009831,
+            "packet_pct": 50.17204089657884,
+            "recovery_m": 8.367577664176169,
+            "moved_m": 51.74341329138812,
+            "wait_s": 1.5671451042076288,
+            "capped_service_s": 53.310558395595756
+          },
+          "all": {
+            "timely": 16465,
+            "served": 24770,
+            "first_correct": 18273,
+            "recovered": 7232,
+            "motion60_pct": 78.59765625,
+            "packet_pct": 64.7421875,
+            "recovery_m": 6.1269921875,
+            "moved_m": 49.10875,
+            "wait_s": 1.4251953125,
+            "capped_service_s": 50.5339453125
+          }
+        },
+        "R": {
+          "peer": {
+            "timely": 9222,
+            "served": 13546,
+            "first_correct": 10732,
+            "recovered": 3163,
+            "motion60_pct": 81.85897896172901,
+            "packet_pct": 75.1454010196022,
+            "recovery_m": 4.884540819989947,
+            "moved_m": 48.31636389746536,
+            "wait_s": 1.3708623537014433,
+            "capped_service_s": 49.6872262511668
+          },
+          "local": {
+            "timely": 1218,
+            "served": 1477,
+            "first_correct": 1310,
+            "recovered": 189,
+            "motion60_pct": 79.38041305796136,
+            "packet_pct": 65.68954030646236,
+            "recovery_m": 2.5569620253164556,
+            "moved_m": 39.1798800799467,
+            "wait_s": 0.9020652898067955,
+            "capped_service_s": 40.0819453697535
+          },
+          "none": {
+            "timely": 5989,
+            "served": 9754,
+            "first_correct": 6219,
+            "recovered": 3896,
+            "motion60_pct": 74.14962642548171,
+            "packet_pct": 50.22119543845851,
+            "recovery_m": 8.356665355878883,
+            "moved_m": 51.712052693668895,
+            "wait_s": 1.540896578843885,
+            "capped_service_s": 53.25294927251278
+          },
+          "all": {
+            "timely": 16429,
+            "served": 24777,
+            "first_correct": 18261,
+            "recovered": 7248,
+            "motion60_pct": 78.650390625,
+            "packet_pct": 64.6875,
+            "recovery_m": 6.1276953125,
+            "moved_m": 49.129921875,
+            "wait_s": 1.4109375,
+            "capped_service_s": 50.540859375
+          }
+        },
+        "R0": {
+          "peer": {
+            "timely": 9218,
+            "served": 13549,
+            "first_correct": 10732,
+            "recovered": 3163,
+            "motion60_pct": 81.8984705966827,
+            "packet_pct": 75.1454010196022,
+            "recovery_m": 4.879514611904933,
+            "moved_m": 48.32217993824944,
+            "wait_s": 1.3678466288504345,
+            "capped_service_s": 49.69002656709988
+          },
+          "local": {
+            "timely": 1202,
+            "served": 1480,
+            "first_correct": 1267,
+            "recovered": 232,
+            "motion60_pct": 79.44703530979346,
+            "packet_pct": 65.68954030646236,
+            "recovery_m": 3.144570286475683,
+            "moved_m": 39.91005996002665,
+            "wait_s": 0.9393737508327782,
+            "capped_service_s": 40.84943371085943
+          },
+          "none": {
+            "timely": 5988,
+            "served": 9756,
+            "first_correct": 6219,
+            "recovered": 3895,
+            "motion60_pct": 74.18895005898545,
+            "packet_pct": 50.22119543845851,
+            "recovery_m": 8.358139992135273,
+            "moved_m": 51.70408965788439,
+            "wait_s": 1.545812033031852,
+            "capped_service_s": 53.24990169091624
+          },
+          "all": {
+            "timely": 16408,
+            "served": 24785,
+            "first_correct": 18218,
+            "recovered": 7290,
+            "motion60_pct": 78.69140625,
+            "packet_pct": 64.6875,
+            "recovery_m": 6.16,
+            "moved_m": 49.172734375,
+            "wait_s": 1.4134375,
+            "capped_service_s": 50.586171875
+          }
+        },
+        "F": {
+          "peer": {
+            "timely": 8402,
+            "served": 13445,
+            "first_correct": 8764,
+            "recovered": 5110,
+            "motion60_pct": 75.04128670926976,
+            "packet_pct": 52.222302003302936,
+            "recovery_m": 7.866590076829181,
+            "moved_m": 51.012996338048396,
+            "wait_s": 1.471960939182882,
+            "capped_service_s": 52.484957277231274
+          },
+          "local": {
+            "timely": 1222,
+            "served": 1479,
+            "first_correct": 1310,
+            "recovered": 189,
+            "motion60_pct": 79.44703530979346,
+            "packet_pct": 52.16522318454364,
+            "recovery_m": 2.562291805463025,
+            "moved_m": 39.19053964023984,
+            "wait_s": 0.8720852764823451,
+            "capped_service_s": 40.062624916722186
+          },
+          "none": {
+            "timely": 5991,
+            "served": 9776,
+            "first_correct": 6238,
+            "recovered": 3891,
+            "motion60_pct": 73.71215100275266,
+            "packet_pct": 50.36374360990955,
+            "recovery_m": 8.356861974046401,
+            "moved_m": 51.75521038143925,
+            "wait_s": 1.4772906016515925,
+            "capped_service_s": 53.23250098309084
+          },
+          "all": {
+            "timely": 15615,
+            "served": 24700,
+            "first_correct": 16312,
+            "recovered": 9190,
+            "motion60_pct": 74.771484375,
+            "packet_pct": 51.48046875,
+            "recovery_m": 7.750390625,
+            "moved_m": 50.6147265625,
+            "wait_s": 1.43890625,
+            "capped_service_s": 52.0536328125
+          }
+        },
+        "C": {
+          "peer": {
+            "timely": 9923,
+            "served": 13636,
+            "first_correct": 12392,
+            "recovered": 1515,
+            "motion60_pct": 87.87606806921806,
+            "packet_pct": 88.7664249299921,
+            "recovery_m": 2.3896747325339267,
+            "moved_m": 45.95383068859051,
+            "wait_s": 1.310978674517125,
+            "capped_service_s": 47.26480936310763
+          },
+          "local": {
+            "timely": 1217,
+            "served": 1477,
+            "first_correct": 1310,
+            "recovered": 191,
+            "motion60_pct": 79.5802798134577,
+            "packet_pct": 65.72285143237842,
+            "recovery_m": 2.5836109260493005,
+            "moved_m": 39.229180546302466,
+            "wait_s": 0.9347101932045303,
+            "capped_service_s": 40.163890739506996
+          },
+          "none": {
+            "timely": 5993,
+            "served": 9749,
+            "first_correct": 6217,
+            "recovered": 3901,
+            "motion60_pct": 74.06114825009831,
+            "packet_pct": 50.0,
+            "recovery_m": 8.365316555249706,
+            "moved_m": 51.6968147856862,
+            "wait_s": 1.5813016122689736,
+            "capped_service_s": 53.27811639795517
+          },
+          "all": {
+            "timely": 17133,
+            "served": 24862,
+            "first_correct": 19919,
+            "recovered": 5607,
+            "motion60_pct": 81.900390625,
+            "packet_pct": 72.01171875,
+            "recovery_m": 4.7754296875,
+            "moved_m": 47.841484375,
+            "wait_s": 1.396328125,
+            "capped_service_s": 49.2378125
+          }
+        }
+      },
+      "paired": {
+        "P-M": {
+          "peer": {
+            "orders": 13927,
+            "starts": 1280,
+            "switched_starts": 1114,
+            "changed": 4652,
+            "corrected": 3415,
+            "spoiled": 1237,
+            "gains": 1900,
+            "losses": 932,
+            "gains_unchanged_choice": 319,
+            "losses_unchanged_choice": 314
+          },
+          "local": {
+            "orders": 1501,
+            "starts": 918,
+            "switched_starts": 79,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 37,
+            "losses": 43,
+            "gains_unchanged_choice": 37,
+            "losses_unchanged_choice": 43
+          },
+          "none": {
+            "orders": 10172,
+            "starts": 1280,
+            "switched_starts": 489,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 326,
+            "losses": 322,
+            "gains_unchanged_choice": 326,
+            "losses_unchanged_choice": 322
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 1149,
+            "changed": 4652,
+            "corrected": 3415,
+            "spoiled": 1237,
+            "gains": 2263,
+            "losses": 1297,
+            "gains_unchanged_choice": 682,
+            "losses_unchanged_choice": 679
+          }
+        },
+        "D-M": {
+          "peer": {
+            "orders": 13927,
+            "starts": 1280,
+            "switched_starts": 1119,
+            "changed": 4652,
+            "corrected": 3415,
+            "spoiled": 1237,
+            "gains": 1903,
+            "losses": 938,
+            "gains_unchanged_choice": 321,
+            "losses_unchanged_choice": 317
+          },
+          "local": {
+            "orders": 1501,
+            "starts": 918,
+            "switched_starts": 111,
+            "changed": 104,
+            "corrected": 33,
+            "spoiled": 71,
+            "gains": 46,
+            "losses": 67,
+            "gains_unchanged_choice": 35,
+            "losses_unchanged_choice": 39
+          },
+          "none": {
+            "orders": 10172,
+            "starts": 1280,
+            "switched_starts": 496,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 332,
+            "losses": 329,
+            "gains_unchanged_choice": 332,
+            "losses_unchanged_choice": 329
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 1155,
+            "changed": 4756,
+            "corrected": 3448,
+            "spoiled": 1308,
+            "gains": 2281,
+            "losses": 1334,
+            "gains_unchanged_choice": 688,
+            "losses_unchanged_choice": 685
+          }
+        },
+        "P-D": {
+          "peer": {
+            "orders": 13927,
+            "starts": 1280,
+            "switched_starts": 23,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 16,
+            "losses": 13,
+            "gains_unchanged_choice": 16,
+            "losses_unchanged_choice": 13
+          },
+          "local": {
+            "orders": 1501,
+            "starts": 918,
+            "switched_starts": 40,
+            "changed": 104,
+            "corrected": 71,
+            "spoiled": 33,
+            "gains": 28,
+            "losses": 13,
+            "gains_unchanged_choice": 1,
+            "losses_unchanged_choice": 0
+          },
+          "none": {
+            "orders": 10172,
+            "starts": 1280,
+            "switched_starts": 19,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 11,
+            "losses": 10,
+            "gains_unchanged_choice": 11,
+            "losses_unchanged_choice": 10
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 56,
+            "changed": 104,
+            "corrected": 71,
+            "spoiled": 33,
+            "gains": 55,
+            "losses": 36,
+            "gains_unchanged_choice": 28,
+            "losses_unchanged_choice": 23
+          }
+        },
+        "P-R": {
+          "peer": {
+            "orders": 13927,
+            "starts": 1280,
+            "switched_starts": 228,
+            "changed": 478,
+            "corrected": 246,
+            "spoiled": 232,
+            "gains": 206,
+            "losses": 166,
+            "gains_unchanged_choice": 72,
+            "losses_unchanged_choice": 57
+          },
+          "local": {
+            "orders": 1501,
+            "starts": 918,
+            "switched_starts": 5,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 3,
+            "losses": 3,
+            "gains_unchanged_choice": 3,
+            "losses_unchanged_choice": 3
+          },
+          "none": {
+            "orders": 10172,
+            "starts": 1280,
+            "switched_starts": 79,
+            "changed": 10,
+            "corrected": 4,
+            "spoiled": 6,
+            "gains": 47,
+            "losses": 51,
+            "gains_unchanged_choice": 45,
+            "losses_unchanged_choice": 49
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 243,
+            "changed": 488,
+            "corrected": 250,
+            "spoiled": 238,
+            "gains": 256,
+            "losses": 220,
+            "gains_unchanged_choice": 120,
+            "losses_unchanged_choice": 109
+          }
+        },
+        "P-F": {
+          "peer": {
+            "orders": 13927,
+            "starts": 1280,
+            "switched_starts": 1097,
+            "changed": 4388,
+            "corrected": 3185,
+            "spoiled": 1203,
+            "gains": 1779,
+            "losses": 919,
+            "gains_unchanged_choice": 303,
+            "losses_unchanged_choice": 316
+          },
+          "local": {
+            "orders": 1501,
+            "starts": 918,
+            "switched_starts": 73,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 35,
+            "losses": 39,
+            "gains_unchanged_choice": 35,
+            "losses_unchanged_choice": 39
+          },
+          "none": {
+            "orders": 10172,
+            "starts": 1280,
+            "switched_starts": 493,
+            "changed": 47,
+            "corrected": 13,
+            "spoiled": 34,
+            "gains": 327,
+            "losses": 333,
+            "gains_unchanged_choice": 318,
+            "losses_unchanged_choice": 314
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 1138,
+            "changed": 4435,
+            "corrected": 3198,
+            "spoiled": 1237,
+            "gains": 2141,
+            "losses": 1291,
+            "gains_unchanged_choice": 656,
+            "losses_unchanged_choice": 669
+          }
+        },
+        "C-M": {
+          "peer": {
+            "orders": 13927,
+            "starts": 1280,
+            "switched_starts": 1113,
+            "changed": 4650,
+            "corrected": 4237,
+            "spoiled": 413,
+            "gains": 2220,
+            "losses": 591,
+            "gains_unchanged_choice": 325,
+            "losses_unchanged_choice": 330
+          },
+          "local": {
+            "orders": 1501,
+            "starts": 918,
+            "switched_starts": 80,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 39,
+            "losses": 46,
+            "gains_unchanged_choice": 39,
+            "losses_unchanged_choice": 46
+          },
+          "none": {
+            "orders": 10172,
+            "starts": 1280,
+            "switched_starts": 458,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 309,
+            "losses": 297,
+            "gains_unchanged_choice": 309,
+            "losses_unchanged_choice": 297
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 1158,
+            "changed": 4650,
+            "corrected": 4237,
+            "spoiled": 413,
+            "gains": 2568,
+            "losses": 934,
+            "gains_unchanged_choice": 673,
+            "losses_unchanged_choice": 673
+          }
+        },
+        "P-C": {
+          "peer": {
+            "orders": 13927,
+            "starts": 1280,
+            "switched_starts": 759,
+            "changed": 2058,
+            "corrected": 206,
+            "spoiled": 1852,
+            "gains": 355,
+            "losses": 1016,
+            "gains_unchanged_choice": 228,
+            "losses_unchanged_choice": 197
+          },
+          "local": {
+            "orders": 1501,
+            "starts": 918,
+            "switched_starts": 39,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 21,
+            "losses": 20,
+            "gains_unchanged_choice": 21,
+            "losses_unchanged_choice": 20
+          },
+          "none": {
+            "orders": 10172,
+            "starts": 1280,
+            "switched_starts": 274,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 168,
+            "losses": 176,
+            "gains_unchanged_choice": 168,
+            "losses_unchanged_choice": 176
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 808,
+            "changed": 2058,
+            "corrected": 206,
+            "spoiled": 1852,
+            "gains": 544,
+            "losses": 1212,
+            "gains_unchanged_choice": 417,
+            "losses_unchanged_choice": 393
+          }
+        },
+        "R-R0": {
+          "peer": {
+            "orders": 13927,
+            "starts": 1280,
+            "switched_starts": 34,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 24,
+            "losses": 20,
+            "gains_unchanged_choice": 24,
+            "losses_unchanged_choice": 20
+          },
+          "local": {
+            "orders": 1501,
+            "starts": 918,
+            "switched_starts": 49,
+            "changed": 133,
+            "corrected": 88,
+            "spoiled": 45,
+            "gains": 33,
+            "losses": 17,
+            "gains_unchanged_choice": 1,
+            "losses_unchanged_choice": 0
+          },
+          "none": {
+            "orders": 10172,
+            "starts": 1280,
+            "switched_starts": 23,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 14,
+            "losses": 13,
+            "gains_unchanged_choice": 14,
+            "losses_unchanged_choice": 13
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 73,
+            "changed": 133,
+            "corrected": 88,
+            "spoiled": 45,
+            "gains": 71,
+            "losses": 50,
+            "gains_unchanged_choice": 39,
+            "losses_unchanged_choice": 33
+          }
+        },
+        "D-R0": {
+          "peer": {
+            "orders": 13927,
+            "starts": 1280,
+            "switched_starts": 236,
+            "changed": 478,
+            "corrected": 246,
+            "spoiled": 232,
+            "gains": 213,
+            "losses": 172,
+            "gains_unchanged_choice": 79,
+            "losses_unchanged_choice": 63
+          },
+          "local": {
+            "orders": 1501,
+            "starts": 918,
+            "switched_starts": 22,
+            "changed": 51,
+            "corrected": 28,
+            "spoiled": 23,
+            "gains": 12,
+            "losses": 11,
+            "gains_unchanged_choice": 3,
+            "losses_unchanged_choice": 2
+          },
+          "none": {
+            "orders": 10172,
+            "starts": 1280,
+            "switched_starts": 89,
+            "changed": 10,
+            "corrected": 4,
+            "spoiled": 6,
+            "gains": 53,
+            "losses": 57,
+            "gains_unchanged_choice": 51,
+            "losses_unchanged_choice": 55
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 261,
+            "changed": 539,
+            "corrected": 278,
+            "spoiled": 261,
+            "gains": 278,
+            "losses": 240,
+            "gains_unchanged_choice": 133,
+            "losses_unchanged_choice": 120
+          }
+        },
+        "R-M": {
+          "peer": {
+            "orders": 13927,
+            "starts": 1280,
+            "switched_starts": 1106,
+            "changed": 4468,
+            "corrected": 3316,
+            "spoiled": 1152,
+            "gains": 1832,
+            "losses": 904,
+            "gains_unchanged_choice": 323,
+            "losses_unchanged_choice": 324
+          },
+          "local": {
+            "orders": 1501,
+            "starts": 918,
+            "switched_starts": 80,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 38,
+            "losses": 44,
+            "gains_unchanged_choice": 38,
+            "losses_unchanged_choice": 44
+          },
+          "none": {
+            "orders": 10172,
+            "starts": 1280,
+            "switched_starts": 478,
+            "changed": 10,
+            "corrected": 6,
+            "spoiled": 4,
+            "gains": 320,
+            "losses": 312,
+            "gains_unchanged_choice": 318,
+            "losses_unchanged_choice": 310
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 1142,
+            "changed": 4478,
+            "corrected": 3322,
+            "spoiled": 1156,
+            "gains": 2190,
+            "losses": 1260,
+            "gains_unchanged_choice": 679,
+            "losses_unchanged_choice": 678
+          }
+        },
+        "F-M": {
+          "peer": {
+            "orders": 13927,
+            "starts": 1280,
+            "switched_starts": 244,
+            "changed": 440,
+            "corrected": 318,
+            "spoiled": 122,
+            "gains": 230,
+            "losses": 122,
+            "gains_unchanged_choice": 76,
+            "losses_unchanged_choice": 63
+          },
+          "local": {
+            "orders": 1501,
+            "starts": 918,
+            "switched_starts": 11,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 5,
+            "losses": 7,
+            "gains_unchanged_choice": 5,
+            "losses_unchanged_choice": 7
+          },
+          "none": {
+            "orders": 10172,
+            "starts": 1280,
+            "switched_starts": 100,
+            "changed": 47,
+            "corrected": 34,
+            "spoiled": 13,
+            "gains": 67,
+            "losses": 57,
+            "gains_unchanged_choice": 50,
+            "losses_unchanged_choice": 48
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 288,
+            "changed": 487,
+            "corrected": 352,
+            "spoiled": 135,
+            "gains": 302,
+            "losses": 186,
+            "gains_unchanged_choice": 131,
+            "losses_unchanged_choice": 118
+          }
+        }
+      },
+      "pointwise": {
+        "P-M": {
+          "peer": [
+            6.950527751848926,
+            6.197975746381367,
+            7.721052367406374
+          ],
+          "local": [
+            -0.39973351099267157,
+            -1.5365140464794997,
+            0.7524068554884815
+          ],
+          "none": [
+            0.039323633503735744,
+            -0.46006827877746653,
+            0.5420855509560418
+          ],
+          "all": [
+            3.7734375,
+            3.30078125,
+            4.2578125
+          ],
+          "interaction": [
+            7.350261262841598,
+            5.971353863144252,
+            8.69994410985516
+          ],
+          "volume": [
+            0.00296875,
+            0.0008203125,
+            0.00515625
+          ]
+        },
+        "D-M": {
+          "peer": [
+            6.928986860056006,
+            6.177780035239192,
+            7.711831165206789
+          ],
+          "local": [
+            -1.3990672884743505,
+            -2.775897088693297,
+            0.0
+          ],
+          "none": [
+            0.029492725127801808,
+            -0.4794180587469423,
+            0.5408741171620355
+          ],
+          "all": [
+            3.69921875,
+            3.21875,
+            4.1875
+          ],
+          "interaction": [
+            8.328054148530356,
+            6.73877318564662,
+            9.928160874004535
+          ],
+          "volume": [
+            0.0033203125,
+            0.001171875,
+            0.0055078125
+          ]
+        },
+        "P-D": {
+          "peer": [
+            0.021540891792920226,
+            -0.05748788712977005,
+            0.10028653295128939
+          ],
+          "local": [
+            0.9993337774816788,
+            0.1377386768896498,
+            1.8704074816299265
+          ],
+          "none": [
+            0.009830908375933936,
+            -0.08807145532796523,
+            0.10760077181608876
+          ],
+          "all": [
+            0.07421875,
+            0.0078125,
+            0.14453125
+          ],
+          "interaction": [
+            -0.9777928856887587,
+            -1.8712336093930662,
+            -0.1223354301689684
+          ],
+          "volume": [
+            -0.0003515625,
+            -0.00078125,
+            3.90625e-05
+          ]
+        },
+        "P-R": {
+          "peer": [
+            0.2872118905722697,
+            0.021588752328177082,
+            0.5569217416461739
+          ],
+          "local": [
+            0.0,
+            -0.3947433387616507,
+            0.34036759700476515
+          ],
+          "none": [
+            -0.039323633503735744,
+            -0.21936439172828792,
+            0.13763339392343524
+          ],
+          "all": [
+            0.140625,
+            -0.015625,
+            0.30078125
+          ],
+          "interaction": [
+            0.2872118905722697,
+            -0.17490411986478938,
+            0.7660581373374041
+          ],
+          "volume": [
+            -0.0002734375,
+            -0.00125,
+            0.0006640625
+          ]
+        },
+        "P-F": {
+          "peer": [
+            6.1750556473037985,
+            5.443109799829832,
+            6.925039263278951
+          ],
+          "local": [
+            -0.2664890073284477,
+            -1.370803155415904,
+            0.8480104370515329
+          ],
+          "none": [
+            -0.058985450255603616,
+            -0.5565867318817183,
+            0.4410953894612148
+          ],
+          "all": [
+            3.3203125,
+            2.85546875,
+            3.7890625
+          ],
+          "interaction": [
+            6.441544654632247,
+            5.121187981907452,
+            7.774040219928303
+          ],
+          "volume": [
+            0.002734375,
+            0.0005859375,
+            0.0048828125
+          ]
+        },
+        "C-M": {
+          "peer": [
+            11.696704243555683,
+            10.949373554147256,
+            12.463395471752017
+          ],
+          "local": [
+            -0.46635576282478347,
+            -1.6348818393885336,
+            0.727994705493051
+          ],
+          "none": [
+            0.11797090051120723,
+            -0.3744211252340132,
+            0.5975705329153606
+          ],
+          "all": [
+            6.3828125,
+            5.9140625,
+            6.86328125
+          ],
+          "interaction": [
+            12.163060006380466,
+            10.772859566588812,
+            13.542609118961938
+          ],
+          "volume": [
+            0.0065625,
+            0.004453125,
+            0.0087109375
+          ]
+        },
+        "P-C": {
+          "peer": [
+            -4.746176491706756,
+            -5.288916354687188,
+            -4.216044199949688
+          ],
+          "local": [
+            0.06662225183211193,
+            -0.7936507936507936,
+            0.8947160240331097
+          ],
+          "none": [
+            -0.07864726700747149,
+            -0.44317619464928376,
+            0.28633774139064205
+          ],
+          "all": [
+            -2.609375,
+            -2.94921875,
+            -2.2734375
+          ],
+          "interaction": [
+            -4.812798743538869,
+            -5.797778248402752,
+            -3.8201323448261464
+          ],
+          "volume": [
+            -0.00359375,
+            -0.0052734375,
+            -0.001875
+          ]
+        },
+        "R-R0": {
+          "peer": [
+            0.02872118905722697,
+            -0.06456241032998565,
+            0.12206549178784112
+          ],
+          "local": [
+            1.0659560293137909,
+            0.13351134846461948,
+            2.0202184820828877
+          ],
+          "none": [
+            0.009830908375933936,
+            -0.09774215619196559,
+            0.11797119047999226
+          ],
+          "all": [
+            0.08203125,
+            0.0,
+            0.16796875
+          ],
+          "interaction": [
+            -1.0372348402565639,
+            -2.0131336624561342,
+            -0.091217246815364
+          ],
+          "volume": [
+            -0.0003125,
+            -0.000703125,
+            3.90625e-05
+          ]
+        },
+        "D-R0": {
+          "peer": [
+            0.29439218783657645,
+            0.021738501044787393,
+            0.5698627113428388
+          ],
+          "local": [
+            0.06662225183211193,
+            -0.5980165847882943,
+            0.7189542483660131
+          ],
+          "none": [
+            -0.039323633503735744,
+            -0.23403332071102328,
+            0.1480027036565625
+          ],
+          "all": [
+            0.1484375,
+            -0.015625,
+            0.31640625
+          ],
+          "interaction": [
+            0.22776993600446452,
+            -0.46989651959486395,
+            0.9420999304474791
+          ],
+          "volume": [
+            -0.000234375,
+            -0.001171875,
+            0.0006640625
+          ]
+        },
+        "R-M": {
+          "peer": [
+            6.663315861276657,
+            5.922416053775906,
+            7.4283687969201315
+          ],
+          "local": [
+            -0.39973351099267157,
+            -1.5603799185888738,
+            0.7931393531195238
+          ],
+          "none": [
+            0.07864726700747149,
+            -0.41626404030393127,
+            0.5777544940503248
+          ],
+          "all": [
+            3.6328125,
+            3.15625,
+            4.109375
+          ],
+          "interaction": [
+            7.063049372269329,
+            5.665686363220159,
+            8.444744454527253
+          ],
+          "volume": [
+            0.0032421875,
+            0.00109375,
+            0.005390625
+          ]
+        },
+        "F-M": {
+          "peer": [
+            0.7754721045451282,
+            0.5124108016144262,
+            1.0484461225109725
+          ],
+          "local": [
+            -0.13324450366422386,
+            -0.5434967465246968,
+            0.2704575834346613
+          ],
+          "none": [
+            0.09830908375933936,
+            -0.11727912431587177,
+            0.31326787457193567
+          ],
+          "all": [
+            0.453125,
+            0.28515625,
+            0.625
+          ],
+          "interaction": [
+            0.9087166082093521,
+            0.41482160639890553,
+            1.4041132819376443
+          ],
+          "volume": [
+            0.000234375,
+            -0.000703125,
+            0.0012109375
+          ]
+        }
+      }
+    },
+    "1": {
+      "policies": {
+        "M": {
+          "peer": {
+            "timely": 2736,
+            "served": 6215,
+            "first_correct": 7107,
+            "recovered": 2926,
+            "motion60_pct": 64.23546997274246,
+            "packet_pct": null,
+            "recovery_m": 11.00509979776664,
+            "moved_m": 72.98012837421965,
+            "wait_s": 4.6821419150619885,
+            "capped_service_s": 77.66227028928164
+          },
+          "local": {
+            "timely": 625,
+            "served": 1037,
+            "first_correct": 1306,
+            "recovered": 141,
+            "motion60_pct": 71.52870493991989,
+            "packet_pct": null,
+            "recovery_m": 3.911214953271028,
+            "moved_m": 60.459946595460615,
+            "wait_s": 3.467289719626168,
+            "capped_service_s": 63.92723631508678
+          },
+          "none": {
+            "timely": 2889,
+            "served": 6608,
+            "first_correct": 7872,
+            "recovered": 3155,
+            "motion60_pct": 63.98381648204886,
+            "packet_pct": null,
+            "recovery_m": 10.473092937387069,
+            "moved_m": 74.45282425956478,
+            "wait_s": 4.470107628250452,
+            "capped_service_s": 78.92293188781522
+          },
+          "all": {
+            "timely": 6250,
+            "served": 13860,
+            "first_correct": 16285,
+            "recovered": 6222,
+            "motion60_pct": 64.537109375,
+            "packet_pct": null,
+            "recovery_m": 10.32546875,
+            "moved_m": 72.979765625,
+            "wait_s": 4.505625,
+            "capped_service_s": 77.485390625
+          }
+        },
+        "D": {
+          "peer": {
+            "timely": 3106,
+            "served": 6711,
+            "first_correct": 8935,
+            "recovered": 1676,
+            "motion60_pct": 71.72689703684163,
+            "packet_pct": 77.05530642750374,
+            "recovery_m": 6.369911193176822,
+            "moved_m": 70.4551129868988,
+            "wait_s": 4.543568099885694,
+            "capped_service_s": 74.99868108678449
+          },
+          "local": {
+            "timely": 610,
+            "served": 1043,
+            "first_correct": 1263,
+            "recovered": 172,
+            "motion60_pct": 70.36048064085448,
+            "packet_pct": 58.84512683578104,
+            "recovery_m": 5.154205607476635,
+            "moved_m": 60.65687583444593,
+            "wait_s": 3.6315086782376502,
+            "capped_service_s": 64.28838451268358
+          },
+          "none": {
+            "timely": 2865,
+            "served": 6639,
+            "first_correct": 7872,
+            "recovered": 3152,
+            "motion60_pct": 63.92096786864639,
+            "packet_pct": 50.070704690077775,
+            "recovery_m": 10.466572393746564,
+            "moved_m": 74.51276612459738,
+            "wait_s": 4.507345431691413,
+            "capped_service_s": 79.0201115562888
+          },
+          "all": {
+            "timely": 6581,
+            "served": 14393,
+            "first_correct": 18070,
+            "recovered": 5000,
+            "motion60_pct": 67.765625,
+            "packet_pct": 62.572265625,
+            "recovery_m": 8.3357421875,
+            "moved_m": 71.8993359375,
+            "wait_s": 4.4721875,
+            "capped_service_s": 76.3715234375
+          }
+        },
+        "P": {
+          "peer": {
+            "timely": 3107,
+            "served": 6708,
+            "first_correct": 8935,
+            "recovered": 1671,
+            "motion60_pct": 71.78404994284709,
+            "packet_pct": 77.05530642750374,
+            "recovery_m": 6.367185439198101,
+            "moved_m": 70.45018904422756,
+            "wait_s": 4.5259825903455555,
+            "capped_service_s": 74.9761716345731
+          },
+          "local": {
+            "timely": 620,
+            "served": 1044,
+            "first_correct": 1306,
+            "recovered": 145,
+            "motion60_pct": 70.9279038718291,
+            "packet_pct": 58.84512683578104,
+            "recovery_m": 3.8731642189586113,
+            "moved_m": 60.242323097463284,
+            "wait_s": 3.6795727636849134,
+            "capped_service_s": 63.9218958611482
+          },
+          "none": {
+            "timely": 2864,
+            "served": 6641,
+            "first_correct": 7872,
+            "recovered": 3153,
+            "motion60_pct": 63.932751983659365,
+            "packet_pct": 50.070704690077775,
+            "recovery_m": 10.463351402309687,
+            "moved_m": 74.47804226569251,
+            "wait_s": 4.5066383847906355,
+            "capped_service_s": 78.98468065048314
+          },
+          "all": {
+            "timely": 6591,
+            "served": 14393,
+            "first_correct": 18113,
+            "recovered": 4969,
+            "motion60_pct": 67.830078125,
+            "packet_pct": 62.572265625,
+            "recovery_m": 8.25796875,
+            "moved_m": 71.855625,
+            "wait_s": 4.4668359375,
+            "capped_service_s": 76.3224609375
+          }
+        },
+        "R": {
+          "peer": {
+            "timely": 3087,
+            "served": 6702,
+            "first_correct": 8901,
+            "recovered": 1670,
+            "motion60_pct": 71.4675107711246,
+            "packet_pct": 76.05732876110085,
+            "recovery_m": 6.450364899322958,
+            "moved_m": 70.5066385298514,
+            "wait_s": 4.530115185087488,
+            "capped_service_s": 75.0367537149389
+          },
+          "local": {
+            "timely": 630,
+            "served": 1052,
+            "first_correct": 1306,
+            "recovered": 139,
+            "motion60_pct": 71.16154873164218,
+            "packet_pct": 64.01869158878505,
+            "recovery_m": 3.9265687583444593,
+            "moved_m": 59.86315086782376,
+            "wait_s": 3.69826435246996,
+            "capped_service_s": 63.561415220293725
+          },
+          "none": {
+            "timely": 2874,
+            "served": 6666,
+            "first_correct": 7876,
+            "recovered": 3159,
+            "motion60_pct": 63.94060806033467,
+            "packet_pct": 50.223898185246284,
+            "recovery_m": 10.486291146201587,
+            "moved_m": 74.4179432791264,
+            "wait_s": 4.512923246130883,
+            "capped_service_s": 78.93086652525729
+          },
+          "all": {
+            "timely": 6591,
+            "served": 14420,
+            "first_correct": 18083,
+            "recovered": 4968,
+            "motion60_pct": 67.70703125,
+            "packet_pct": 62.50781250000001,
+            "recovery_m": 8.309453125,
+            "moved_m": 71.8286328125,
+            "wait_s": 4.472890625,
+            "capped_service_s": 76.3015234375
+          }
+        },
+        "R0": {
+          "peer": {
+            "timely": 3090,
+            "served": 6697,
+            "first_correct": 8901,
+            "recovered": 1677,
+            "motion60_pct": 71.34880858172865,
+            "packet_pct": 76.05732876110085,
+            "recovery_m": 6.463905741668865,
+            "moved_m": 70.53547876549723,
+            "wait_s": 4.541897476479381,
+            "capped_service_s": 75.07737624197661
+          },
+          "local": {
+            "timely": 613,
+            "served": 1041,
+            "first_correct": 1251,
+            "recovered": 171,
+            "motion60_pct": 69.92656875834446,
+            "packet_pct": 64.01869158878505,
+            "recovery_m": 5.640186915887851,
+            "moved_m": 60.561415220293725,
+            "wait_s": 3.692923898531375,
+            "capped_service_s": 64.2543391188251
+          },
+          "none": {
+            "timely": 2878,
+            "served": 6660,
+            "first_correct": 7876,
+            "recovered": 3143,
+            "motion60_pct": 63.92489590698405,
+            "packet_pct": 50.223898185246284,
+            "recovery_m": 10.488333726137167,
+            "moved_m": 74.46327284154293,
+            "wait_s": 4.5133946107314005,
+            "capped_service_s": 78.97666745227433
+          },
+          "all": {
+            "timely": 6581,
+            "served": 14398,
+            "first_correct": 18028,
+            "recovered": 4991,
+            "motion60_pct": 67.57421875,
+            "packet_pct": 62.50781250000001,
+            "recovery_m": 8.4167578125,
+            "moved_m": 71.90484375,
+            "wait_s": 4.478046875,
+            "capped_service_s": 76.382890625
+          }
+        },
+        "F": {
+          "peer": {
+            "timely": 2781,
+            "served": 6282,
+            "first_correct": 7278,
+            "recovered": 2804,
+            "motion60_pct": 64.93889035434802,
+            "packet_pct": 52.61144816671063,
+            "recovery_m": 10.588762859403852,
+            "moved_m": 72.73823969049504,
+            "wait_s": 4.6703596236700955,
+            "capped_service_s": 77.40859931416513
+          },
+          "local": {
+            "timely": 633,
+            "served": 1045,
+            "first_correct": 1306,
+            "recovered": 140,
+            "motion60_pct": 71.52870493991989,
+            "packet_pct": 51.368491321762356,
+            "recovery_m": 3.8878504672897196,
+            "moved_m": 60.16221628838451,
+            "wait_s": 3.479305740987984,
+            "capped_service_s": 63.641522029372496
+          },
+          "none": {
+            "timely": 2888,
+            "served": 6636,
+            "first_correct": 7908,
+            "recovered": 3135,
+            "motion60_pct": 63.9641762903606,
+            "packet_pct": 50.21604210857098,
+            "recovery_m": 10.413151072354466,
+            "moved_m": 74.34252494304344,
+            "wait_s": 4.489276455338204,
+            "capped_service_s": 78.83180139838164
+          },
+          "all": {
+            "timely": 6302,
+            "served": 13963,
+            "first_correct": 16492,
+            "recovered": 6079,
+            "motion60_pct": 64.83984375,
+            "packet_pct": 51.34765624999999,
+            "recovery_m": 10.1093359375,
+            "moved_m": 72.8000390625,
+            "wait_s": 4.510625,
+            "capped_service_s": 77.3106640625
+          }
+        },
+        "C": {
+          "peer": {
+            "timely": 3364,
+            "served": 6994,
+            "first_correct": 10180,
+            "recovered": 846,
+            "motion60_pct": 76.87065857733228,
+            "packet_pct": 89.14094785896421,
+            "recovery_m": 3.137079046865383,
+            "moved_m": 68.90477446584015,
+            "wait_s": 4.447551217796535,
+            "capped_service_s": 73.35232568363668
+          },
+          "local": {
+            "timely": 624,
+            "served": 1049,
+            "first_correct": 1306,
+            "recovered": 142,
+            "motion60_pct": 71.16154873164218,
+            "packet_pct": 62.81708945260347,
+            "recovery_m": 4.035380507343124,
+            "moved_m": 60.15754339118825,
+            "wait_s": 3.7042723631508676,
+            "capped_service_s": 63.86181575433912
+          },
+          "none": {
+            "timely": 2859,
+            "served": 6604,
+            "first_correct": 7872,
+            "recovered": 3111,
+            "motion60_pct": 63.90525571529578,
+            "packet_pct": 50.0,
+            "recovery_m": 10.465393982245267,
+            "moved_m": 74.56194516458481,
+            "wait_s": 4.536884279990573,
+            "capped_service_s": 79.09882944457537
+          },
+          "all": {
+            "timely": 6847,
+            "served": 14647,
+            "first_correct": 19358,
+            "recovered": 4099,
+            "motion60_pct": 70.08984375,
+            "packet_pct": 68.138671875,
+            "recovery_m": 6.8334765625,
+            "moved_m": 71.2058203125,
+            "wait_s": 4.4484765625,
+            "capped_service_s": 75.654296875
+          }
+        }
+      },
+      "paired": {
+        "P-M": {
+          "peer": {
+            "orders": 11373,
+            "starts": 1280,
+            "switched_starts": 781,
+            "changed": 3758,
+            "corrected": 2793,
+            "spoiled": 965,
+            "gains": 852,
+            "losses": 481,
+            "gains_unchanged_choice": 210,
+            "losses_unchanged_choice": 227
+          },
+          "local": {
+            "orders": 1498,
+            "starts": 874,
+            "switched_starts": 103,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 53,
+            "losses": 58,
+            "gains_unchanged_choice": 53,
+            "losses_unchanged_choice": 58
+          },
+          "none": {
+            "orders": 12729,
+            "starts": 1280,
+            "switched_starts": 449,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 283,
+            "losses": 308,
+            "gains_unchanged_choice": 283,
+            "losses_unchanged_choice": 308
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 921,
+            "changed": 3758,
+            "corrected": 2793,
+            "spoiled": 965,
+            "gains": 1188,
+            "losses": 847,
+            "gains_unchanged_choice": 546,
+            "losses_unchanged_choice": 593
+          }
+        },
+        "D-M": {
+          "peer": {
+            "orders": 11373,
+            "starts": 1280,
+            "switched_starts": 786,
+            "changed": 3758,
+            "corrected": 2793,
+            "spoiled": 965,
+            "gains": 853,
+            "losses": 483,
+            "gains_unchanged_choice": 211,
+            "losses_unchanged_choice": 229
+          },
+          "local": {
+            "orders": 1498,
+            "starts": 874,
+            "switched_starts": 123,
+            "changed": 101,
+            "corrected": 29,
+            "spoiled": 72,
+            "gains": 58,
+            "losses": 73,
+            "gains_unchanged_choice": 48,
+            "losses_unchanged_choice": 57
+          },
+          "none": {
+            "orders": 12729,
+            "starts": 1280,
+            "switched_starts": 457,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 289,
+            "losses": 313,
+            "gains_unchanged_choice": 289,
+            "losses_unchanged_choice": 313
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 929,
+            "changed": 3859,
+            "corrected": 2822,
+            "spoiled": 1037,
+            "gains": 1200,
+            "losses": 869,
+            "gains_unchanged_choice": 548,
+            "losses_unchanged_choice": 599
+          }
+        },
+        "P-D": {
+          "peer": {
+            "orders": 11373,
+            "starts": 1280,
+            "switched_starts": 21,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 15,
+            "losses": 14,
+            "gains_unchanged_choice": 15,
+            "losses_unchanged_choice": 14
+          },
+          "local": {
+            "orders": 1498,
+            "starts": 874,
+            "switched_starts": 26,
+            "changed": 101,
+            "corrected": 72,
+            "spoiled": 29,
+            "gains": 19,
+            "losses": 9,
+            "gains_unchanged_choice": 3,
+            "losses_unchanged_choice": 1
+          },
+          "none": {
+            "orders": 12729,
+            "starts": 1280,
+            "switched_starts": 16,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 10,
+            "losses": 11,
+            "gains_unchanged_choice": 10,
+            "losses_unchanged_choice": 11
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 44,
+            "changed": 101,
+            "corrected": 72,
+            "spoiled": 29,
+            "gains": 44,
+            "losses": 34,
+            "gains_unchanged_choice": 28,
+            "losses_unchanged_choice": 26
+          }
+        },
+        "P-R": {
+          "peer": {
+            "orders": 11373,
+            "starts": 1280,
+            "switched_starts": 113,
+            "changed": 318,
+            "corrected": 176,
+            "spoiled": 142,
+            "gains": 91,
+            "losses": 71,
+            "gains_unchanged_choice": 41,
+            "losses_unchanged_choice": 36
+          },
+          "local": {
+            "orders": 1498,
+            "starts": 874,
+            "switched_starts": 21,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 6,
+            "losses": 16,
+            "gains_unchanged_choice": 6,
+            "losses_unchanged_choice": 16
+          },
+          "none": {
+            "orders": 12729,
+            "starts": 1280,
+            "switched_starts": 53,
+            "changed": 4,
+            "corrected": 0,
+            "spoiled": 4,
+            "gains": 26,
+            "losses": 36,
+            "gains_unchanged_choice": 26,
+            "losses_unchanged_choice": 34
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 140,
+            "changed": 322,
+            "corrected": 176,
+            "spoiled": 146,
+            "gains": 123,
+            "losses": 123,
+            "gains_unchanged_choice": 73,
+            "losses_unchanged_choice": 86
+          }
+        },
+        "P-F": {
+          "peer": {
+            "orders": 11373,
+            "starts": 1280,
+            "switched_starts": 774,
+            "changed": 3579,
+            "corrected": 2618,
+            "spoiled": 961,
+            "gains": 820,
+            "losses": 494,
+            "gains_unchanged_choice": 213,
+            "losses_unchanged_choice": 234
+          },
+          "local": {
+            "orders": 1498,
+            "starts": 874,
+            "switched_starts": 97,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 46,
+            "losses": 59,
+            "gains_unchanged_choice": 46,
+            "losses_unchanged_choice": 59
+          },
+          "none": {
+            "orders": 12729,
+            "starts": 1280,
+            "switched_starts": 467,
+            "changed": 108,
+            "corrected": 36,
+            "spoiled": 72,
+            "gains": 295,
+            "losses": 319,
+            "gains_unchanged_choice": 288,
+            "losses_unchanged_choice": 299
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 915,
+            "changed": 3687,
+            "corrected": 2654,
+            "spoiled": 1033,
+            "gains": 1161,
+            "losses": 872,
+            "gains_unchanged_choice": 547,
+            "losses_unchanged_choice": 592
+          }
+        },
+        "C-M": {
+          "peer": {
+            "orders": 11373,
+            "starts": 1280,
+            "switched_starts": 802,
+            "changed": 3751,
+            "corrected": 3412,
+            "spoiled": 339,
+            "gains": 999,
+            "losses": 371,
+            "gains_unchanged_choice": 222,
+            "losses_unchanged_choice": 262
+          },
+          "local": {
+            "orders": 1498,
+            "starts": 874,
+            "switched_starts": 112,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 59,
+            "losses": 60,
+            "gains_unchanged_choice": 59,
+            "losses_unchanged_choice": 60
+          },
+          "none": {
+            "orders": 12729,
+            "starts": 1280,
+            "switched_starts": 461,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 285,
+            "losses": 315,
+            "gains_unchanged_choice": 285,
+            "losses_unchanged_choice": 315
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 935,
+            "changed": 3751,
+            "corrected": 3412,
+            "spoiled": 339,
+            "gains": 1343,
+            "losses": 746,
+            "gains_unchanged_choice": 566,
+            "losses_unchanged_choice": 637
+          }
+        },
+        "P-C": {
+          "peer": {
+            "orders": 11373,
+            "starts": 1280,
+            "switched_starts": 441,
+            "changed": 1579,
+            "corrected": 167,
+            "spoiled": 1412,
+            "gains": 225,
+            "losses": 482,
+            "gains_unchanged_choice": 181,
+            "losses_unchanged_choice": 168
+          },
+          "local": {
+            "orders": 1498,
+            "starts": 874,
+            "switched_starts": 52,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 24,
+            "losses": 28,
+            "gains_unchanged_choice": 24,
+            "losses_unchanged_choice": 28
+          },
+          "none": {
+            "orders": 12729,
+            "starts": 1280,
+            "switched_starts": 238,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 154,
+            "losses": 149,
+            "gains_unchanged_choice": 154,
+            "losses_unchanged_choice": 149
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 544,
+            "changed": 1579,
+            "corrected": 167,
+            "spoiled": 1412,
+            "gains": 403,
+            "losses": 659,
+            "gains_unchanged_choice": 359,
+            "losses_unchanged_choice": 345
+          }
+        },
+        "R-R0": {
+          "peer": {
+            "orders": 11373,
+            "starts": 1280,
+            "switched_starts": 34,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 20,
+            "losses": 23,
+            "gains_unchanged_choice": 20,
+            "losses_unchanged_choice": 23
+          },
+          "local": {
+            "orders": 1498,
+            "starts": 874,
+            "switched_starts": 44,
+            "changed": 149,
+            "corrected": 102,
+            "spoiled": 47,
+            "gains": 32,
+            "losses": 15,
+            "gains_unchanged_choice": 5,
+            "losses_unchanged_choice": 3
+          },
+          "none": {
+            "orders": 12729,
+            "starts": 1280,
+            "switched_starts": 24,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 13,
+            "losses": 17,
+            "gains_unchanged_choice": 13,
+            "losses_unchanged_choice": 17
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 69,
+            "changed": 149,
+            "corrected": 102,
+            "spoiled": 47,
+            "gains": 65,
+            "losses": 55,
+            "gains_unchanged_choice": 38,
+            "losses_unchanged_choice": 43
+          }
+        },
+        "D-R0": {
+          "peer": {
+            "orders": 11373,
+            "starts": 1280,
+            "switched_starts": 127,
+            "changed": 318,
+            "corrected": 176,
+            "spoiled": 142,
+            "gains": 97,
+            "losses": 81,
+            "gains_unchanged_choice": 47,
+            "losses_unchanged_choice": 45
+          },
+          "local": {
+            "orders": 1498,
+            "starts": 874,
+            "switched_starts": 39,
+            "changed": 58,
+            "corrected": 35,
+            "spoiled": 23,
+            "gains": 19,
+            "losses": 22,
+            "gains_unchanged_choice": 7,
+            "losses_unchanged_choice": 18
+          },
+          "none": {
+            "orders": 12729,
+            "starts": 1280,
+            "switched_starts": 53,
+            "changed": 4,
+            "corrected": 0,
+            "spoiled": 4,
+            "gains": 24,
+            "losses": 37,
+            "gains_unchanged_choice": 24,
+            "losses_unchanged_choice": 35
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 160,
+            "changed": 380,
+            "corrected": 211,
+            "spoiled": 169,
+            "gains": 140,
+            "losses": 140,
+            "gains_unchanged_choice": 78,
+            "losses_unchanged_choice": 98
+          }
+        },
+        "R-M": {
+          "peer": {
+            "orders": 11373,
+            "starts": 1280,
+            "switched_starts": 773,
+            "changed": 3622,
+            "corrected": 2708,
+            "spoiled": 914,
+            "gains": 829,
+            "losses": 478,
+            "gains_unchanged_choice": 205,
+            "losses_unchanged_choice": 233
+          },
+          "local": {
+            "orders": 1498,
+            "starts": 874,
+            "switched_starts": 107,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 60,
+            "losses": 55,
+            "gains_unchanged_choice": 60,
+            "losses_unchanged_choice": 55
+          },
+          "none": {
+            "orders": 12729,
+            "starts": 1280,
+            "switched_starts": 453,
+            "changed": 4,
+            "corrected": 4,
+            "spoiled": 0,
+            "gains": 292,
+            "losses": 307,
+            "gains_unchanged_choice": 290,
+            "losses_unchanged_choice": 307
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 922,
+            "changed": 3626,
+            "corrected": 2712,
+            "spoiled": 914,
+            "gains": 1181,
+            "losses": 840,
+            "gains_unchanged_choice": 555,
+            "losses_unchanged_choice": 595
+          }
+        },
+        "F-M": {
+          "peer": {
+            "orders": 11373,
+            "starts": 1280,
+            "switched_starts": 130,
+            "changed": 343,
+            "corrected": 257,
+            "spoiled": 86,
+            "gains": 109,
+            "losses": 64,
+            "gains_unchanged_choice": 54,
+            "losses_unchanged_choice": 41
+          },
+          "local": {
+            "orders": 1498,
+            "starts": 874,
+            "switched_starts": 18,
+            "changed": 0,
+            "corrected": 0,
+            "spoiled": 0,
+            "gains": 13,
+            "losses": 5,
+            "gains_unchanged_choice": 13,
+            "losses_unchanged_choice": 5
+          },
+          "none": {
+            "orders": 12729,
+            "starts": 1280,
+            "switched_starts": 112,
+            "changed": 108,
+            "corrected": 72,
+            "spoiled": 36,
+            "gains": 76,
+            "losses": 77,
+            "gains_unchanged_choice": 56,
+            "losses_unchanged_choice": 66
+          },
+          "all": {
+            "orders": 25600,
+            "starts": 1280,
+            "switched_starts": 201,
+            "changed": 451,
+            "corrected": 329,
+            "spoiled": 122,
+            "gains": 198,
+            "losses": 146,
+            "gains_unchanged_choice": 123,
+            "losses_unchanged_choice": 112
+          }
+        }
+      },
+      "pointwise": {
+        "P-M": {
+          "peer": [
+            3.2621120196957705,
+            2.601505973626592,
+            3.901467104953849
+          ],
+          "local": [
+            -0.33377837116154874,
+            -1.6529335834732621,
+            0.9823182711198428
+          ],
+          "none": [
+            -0.19640191688270878,
+            -0.5901805756725286,
+            0.19700862300693833
+          ],
+          "all": [
+            1.33203125,
+            0.953125,
+            1.703125
+          ],
+          "interaction": [
+            3.595890390857319,
+            2.168561906690929,
+            5.018515120963481
+          ],
+          "volume": [
+            0.0208203125,
+            0.0141015625,
+            0.02765625
+          ]
+        },
+        "D-M": {
+          "peer": [
+            3.2533192649257012,
+            2.5964822516531934,
+            3.8978967366965294
+          ],
+          "local": [
+            -1.0013351134846462,
+            -2.442246463452315,
+            0.4464428252143757
+          ],
+          "none": [
+            -0.18854584020740042,
+            -0.5857121388869283,
+            0.20606097341359356
+          ],
+          "all": [
+            1.29296875,
+            0.9140625,
+            1.66796875
+          ],
+          "interaction": [
+            4.254654378410347,
+            2.7064983097496738,
+            5.792374031384482
+          ],
+          "volume": [
+            0.0208203125,
+            0.013984375,
+            0.0276171875
+          ]
+        },
+        "P-D": {
+          "peer": [
+            0.008792754770069463,
+            -0.08803630623920253,
+            0.10627016090891232
+          ],
+          "local": [
+            0.6675567423230975,
+            0.0,
+            1.3679912840827566
+          ],
+          "none": [
+            -0.007856076675308351,
+            -0.0862340981512424,
+            0.0715080247894486
+          ],
+          "all": [
+            0.0390625,
+            -0.04296875,
+            0.125
+          ],
+          "interaction": [
+            -0.658763987553028,
+            -1.3513458068275097,
+            0.0007795295220146752
+          ],
+          "volume": [
+            0.0,
+            -0.0012109375,
+            0.0012890625
+          ]
+        },
+        "P-R": {
+          "peer": [
+            0.17585509540138924,
+            -0.034935108452808124,
+            0.3833829682993162
+          ],
+          "local": [
+            -0.6675567423230975,
+            -1.2692097876995176,
+            -0.12674070560132172
+          ],
+          "none": [
+            -0.07856076675308352,
+            -0.2132032004493371,
+            0.055828499858706686
+          ],
+          "all": [
+            0.0,
+            -0.12109375,
+            0.12109375
+          ],
+          "interaction": [
+            0.8434118377244867,
+            0.24526467236387262,
+            1.4696436175783554
+          ],
+          "volume": [
+            -0.0010546875,
+            -0.0033984375,
+            0.0012109375
+          ]
+        },
+        "P-F": {
+          "peer": [
+            2.8664380550426447,
+            2.1977011120145096,
+            3.5182023231414497
+          ],
+          "local": [
+            -0.8678237650200267,
+            -2.152661632510081,
+            0.4008083010941664
+          ],
+          "none": [
+            -0.18854584020740042,
+            -0.5922235176311622,
+            0.2135007838719971
+          ],
+          "all": [
+            1.12890625,
+            0.7421875,
+            1.51953125
+          ],
+          "interaction": [
+            3.734261820062671,
+            2.3476541337585535,
+            5.129947227998827
+          ],
+          "volume": [
+            0.016796875,
+            0.01,
+            0.02359375
+          ]
+        },
+        "C-M": {
+          "peer": [
+            5.521849995603622,
+            4.864670084501102,
+            6.166797939285057
+          ],
+          "local": [
+            -0.06675567423230974,
+            -1.5092054918152389,
+            1.3834163053735777
+          ],
+          "none": [
+            -0.23568230025925052,
+            -0.6437949357074293,
+            0.1652122094066324
+          ],
+          "all": [
+            2.33203125,
+            1.94140625,
+            2.71875
+          ],
+          "interaction": [
+            5.588605669835932,
+            4.059141293359574,
+            7.122289187438488
+          ],
+          "volume": [
+            0.0307421875,
+            0.023984375,
+            0.037578125
+          ]
+        },
+        "P-C": {
+          "peer": [
+            -2.2597379759078517,
+            -2.7418791477471185,
+            -1.7828706013277567
+          ],
+          "local": [
+            -0.26702269692923897,
+            -1.2137691455543782,
+            0.6711409395973155
+          ],
+          "none": [
+            0.03928038337654176,
+            -0.2354090555189555,
+            0.31039332768284145
+          ],
+          "all": [
+            -1.0,
+            -1.28125,
+            -0.72265625
+          ],
+          "interaction": [
+            -1.9927152789786127,
+            -3.027142945723823,
+            -0.9621363376730804
+          ],
+          "volume": [
+            -0.009921875,
+            -0.01515625,
+            -0.0046875
+          ]
+        },
+        "R-R0": {
+          "peer": [
+            -0.02637826431020839,
+            -0.14156849050132878,
+            0.08844078889183692
+          ],
+          "local": [
+            1.1348464619492658,
+            0.2621146205732401,
+            2.0631850419084463
+          ],
+          "none": [
+            -0.031424306701233404,
+            -0.1159922365235673,
+            0.0546022905741879
+          ],
+          "all": [
+            0.0390625,
+            -0.05859375,
+            0.140625
+          ],
+          "interaction": [
+            -1.1612247262594741,
+            -2.0732615005577597,
+            -0.2898320930574242
+          ],
+          "volume": [
+            0.000859375,
+            -0.000703125,
+            0.0025390625
+          ]
+        },
+        "D-R0": {
+          "peer": [
+            0.1406840763211114,
+            -0.07935108446482102,
+            0.36002809975412714
+          ],
+          "local": [
+            -0.20026702269692923,
+            -1.0373511256061267,
+            0.623279496201933
+          ],
+          "none": [
+            -0.10212899677900857,
+            -0.23524430628851883,
+            0.03126758831648646
+          ],
+          "all": [
+            0.0,
+            -0.1328125,
+            0.1328125
+          ],
+          "interaction": [
+            0.34095109901804066,
+            -0.4990081715867137,
+            1.1964577993342798
+          ],
+          "volume": [
+            -0.0001953125,
+            -0.0026171875,
+            0.0021484375
+          ]
+        },
+        "R-M": {
+          "peer": [
+            3.0862569242943816,
+            2.432073176496839,
+            3.720973149953405
+          ],
+          "local": [
+            0.33377837116154874,
+            -1.0603048376408217,
+            1.7298735861610113
+          ],
+          "none": [
+            -0.11784115012962526,
+            -0.5173670731777704,
+            0.2782426197859913
+          ],
+          "all": [
+            1.33203125,
+            0.953125,
+            1.703125
+          ],
+          "interaction": [
+            2.752478553132833,
+            1.2446982644489493,
+            4.237843533128604
+          ],
+          "volume": [
+            0.021875,
+            0.01515625,
+            0.028671875
+          ]
+        },
+        "F-M": {
+          "peer": [
+            0.3956739646531258,
+            0.16894670737769607,
+            0.621509487642288
+          ],
+          "local": [
+            0.5340453938584779,
+            0.0,
+            1.0996130130744233
+          ],
+          "none": [
+            -0.007856076675308351,
+            -0.21349189836360724,
+            0.19702298347689942
+          ],
+          "all": [
+            0.203125,
+            0.05859375,
+            0.34765625
+          ],
+          "interaction": [
+            -0.13837142920535211,
+            -0.7301527004650167,
+            0.44580772114481637
+          ],
+          "volume": [
+            0.0040234375,
+            0.0008203125,
+            0.0072265625
+          ]
+        }
+      }
+    }
+  },
+  "pointwise": {
+    "P-M": {
+      "peer": [
+        5.106319885772349,
+        4.601460787132599,
+        5.614037575310104
+      ],
+      "local": [
+        -0.3667559410771102,
+        -1.2428303371116087,
+        0.49981287140791997
+      ],
+      "none": [
+        -0.07853914168948652,
+        -0.3976892070802269,
+        0.24379662302260466
+      ],
+      "all": [
+        2.552734375,
+        2.24609375,
+        2.859375
+      ],
+      "interaction": [
+        5.473075826849459,
+        4.475996345426083,
+        6.460994628794445
+      ],
+      "volume": [
+        0.01189453125,
+        0.008359375,
+        0.01544921875
+      ]
+    },
+    "D-M": {
+      "peer": [
+        5.091153062490854,
+        4.585354728189861,
+        5.597884463617465
+      ],
+      "local": [
+        -1.2002012009794982,
+        -2.20280008364991,
+        -0.20220423508130203
+      ],
+      "none": [
+        -0.07952655753979931,
+        -0.40452861042641025,
+        0.2461192340658083
+      ],
+      "all": [
+        2.49609375,
+        2.189453125,
+        2.802734375
+      ],
+      "interaction": [
+        6.291354263470351,
+        5.1624696419901905,
+        7.398131564961648
+      ],
+      "volume": [
+        0.0120703125,
+        0.00853515625,
+        0.0156640625
+      ]
+    },
+    "P-D": {
+      "peer": [
+        0.015166823281494844,
+        -0.04868992735001605,
+        0.07858614180526152
+      ],
+      "local": [
+        0.8334452599023882,
+        0.2929663808402917,
+        1.3953189266646737
+      ],
+      "none": [
+        0.0009874158503127926,
+        -0.06113792061152466,
+        0.06396922349518587
+      ],
+      "all": [
+        0.056640625,
+        0.00390625,
+        0.11328125
+      ],
+      "interaction": [
+        -0.8182784366208933,
+        -1.3806956262658996,
+        -0.27016469122427667
+      ],
+      "volume": [
+        -0.00017578125,
+        -0.0008203125000000001,
+        0.00048828125
+      ]
+    },
+    "P-R": {
+      "peer": [
+        0.23153349298682946,
+        0.061319951266593134,
+        0.40116557749956405
+      ],
+      "local": [
+        -0.33377837116154874,
+        -0.677231154314514,
+        2.34335404683067e-05
+      ],
+      "none": [
+        -0.05894220012840963,
+        -0.17044898724228644,
+        0.0508939661761889
+      ],
+      "all": [
+        0.0703125,
+        -0.029296875,
+        0.169921875
+      ],
+      "interaction": [
+        0.5653118641483782,
+        0.18169384883414552,
+        0.9499700106445425
+      ],
+      "volume": [
+        -0.0006640625,
+        -0.00193359375,
+        0.00056640625
+      ]
+    },
+    "P-F": {
+      "peer": [
+        4.520746851173222,
+        4.016150653933336,
+        5.017216198135289
+      ],
+      "local": [
+        -0.5671563861742372,
+        -1.4176121127143257,
+        0.2735224311579164
+      ],
+      "none": [
+        -0.12376564523150202,
+        -0.4433708230839857,
+        0.20015620184087973
+      ],
+      "all": [
+        2.224609375,
+        1.919921875,
+        2.529296875
+      ],
+      "interaction": [
+        5.087903237347459,
+        4.123775680637809,
+        6.046272005560573
+      ],
+      "volume": [
+        0.009765625,
+        0.0062109374999999994,
+        0.01333984375
+      ]
+    },
+    "C-M": {
+      "peer": [
+        8.609277119579652,
+        8.111966024600779,
+        9.111063195588676
+      ],
+      "local": [
+        -0.2665557185285466,
+        -1.1871360226843857,
+        0.6678482384744445
+      ],
+      "none": [
+        -0.058855699874021644,
+        -0.3785819369280195,
+        0.25698986593946455
+      ],
+      "all": [
+        4.357421875,
+        4.056591796875,
+        4.666015625
+      ],
+      "interaction": [
+        8.875832838108199,
+        7.844468059403151,
+        9.893609904510557
+      ],
+      "volume": [
+        0.01865234375,
+        0.015097656249999999,
+        0.022266113281249958
+      ]
+    },
+    "P-C": {
+      "peer": [
+        -3.502957233807304,
+        -3.865400352647018,
+        -3.1479025851690166
+      ],
+      "local": [
+        -0.10020022254856352,
+        -0.7343163361546281,
+        0.5265158384899838
+      ],
+      "none": [
+        -0.019683441815464865,
+        -0.2461006551933184,
+        0.2065286009763821
+      ],
+      "all": [
+        -1.8046875,
+        -2.0234375,
+        -1.5859375
+      ],
+      "interaction": [
+        -3.402757011258741,
+        -4.113102752183028,
+        -2.691286549405235
+      ],
+      "volume": [
+        -0.0067578125,
+        -0.00951171875,
+        -0.00396484375
+      ]
+    },
+    "R-R0": {
+      "peer": [
+        0.001171462373509291,
+        -0.07345629913144486,
+        0.07596849879317194
+      ],
+      "local": [
+        1.1004012456315282,
+        0.46272449938776083,
+        1.762775069459676
+      ],
+      "none": [
+        -0.010796699162649734,
+        -0.0784651256327878,
+        0.057147681410310805
+      ],
+      "all": [
+        0.060546875,
+        -0.00390625,
+        0.126953125
+      ],
+      "interaction": [
+        -1.0992297832580191,
+        -1.7625495923516428,
+        -0.456968331537745
+      ],
+      "volume": [
+        0.0002734375,
+        -0.000546875,
+        0.0011328125000000001
+      ]
+    },
+    "D-R0": {
+      "peer": [
+        0.21753813207884393,
+        0.0417026294430512,
+        0.39297023697503664
+      ],
+      "local": [
+        -0.06682238543240865,
+        -0.5971943427799933,
+        0.4613545944915949
+      ],
+      "none": [
+        -0.07072631514137215,
+        -0.18571367852528178,
+        0.043138455238467086
+      ],
+      "all": [
+        0.07421875,
+        -0.03125,
+        0.1796875
+      ],
+      "interaction": [
+        0.2843605175112526,
+        -0.26238855176231785,
+        0.8432285588299195
+      ],
+      "volume": [
+        -0.00021484375,
+        -0.00150390625,
+        0.0010546875
+      ]
+    },
+    "R-M": {
+      "peer": [
+        4.874786392785519,
+        4.38375978418616,
+        5.369760185361423
+      ],
+      "local": [
+        -0.03297756991556142,
+        -0.9449620173759595,
+        0.8778038048254528
+      ],
+      "none": [
+        -0.019596941561076886,
+        -0.33977392278347784,
+        0.30246654549876606
+      ],
+      "all": [
+        2.482421875,
+        2.179638671875,
+        2.78515625
+      ],
+      "interaction": [
+        4.907763962701081,
+        3.881397481248436,
+        5.912717341034716
+      ],
+      "volume": [
+        0.01255859375,
+        0.009022949218750001,
+        0.01611328125
+      ]
+    },
+    "F-M": {
+      "peer": [
+        0.585573034599127,
+        0.4114034030699817,
+        0.7629038408293853
+      ],
+      "local": [
+        0.20040044509712704,
+        -0.13531799729364005,
+        0.5521463630374239
+      ],
+      "none": [
+        0.0452265035420155,
+        -0.10388669797621557,
+        0.19288245004015492
+      ],
+      "all": [
+        0.328125,
+        0.21484375,
+        0.44140625
+      ],
+      "interaction": [
+        0.38517258950199995,
+        -0.0035381835229817554,
+        0.7616911592132217
+      ],
+      "volume": [
+        0.00212890625,
+        0.0004682617187500004,
+        0.003828125
+      ]
+    }
+  },
+  "P-M_simultaneous": {
+    "peer": [
+      5.106319885772349,
+      4.464822328111077,
+      5.7342650408822315
+    ],
+    "local": [
+      -0.3667559410771102,
+      -1.4966259315195023,
+      0.7393689151038363
+    ],
+    "interaction": [
+      5.473075826849459,
+      4.1990767166417,
+      6.7228809572599655
+    ],
+    "volume": [
+      0.01189453125,
+      0.0073437500000000005,
+      0.016504028320312544
+    ]
+  },
+  "criteria": {
+    "support": true,
+    "peer": true,
+    "local": true,
+    "interaction": true,
+    "volume": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "prior_sha256": "67375cda7b4dc59c5dbd10963630565f39ff53481b2af8dcc671a20d6ee8b985",
+  "previous_paired_starts": 512,
+  "prior_local_se_pp": 0.9299687398509185,
+  "critical_value": 2.4977054744123737,
+  "target_half_width_pp": 1.1,
+  "raw_per_graph": 1141.494299775623,
+  "per_graph": 1280,
+  "predicted_half_width_pp": 1.0387823786802717
+}
